@@ -1,0 +1,88 @@
+{
+  "hamiltonian": {
+    "components": 45,
+    "active": 37,
+    "matrix_entries": 92160,
+    "spins": 16
+  },
+  "spring": 4.7e-10,
+  "spectrum": {
+    "powers": 9,
+    "last_column_order": 6,
+    "residual": "R^(-6) rho^(1/2)"
+  },
+  "force": {
+    "before_square": "2*a*(2*a**2 + 38*a + 1)/105",
+    "square": "a*(4*a**2 + 76*a + 107)/105",
+    "sum": "-a",
+    "per_color": "-9*(33*t**4 - 55*t**2 + 7)/(16*(t**2 + 1)**(11/2))",
+    "integral": "-1"
+  },
+  "response": {
+    "largest_dyadic_index": 64,
+    "both_orderings": true,
+    "ratio_bound": "2.53799104"
+  },
+  "crossing": {
+    "cubic": "(C - L)/4",
+    "moment_shifts_per_A": [
+      "1/858",
+      "0",
+      "0"
+    ],
+    "angular_weights": [
+      [
+        -76,
+        867,
+        -468
+      ],
+      [
+        -90,
+        855,
+        -442
+      ]
+    ],
+    "regular_response": [
+      [
+        "-38/429",
+        "-8/117"
+      ],
+      [
+        "-1/143",
+        "-6/143"
+      ]
+    ]
+  },
+  "packets": [
+    {
+      "order": 56,
+      "amplitude_per_pi4": "-3.41926058543216646",
+      "elastic": [
+        "-2.59807621135331594",
+        "-5.02831488843767128"
+      ],
+      "orientations": "-0.459279326771845893",
+      "ratio": "1.37783798031553768",
+      "circular": "0.458508841077791591178",
+      "circular_error": "4.415e-28",
+      "max_angular_residual": "4.219e-57",
+      "spread": "2.929e-51",
+      "error": "2.57e-47"
+    },
+    {
+      "order": 96,
+      "amplitude_per_pi4": "-3.41926058543216646",
+      "elastic": [
+        "-2.59807621135331594",
+        "-5.02831488843767128"
+      ],
+      "orientations": "-0.459279326771845893",
+      "ratio": "1.37783798031553768",
+      "circular": "0.458508841077791591178",
+      "circular_error": "3.645e-47",
+      "max_angular_residual": "2.887e-57",
+      "spread": "3.981e-51",
+      "error": "2.941e-47"
+    }
+  ]
+}

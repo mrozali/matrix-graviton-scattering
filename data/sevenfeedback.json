@@ -1,0 +1,247 @@
+{
+  "cases": [
+    {
+      "order": 4,
+      "ell": 1,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": true,
+      "odd": true,
+      "growth": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 1,
+      "external_spin": 1,
+      "external_momentum": 0,
+      "factors": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": true,
+      "odd": false,
+      "growth": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 1,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "zero": false,
+      "odd": true,
+      "growth": [
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 1,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": false,
+      "odd": true,
+      "growth": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 2,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "zero": false,
+      "odd": true,
+      "growth": [
+        1.0,
+        1.5
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 2,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": false,
+      "odd": true,
+      "growth": [
+        0.5,
+        2.0
+      ]
+    },
+    {
+      "order": 5,
+      "ell": 3,
+      "external_spin": 0,
+      "external_momentum": 0,
+      "factors": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "zero": false,
+      "odd": true,
+      "growth": [
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "weight": 3.0,
+  "first_possible": [
+    {
+      "order": 6,
+      "ell": 1,
+      "external_spin": 1,
+      "external_momentum": 0,
+      "factors": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": false,
+      "odd": false,
+      "growth": [
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "order": 6,
+      "ell": 2,
+      "external_spin": 1,
+      "external_momentum": 0,
+      "factors": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": false,
+      "odd": false,
+      "growth": [
+        1.5,
+        2.0
+      ]
+    },
+    {
+      "order": 6,
+      "ell": 3,
+      "external_spin": 1,
+      "external_momentum": 0,
+      "factors": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "zero": false,
+      "odd": false,
+      "growth": [
+        0.0,
+        2.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "degrees": [
+    8,
+    5
+  ],
+  "angular_ranks": [
+    6,
+    8
+  ],
+  "odd_determinant": "1/8",
+  "mixed_per_product": "-3*sqrt(6)/16",
+  "mixed_remainder": "(9*x**2 - 888*x + 551)/108",
+  "C": [
+    "-8*sqrt(6)/9",
+    "-9*sqrt(3)/4"
+  ],
+  "G": [
+    "4*sqrt(2)",
+    "8*sqrt(6)"
+  ],
+  "amplitude": "-3*3**(3/4)/2",
+  "ratio": "9*sqrt(6)/16",
+  "perturbed_ratio_factor": "b**2*(16*sqrt(3)*delta3 - 27)*(3*sqrt(6)*delta2 - 4)/108",
+  "circular": {
+    "character": "4*x**4/11 + 3*x**2/11 + 4/11",
+    "mean": "-595*sqrt(3)*atanh(sqrt(3)/2)/8019 + 1678/2673",
+    "value": "0.458508841077792"
+  }
+}

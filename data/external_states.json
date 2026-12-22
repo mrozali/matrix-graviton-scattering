@@ -1,0 +1,96 @@
+{
+  "circle": {
+    "residue": "2*(m*(m + sqrt(m**2 + q**2*t)) + q**2*t)/(m + sqrt(m**2 + q**2*t))",
+    "jacobian_squared": "b*m/(b + m)",
+    "outgoing_power": 7,
+    "longitudinal_power": -1
+  },
+  "graded": [
+    {
+      "ranks": [
+        3,
+        1
+      ],
+      "factor_squared": "1",
+      "dimension": 8
+    },
+    {
+      "ranks": [
+        2,
+        2
+      ],
+      "factor_squared": "1/2",
+      "dimension": 4
+    },
+    {
+      "ranks": [
+        2,
+        1
+      ],
+      "factor_squared": "1",
+      "dimension": 8
+    },
+    {
+      "ranks": [
+        1,
+        1
+      ],
+      "factor_squared": "1/2",
+      "dimension": 4
+    }
+  ],
+  "openings": {
+    "rows": {
+      "21": [
+        "sqrt(3)/3",
+        "sqrt(3)/3",
+        "sqrt(3)/3"
+      ],
+      "31": [
+        "0",
+        "sqrt(2)/2",
+        "sqrt(2)/2"
+      ],
+      "22": [
+        "sqrt(2)",
+        "0",
+        "0"
+      ]
+    },
+    "elastic": [
+      2,
+      1
+    ],
+    "preprojection": 2,
+    "orientations": [
+      1,
+      1
+    ]
+  },
+  "ordered": {
+    "orders": [
+      "1234",
+      "1243"
+    ],
+    "spin": "-2*A*C*J + 4*A*D*J*x - 2*B*D*J + J**2",
+    "mass_variables": 2,
+    "missing_vertex_detected": true,
+    "ward_zeros": 8
+  },
+  "gravity": {
+    "A": "-3*3**(3/4)/2",
+    "C": [
+      "-8*sqrt(6)/9",
+      "-9*sqrt(3)/4"
+    ],
+    "ratio": "9*sqrt(6)/16",
+    "radial": "3**(3/4)/560",
+    "phase_space": [
+      "sqrt(6)/(243*pi)",
+      "27*sqrt(3)/(4096*pi)",
+      "1/(64*pi)"
+    ],
+    "missing_final_divisor": "9*sqrt(6)/8",
+    "repeated_divisor": "9*sqrt(6)/32"
+  }
+}

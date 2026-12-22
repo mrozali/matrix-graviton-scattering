@@ -1,0 +1,32 @@
+name: verify
+
+# On every push: the file digests, the quick claim checks from the stored records, and ./verify.sh quick (worked example,
+# signs of the interference, dimensions, recurrence and pole identities). See environment/README.md for the longer runs.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Install the pinned packages
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -r environment/requirements.txt
+      - name: Digests and stored records
+        run: |
+          PYTHON=.venv/bin/python ./verify.sh hashes
+          .venv/bin/python -B code/figure-reproduction/quick_checks.py
+      - name: Quick calculation
+        run: PYTHON=.venv/bin/python ./verify.sh quick

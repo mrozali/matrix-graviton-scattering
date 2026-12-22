@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript for the physics and the companion note for the software."
+type: software
+title: "Reproducing graviton scattering and spatial rotations in Matrix theory"
+authors:
+  - family-names: "Rozali"
+    given-names: "Moshe"
+    affiliation: "Department of Physics and Astronomy, University of British Columbia"
+license: CC-BY-4.0
+version: "1.0.0"
+preferred-citation:
+  type: unpublished
+  title: "Graviton scattering in Matrix theory — Arbitrary longitudinal momentum transfer and the emergence of full rotational invariance"
+  authors:
+    - family-names: "Rozali"
+      given-names: "Moshe"
+  year: 2026
