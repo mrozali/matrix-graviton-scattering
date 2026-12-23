@@ -16,7 +16,7 @@ Section 7 takes the large-$N$ limit **after** extracting the threshold coefficie
 
 ## Talk to this paper
 
-This paper is published with an AI agent, following the [Agentic Publication Protocol](https://github.com/LionSR/AgenticPublicationProtocol). Clone this repository and open it in an AI coding agent to ask questions about the paper and to run its checks. Claude Code, Codex and other agents that read `AGENTS.md` pick up the paper automatically.
+This paper is published with an AI agent, following the [Agentic Publication Protocol](https://github.com/LionSR/AgenticPublicationProtocol). Clone it with `git clone https://github.com/mrozali/matrix-graviton-scattering` and open the folder in an AI coding agent to ask questions about the paper and to run its checks. Claude Code, Codex and other agents that read `AGENTS.md` pick up the paper automatically.
 
 ## Where to start
 
