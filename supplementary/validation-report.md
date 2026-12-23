@@ -4,7 +4,7 @@ Local checks on 18, 20 and 22 December 2026 used the environment in [environment
 
 ## Documents
 
-Both documents were rebuilt in isolated directories using the distributed sources. The resulting page counts and whitespace-normalized page text matched the supplied PDFs. The paper has 63 PDF pages, with 43 numbered pages of main text including acknowledgments. The technical note has 36 pages, including the fixed-rank argument in Section S1.4. The build had no unresolved references, missing citations, duplicate labels or overfull boxes. The unmodified JHEP style produces a harmless hyperref warning about the obsolete pagecolor option.
+Both documents were rebuilt in isolated directories using the distributed sources. The resulting page counts and whitespace-normalized page text matched the supplied PDFs. The paper has 64 PDF pages, with 43 numbered pages of main text including acknowledgments. The technical note has 36 pages, including the fixed-rank argument in Section S1.4. The build had no unresolved references, missing citations, duplicate labels or overfull boxes. The unmodified JHEP style produces a harmless hyperref warning about the obsolete pagecolor option.
 
 The local audit checked the internal destinations of all PDF links and the references between the paper, note, programs and records. Page inspection covered the diagrams, equations, tables and page breaks. The PDFs contain no attachments.
 

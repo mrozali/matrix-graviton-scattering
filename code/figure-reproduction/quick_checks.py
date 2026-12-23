@@ -1,14 +1,16 @@
-"""Quick claim checks: the numbers printed in the paper against the stored records and closed formulas.
+"""Quick claim checks: numbers printed in the paper against closed formulas and stored records.
 
     python code/figure-reproduction/quick_checks.py
 
-Uses the Python standard library only and takes about a second. It reads data/rotatedcaps.json, data/stretched_review.json
-and data/sixthforce.json, which ./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
+Uses the Python standard library only and takes about a second. The ratios, the dimensions and the rotation parameters
+are evaluated here. For the rest it reads data/rotatedcaps.json, data/stretched_review.json
+and data/sixthforce.json, which
+./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
 import json
 import sys
 from decimal import Decimal
 from fractions import Fraction as F
-from math import isclose, sqrt
+from math import sqrt
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -43,11 +45,6 @@ w = weight2(4, 3, 2)
 report("(3.7) and Table 3, ratio of the two coupling products in (4,1) -> (3,2)", "4/sqrt(3) = 2.309401",
        f"sqrt({w}) = {sqrt(w):.6f}", w == F(16, 3))
 
-# Table 3: the entry for emission of one D0-brane is the square of the general splitting at (a, b) = (A-1, 1).
-general = all(isclose(sqrt(A) * (A - 1)**1.5, (A**0.25 * (A - 1)**0.75)**2, rel_tol=1e-13) for A in range(2, 65))
-report("Table 3, emission of one D0-brane against the general splitting, A = 2 to 64", "4 pi^4 sqrt(A) (A-1)^(3/2) from both entries",
-       "equal" if general else "different", general)
-
 # (6.3) at rank four.
 s = load("stretched_review")
 got = s["packets"][-1]["ratio"]
@@ -56,12 +53,10 @@ report("(6.3), (3,1) -> (2,2) against the two elastic coefficients", "9 sqrt(6)/
 report("(6.4), largest residual of the angular tests, degrees 5 to 10", "0", s["packets"][-1]["max_angular_residual"],
        Decimal(s["packets"][-1]["max_angular_residual"]) < Decimal("1e-50"))
 
-# Technical note, force at nine complex colors: the two closed forms of the record at M = 9.
+# Section 5.4: the integrated fourth-order coefficient for M = 3 complex colors, energy minus squared current.
 rec = load("sixthforce")["exact"]
-a, b = (eval(rec[k].replace("/105", ""), {"__builtins__": {}}, {"M": F(9)}) / 105 for k in ("first", "omission"))
-report("force at nine complex colors, the two contributions and their difference (Section 5.4, S4.4 of the note)", "606/7, 669/7, -9",
-       f"{a}, {b}, {a - b}", [str(a), str(b), str(a - b)] == rec["M9"] and a - b == -9)
-
+a, b = (eval(rec[k].replace("/105", ""), {"__builtins__": {}}, {"M": F(3)}) / 105 for k in ("first", "omission"))
+report("Section 5.4, energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
 
 # Section 7: the five SO(9) representations of graviton pairs fill one representation of SO(10).
 def dim(rows, n):

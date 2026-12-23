@@ -27,7 +27,7 @@ The two bibliographies are inline. The paper uses the distributed JHEP style and
 
 ## Status of every figure and table
 
-The diagrams and tables of the paper are typeset in its LaTeX source, so there is no separate plotting script. The commands below test the content of each entry.
+The diagrams and tables of the paper are typeset in its LaTeX source, so there is no separate plotting script. `reproduced` means that the listed command ran and agreed, and the column Content says what it covers. Rebuilding a diagram does not test the physics it shows.
 
 | Item | Content | Command | Inputs | Output | Status |
 |---|---|---|---|---|---|
@@ -35,20 +35,20 @@ The diagrams and tables of the paper are typeset in its LaTeX source, so there i
 | Figure 2 | elastic scattering of a D0-brane, TikZ in `paper/main.tex` | `./verify.sh paper` | `paper/main.tex` | as above | reproduced |
 | Figure 3 | the splittings at rank six, TikZ in `paper/main.tex` | `./verify.sh paper` | `paper/main.tex` | as above | reproduced |
 | Table 1 | the two contributions to elastic scattering | `./verify.sh core` (records `elasticward`, `transfer_review`) | none | compared with `data/elasticward.json`, `data/transfer_review.json` | reproduced |
-| Table 2 | the two exchanges in $(4,1)\to(3,2)$ | `python code/figure-reproduction/quick_checks.py` | none | printed | reproduced |
-| Table 3 | summary of Sections 2 and 3 | `python code/figure-reproduction/quick_checks.py` for the entries with closed formulas, `./verify.sh quick` for the relative weight at real angles | none | printed | reproduced |
-| Table 4 | the two rotated beams at six ranks | `python code/figure-reproduction/quick_checks.py` from the stored record, `./verify.sh core` recomputes it | `data/rotatedcaps.json` | printed, and compared with the record | reproduced |
+| Table 2 | the two exchanges in $(4,1)\to(3,2)$. The check covers the two rotation parameters, the other rows are definitions | `python3 code/figure-reproduction/quick_checks.py` | none | printed | reproduced |
+| Table 3 | summary of Sections 2 and 3. The checks cover the relative weight of the two exchanges and, through the pole strengths, the general splitting. The other rows are derived in the text and have no script | `./verify.sh quick` | none | printed | reproduced |
+| Table 4 | the two rotated beams at six ranks | `python3 code/figure-reproduction/quick_checks.py` from the stored record, `./verify.sh core` recomputes it | `data/rotatedcaps.json` | printed, and compared with the record | reproduced |
 
 ## Quick claim checks
 
-`python code/figure-reproduction/quick_checks.py` uses the standard library only, takes about a second and prints each number of the paper next to the observed one. The entries below give what to expect.
+`python3 code/figure-reproduction/quick_checks.py` uses the standard library only, takes about a second and compares numbers of the paper with closed formulas and stored records. The entries below give what to expect.
 
 | Claim | Paper | Command | Expected | Evidence |
 |---|---|---|---|---|
-| Two interfering exchanges fix the relative weight of the couplings | (3.7), Table 3 | `quick_checks.py`, and `python -B code/scripts/physicalchecks.py` for the real-angle calculation | $\sqrt{16/3}=2.309401$, and `U2/U1 from real angles 2.3094010767585` | closed formula, and integration at real angles that does not use it |
+| Two interfering exchanges fix the relative weight of the couplings | (3.7), Table 3 | `quick_checks.py`, and `python3 -B code/scripts/physicalchecks.py` for the real-angle calculation | $\sqrt{16/3}=2.309401$, and `U2/U1 from real angles 2.3094010767585` | closed formula, and integration at real angles that does not use it |
 | Transfer at rank four against two elastic measurements | (6.3) | `quick_checks.py`, `./verify.sh quick` recomputes it | `1.37783798031553768` at 56 and 96 nodes, against $9\sqrt6/16$ | stored record and fresh integration with the supplied currents |
 | Both pole strengths agree with supergravity for every change of partition | (1.1) | `./verify.sh quick` | `residues for 10416 changes of partition`, through total rank 64 | exact algebra with the derived couplings |
 | Five representations of $SO(9)$ fill one of $SO(10)$ | Section 7 | `quick_checks.py` | `450 + 2772 + 8748 + 18018 + 22932 = 52920` | Weyl dimension formula |
-| The two rotated beams approach the same limit | (7.5), Table 4 | `quick_checks.py` | twelve deviations as printed, from `0.34117` at rank 24 to `-6.528e-11` at rank 768 | stored record of the derived threshold kernel |
+| The two rotated beams approach the same limit | (7.5), Table 4 | `quick_checks.py` | twelve deviations as printed, from `0.34117` at rank 24 to `-6.528e-11` at rank 768 | stored record of the derived threshold kernel, at 256 polar nodes. At $N=768$ the first entry is $-6.530$, $-6.530$ and $-6.528\times10^{-11}$ at 96, 156 and 256 nodes, so its fourth digit is not converged |
 
-What no script checks: the tails of the normalized bound states, the uniformity of the current estimates on the extended states and the matching in the physical continuum. These are assumptions of the paper (Section 6.1), and a successful run does not test them.
+What no script checks: the tails of the normalized bound states, the uniformity of the current estimates on the extended states and the matching in the physical continuum. These are assumptions of the paper (Section 6.1), and a successful run does not test them. `python3` stands for the interpreter of the environment, see [`../../environment/README.md`](../../environment/README.md). `./verify.sh paper` also needs latexmk with pdfLaTeX, and `pdftotext`.
