@@ -1,4 +1,4 @@
-"""Spectral checks of the ordered term in Sec. 5.2, Eqs. (5.2) and (5.4).
+"""Spectral checks of the ordered term in Sec. 5.3, Eq. (5.7), and Eq. (5.2).
 
 Integrate over the two time triangles directly, in each charge eigenmode.
 Tests signs and endpoint terms only. No input here models a BFSS continuum.

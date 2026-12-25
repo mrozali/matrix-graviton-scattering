@@ -1,4 +1,4 @@
-"""Check the density and orbit terms of Sec. 5.2 before spin projection.
+"""Check the density and orbit terms of Sec. S2.5 before spin projection.
 
 Differentiate all columns of the Cartesian cofactor on a rotating slice.
 The gauge contribution is computed separately in the adjoint representation.

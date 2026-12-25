@@ -1,4 +1,4 @@
-"""Spin transport for coherent two-graviton experiments, Sec. 7.2.
+"""Spin transport for coherent two-graviton experiments, Secs. S5.2 and S5.3 of the note.
 
 Build the two actual massive Clifford registers. Form the 44 of Spin(9)
 in each and the lift of the charge transformation with its graded signs.

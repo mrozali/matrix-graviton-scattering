@@ -8,32 +8,28 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DOCS = [
     ("paper", "main", ["jheppub.sty"], [
-        "Figure 1. Two ways of scattering", "Figure 2. Elastic scattering of a D0-brane",
+        "Figure 1. Intermediate states in (4, 1)", "Figure 2. Elastic scattering of a D0-brane",
         "(a) Long-range interaction", "(b) Constituent exchange",
         "Table 1. Contributions to elastic (A, 1) scattering", "Table 2. The two exchanges in", "Fig. 2(a) direct interaction",
         "Fig. 2(b) constituent exchange", "Figure 3. Splittings of a rank-six graviton.",
-        "Table 3. Graviton splitting from elastic scattering.", "Relative weight of the two exchanges",
-        "4 Scattering states in Matrix theory", "The splitting current.", "The Born–Oppenheimer expansion.",
-        "4.2.1 Dressing of the scattering states", "Virtual string excitations.",
-        "Internal excitations of the gravitons.", "4.2.2 The effective interaction",
-        "4.3 The length scales of constituent exchange",
+        "Table 3. Graviton splitting from elastic scattering.", "Figure 4. (a) The cutoff retains part of the tail",
+        "4 A scattering formalism for Matrix theory", "4.2.1 Dressing of the scattering states",
+        "4.2.2 The effective interaction", "4.3 The length scales of constituent exchange",
         "The internal size of the gravitons.", "The separation between the gravitons.",
-        "5 Constituent exchange and the long-range interaction",
-        "5.1 Spectator independence of the splitting amplitude", "5.2 The three-graviton intermediate state",
-        "5.3 The emergence of the graviton propagator",
-        "The local splitting amplitude.", "Propagation through the full Matrix theory continuum.",
-        "5.4 The long-range interaction of dressed gravitons",
-        "Internal motion.", "Relative motion.", "(5.8)", "(5.12)", "(B.1)", "(B.2)", "(B.7)",
-        "6 The scattering amplitude and comparison with supergravity",
-        "6.1 Possible continuum corrections to the leading amplitude",
-        "6.2 The angular distribution after momentum transfer",
-        "7 Emergence of full rotational invariance", "8 Discussion",
-        "(5.3)", "(5.11)", "(6.1)", "(6.2)", "(6.3)", "(6.4)", "(6.5)", "(6.6)", "(6.7)", "(6.8)",
-        "(7.4)", "(7.5)", "Table 4. Relative deviation", "3.867", "(B.9)", "(D.1)", "(D.2)", "(A.3)", "(A.5)", "(A.6)", "(E.1)", "(E.2)", "(E.3)", "(E.4)", "(E.5)",
+        "5 The three-graviton description of constituent exchange", "5.1 The effective three-graviton description",
+        "5.2 From bound-state tails to light-cone perturbation theory", "5.3 Validity of the three-graviton approximation",
+        "(5.2)", "(5.3)", "(5.4)", "(5.5)", "(5.6)", "(5.7)",
+        "6 The four-graviton amplitude at finite N",
+        "6.1 Graviton scattering with arbitrary longitudinal momentum transfer", "6.2 The emergence of crossing symmetry",
+        "6.3 Agreement with eleven-dimensional supergravity", "(6.1)", "(6.2)", "(6.3)", "(6.4)",
+        "7 Full rotational invariance at large N", "(7.1)", "(7.2)", "(7.3)", "8 Discussion",
+        "(A.2)", "(A.3)", "(A.4)", "(A.5)", "(B.1)", "(B.2)", "(B.7)", "(C.1)", "(C.3)", "(D.1)", "(D.2)", "(D.3)", "(D.4)", "(D.5)",
         "Reproducing graviton scattering and spatial rotations in Matrix theory"]),
     ("supplementary", "technical-note", [], [
-        "Value rounded for display", "Total per color", "1.377837980315538",
-        "Guide to the calculations", "Testing the angular distribution", "Accuracy of the two beam integrals.", "(S1.1a)", "(S2.28b)", "(S3.6)", "(S4.4)", "(S5.4)"])
+        "Value rounded for display", "Total per color", "Testing the angular distribution",
+        "Guide to the calculations", "From a local splitting to the outgoing pair", "(S1.1a)", "(S1.12)", "(S2.28b)", "(S3.6)", "(S3.10)",
+        "Comparing a splitting beside different spectators", "The single graviton in the polarized amplitude", "(S4.4)", "(S5.4)",
+        "Table S1: Relative deviations", "Accuracy of the two beam integrals."])
 ]
 
 

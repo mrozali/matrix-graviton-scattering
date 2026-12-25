@@ -1,4 +1,4 @@
-"""Local current versus ordered evolution, Sec. 5.2.
+"""Local current versus ordered evolution, Sec. 5.3 and Appendix D.
 
 Independent finite spectral stress test. Both signs are integrated directly
 in the eigenbasis, including resonant terms. No BFSS profiles are sampled.

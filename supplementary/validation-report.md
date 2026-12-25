@@ -1,24 +1,24 @@
 # Validation of the distributed calculations
 
-Local checks on 18, 20 and 22 December 2026 used the environment in [environment/README.md](../environment/README.md). The two PDFs and the numerical calculations were tested separately.
+Local checks on 18, 20, 22 and 25 December 2026 used the environment in [environment/README.md](../environment/README.md). The two PDFs and the numerical calculations were tested separately.
 
 ## Documents
 
-Both documents were rebuilt in isolated directories using the distributed sources. The resulting page counts and whitespace-normalized page text matched the supplied PDFs. The paper has 64 PDF pages, with 43 numbered pages of main text including acknowledgments. The technical note has 36 pages, including the fixed-rank argument in Section S1.4. The build had no unresolved references, missing citations, duplicate labels or overfull boxes. The unmodified JHEP style produces a harmless hyperref warning about the obsolete pagecolor option.
+Both documents were rebuilt in isolated directories using the distributed sources. The resulting page counts and whitespace-normalized page text matched the supplied PDFs. The paper has 53 PDF pages, with 40 numbered pages of main text including acknowledgments. The technical note has 47 pages, including the fixed-rank argument in Section S1.4 and the propagation estimates in Section S1.5. The build had no unresolved references, missing citations, duplicate labels or overfull boxes. The unmodified JHEP style produces a harmless hyperref warning about the obsolete pagecolor option.
 
-The local audit checked the internal destinations of all PDF links and the references between the paper, note, programs and records. Page inspection covered the diagrams, equations, tables and page breaks. The PDFs contain no attachments.
+The local audit checked the internal destinations of all PDF links and the references between the paper, note, programs and records. Page inspection of the 22 December version covered the diagrams, equations, tables and page breaks. The PDFs contain no attachments.
 
 ## Computational coverage
 
 A core replay regenerated 26 numerical records in a new directory. All 26 matched the reference bytes on the test machine. The separate rank-seven oscillator replay reproduced the remaining record byte for byte. Together these runs cover all 27 records. The tests include the following calculations.
 
 - The marked-opening test enumerates 936 choices of daughters and spectator. The projected ratios in the rank-four, rank-five and rank-seven examples agree with 1, 4 divided by the square root of 3, and the square root of 6 respectively. An independent symbolic calculation checks the signed cubic coefficient.
-- The rank-four wavepacket calculation gives 1.377837980315538 for the ratio of squared transfer strength to the two force coefficients. The two angular integrations use 56 and 96 nodes. The new tests in (6.4)–(6.5) use the unreconstructed exchange moments of degrees 3 through 12. We obtained the weights and the two responses to regular terms by exact polynomial integration. Applying the normalized harmonic recurrence separately to the numerical moments gave residuals below 5 × 10⁻⁵⁶ in units of the product of couplings, with 55 decimal digits of working precision. This checks the cancellation for the supplied currents.
+- The rank-four wavepacket calculation gives 1.377837980315538 for the ratio of squared transfer strength to the two force coefficients. The two angular integrations use 56 and 96 nodes. The angular tests on p. 6 of the note use the unreconstructed exchange moments of degrees 3 through 12. We obtained the weights and the two responses to regular terms by exact polynomial integration. Applying the normalized harmonic recurrence separately to the numerical moments gave residuals below 5 × 10⁻⁵⁶ in units of the product of couplings, with 55 decimal digits of working precision. This checks the cancellation for the supplied currents.
 - The rank-seven calculation tested 5,832 and 9,720 mixed products in the two external channels. The maximum residual on these products was below 2.1 × 10⁻¹⁵. In the normalization of the local test, omitting the Gauss contribution or the internal derivative in the relevant components gave errors exceeding 5 and 7 respectively.
 - The order-six force calculation gives 606/7 − 669/7 = −9 for nine complex colors. The term with the minus sign is the squared current.
 - The algebraic check covers both pole strengths for 10,416 changes of partition through total rank 64. The 961 adjacent links refer to a separate check through parent rank 64.
 - The five dimensions of the pure graviton multiplet add to 52,920. In the spin calculation the largest absolute discrepancy of the transported overlap was below 4 × 10⁻¹⁵.
-- At 19 ranks the largest change in either beam ratio between the lower orders of angular quadrature and the 256-node reference was below 3 × 10⁻¹⁴. The continuum integral gives 3.866976716395 × 10⁻¹⁶. All twelve relative deviations round to the values printed in Table 4.
+- At 19 ranks the largest change in either beam ratio between the lower orders of angular quadrature and the 256-node reference was below 3 × 10⁻¹⁴. The continuum integral gives 3.866976716395 × 10⁻¹⁶. All twelve relative deviations round to the values printed in Table S1 of the note. At rank 768 the first beam gives −6.530, −6.530 and −6.528 in units of 10⁻¹¹ at 96, 156 and 256 nodes. We therefore quote three digits.
 
 ## Reproduction criteria
 
@@ -26,4 +26,4 @@ The driver compares every key, list length and exact field. The numerical tolera
 
 ## Scope
 
-The oscillator calculations evaluate operators, local wave corrections and test configurations. The propagation tests use controlled examples. The normalized bound-state tail, the uniformity of the current estimates on the extended states and the matching in the physical continuum are inputs to the argument. Section 6.1 of the paper explains their effect. The angular computation integrates the derived threshold kernel. It is not a numerical solution of the finite-energy BFSS scattering problem.
+The oscillator calculations evaluate operators, local wave corrections and test configurations. The propagation tests use controlled examples. The normalized bound-state tail, the uniformity of the current estimates on the extended states and the matching in the physical continuum are inputs to the argument. Section 6.3 of the paper explains their effect. The angular computation integrates the derived threshold kernel. It is not a numerical solution of the finite-energy BFSS scattering problem.

@@ -61,18 +61,19 @@ def caps():
     assert abs(data[-1]['ref']/3.866976716395e-16-1)<1e-13
     assert max(r['max_change'] for r in data[:-1])<3.e-14
     rows={r['N']:r['ratios'] for r in data[-1]['grid']}
-    # Values as printed in Table 4. The first two rows use five or
-    # six digits after the decimal point, the others four significant digits.
+    # Values as printed in Table S1 of the technical note. The first two rows use
+    # five or six digits after the decimal point, the others four significant digits.
+    # At rank 768 the fourth digit of the first entry depends on the number of nodes.
     table={24: ("0.34117", "0.50623"),
            48: ("-0.003523", "-0.012369"),
            96: ("-1.769e-04", "-5.272e-04"),
            192: ("7.532e-07", "-1.359e-06"),
            384: ("1.929e-08", "-8.148e-08"),
-           768: ("-6.528e-11", "-2.469e-10")}
+           768: ("-6.53e-11", "-2.469e-10")}
     results={}
     for n, expected in table.items():
-        fmt = {24: ".5f", 48: ".6f"}.get(n, ".3e")
-        calculated = tuple(format(v-1,fmt) for v in rows[n])
+        fmt = {24: (".5f",".5f"), 48: (".6f",".6f"), 768: (".2e",".3e")}.get(n, (".3e",".3e"))
+        calculated = tuple(format(v-1,f) for v,f in zip(rows[n],fmt))
         assert calculated == expected, (n,calculated,expected)
         results[n] = calculated
     return results

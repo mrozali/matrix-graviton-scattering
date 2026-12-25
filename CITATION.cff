@@ -11,7 +11,7 @@ repository-code: "https://github.com/mrozali/matrix-graviton-scattering"
 version: "1.0.0"
 preferred-citation:
   type: unpublished
-  title: "Graviton scattering in Matrix theory — Arbitrary longitudinal momentum transfer and the emergence of full rotational invariance"
+  title: "Low-energy graviton scattering in Matrix theory — Locality, crossing symmetry and full rotational invariance"
   authors:
     - family-names: "Rozali"
       given-names: "Moshe"

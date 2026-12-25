@@ -1,4 +1,4 @@
-"""Quick claim checks: numbers printed in the paper against closed formulas and stored records.
+"""Quick claim checks: numbers printed in the paper and the technical note against closed formulas and stored records.
 
     python code/figure-reproduction/quick_checks.py
 
@@ -45,20 +45,22 @@ w = weight2(4, 3, 2)
 report("(3.7) and Table 3, ratio of the two coupling products in (4,1) -> (3,2)", "4/sqrt(3) = 2.309401",
        f"sqrt({w}) = {sqrt(w):.6f}", w == F(16, 3))
 
-# (6.3) at rank four.
-s = load("stretched_review")
-got = s["packets"][-1]["ratio"]
-report("(6.3), (3,1) -> (2,2) against the two elastic coefficients", "9 sqrt(6)/16 = 1.377838", got,
-       abs(Decimal(got) - 9 * Decimal(6).sqrt() / 16) < Decimal("1e-14"))
-report("(6.4), largest residual of the angular tests, degrees 5 to 10", "0", s["packets"][-1]["max_angular_residual"],
-       Decimal(s["packets"][-1]["max_angular_residual"]) < Decimal("1e-50"))
+# Page 3 of the note: the exchange in (3,1) -> (2,2) and the two elastic strengths behind it, from 96 nodes.
+s = load("stretched_review")["packets"][-1]
+for label, exact, form, got in [
+        ("elastic strength at A = 2, G/C", -3 * Decimal(3).sqrt() / 2, "-3 sqrt(3)/2", s["elastic"][0]),
+        ("elastic strength at A = 3, G/C", -32 * Decimal(2).sqrt() / 9, "-32 sqrt(2)/9", s["elastic"][1]),
+        ("(3,1) -> (2,2), partial waves 3 to 12 against (1.1)", -3 * Decimal(6).sqrt() / 16, "-3 sqrt(6)/16", s["orientations"])]:
+    report(f"Note p. 3, {label}", f"{form} = {exact:.15f}", got, abs(Decimal(got) - exact) < Decimal("1e-14"))
+report("Note pp. 3 and 6, largest residual of the angular tests, degrees 5 to 10", "0", s["max_angular_residual"],
+       Decimal(s["max_angular_residual"]) < Decimal("1e-50"))
 
-# Section 5.4: the integrated fourth-order coefficient for M = 3 complex colors, energy minus squared current.
+# Appendix B: the integrated fourth-order coefficient for M = 3 complex colors, energy minus squared current.
 rec = load("sixthforce")["exact"]
 a, b = (eval(rec[k].replace("/105", ""), {"__builtins__": {}}, {"M": F(3)}) / 105 for k in ("first", "omission"))
-report("Section 5.4, energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
+report("(B.1) and Section S4.4 of the note, energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
 
-# Section 7: the five SO(9) representations of graviton pairs fill one representation of SO(10).
+# Section S5.2 of the note: the five SO(9) representations of graviton pairs fill one representation of SO(10).
 def dim(rows, n):
     """Weyl dimension of the SO(n) representation with the given highest weight."""
     r = n // 2
@@ -75,19 +77,19 @@ def dim(rows, n):
 
 
 parts, whole = [dim([4, j], 9) for j in range(5)], dim([4, 4], 10)
-report("Section 7, dimensions of (4,j) of SO(9), j = 0 to 4, and of (4,4) of SO(10)", "52920", f"{' + '.join(map(str, parts))} = {sum(parts)}, {whole}",
+report("Note S5.2, dimensions of (4,j) of SO(9), j = 0 to 4, and of (4,4) of SO(10)", "52920", f"{' + '.join(map(str, parts))} = {sum(parts)}, {whole}",
        sum(parts) == whole == 52920)
 
-# Table 4.
-TABLE4 = {24: ("0.34117", "0.50623"), 48: ("-0.003523", "-0.012369"), 96: ("-1.769e-04", "-5.272e-04"),
-          192: ("7.532e-07", "-1.359e-06"), 384: ("1.929e-08", "-8.148e-08"), 768: ("-6.528e-11", "-2.469e-10")}
+# Table S1 of the note. At rank 768 the fourth digit of the first entry depends on the number of nodes.
+TABLE = {24: ("0.34117", "0.50623"), 48: ("-0.003523", "-0.012369"), 96: ("-1.769e-04", "-5.272e-04"),
+          192: ("7.532e-07", "-1.359e-06"), 384: ("1.929e-08", "-8.148e-08"), 768: ("-6.53e-11", "-2.469e-10")}
 last = load("rotatedcaps")[-1]
 rows = {r["N"]: r["ratios"] for r in last["grid"]}
-for n, paper in TABLE4.items():
-    fmt = {24: ".5f", 48: ".6f"}.get(n, ".3e")
-    got = tuple(format(v - 1, fmt) for v in rows[n])
-    report(f"Table 4, N = {n}", " and ".join(paper), " and ".join(got), got == paper)
-report("Section 7, continuum integral of the rotated beams", "3.867e-16", f"{last['ref']:.12e}", f"{last['ref']:.3e}" == "3.867e-16")
+for n, paper in TABLE.items():
+    fmt = {24: (".5f", ".5f"), 48: (".6f", ".6f"), 768: (".2e", ".3e")}.get(n, (".3e", ".3e"))
+    got = tuple(format(v - 1, f) for v, f in zip(rows[n], fmt))
+    report(f"Table S1, N = {n}", " and ".join(paper), " and ".join(got), got == paper)
+report("(S5.8), continuum integral of the rotated beams", "3.866976716395e-16", f"{last['ref']:.12e}", f"{last['ref']:.12e}" == "3.866976716395e-16")
 
 print("RESULT: PASS" if bad == 0 else f"RESULT: FAIL ({bad})")
 sys.exit(bad)

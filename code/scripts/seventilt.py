@@ -1,4 +1,4 @@
-"""Exact slice comparison for displaced noncommuting rectangles, Eq. (E.2).
+"""Exact slice comparison for displaced noncommuting rectangles, Sec. S4.2.
 
 Numerical checks of the projected Gaussian, its volume and its distance
 from the physical oscillator line. This calculation never substitutes a

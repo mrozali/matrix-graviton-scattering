@@ -8,8 +8,8 @@ Each record links to the script with the same base name. The [driver](../code/sc
 |---|---|---|
 | What sets the phase of the two routes? | [physicalchecks.py](../code/scripts/physicalchecks.py) | The ordinary trace and supertrace give positive ratios 1, 2.3094010767585 and 2.4494897427832. Changing the relative sign doubles the first contribution in the projected identity. |
 | How do the elastic calibrations propagate? | [rankward.py](../code/scripts/rankward.py) | The signed cubic projection, the rank-five ratio and 961 successive links through parent rank 64. Its final orbital test concerns the degree of a harmonic on the nine-sphere in Section 7. |
-| How many residues and entries are tested? | [transferpaper.py](../code/scripts/transferpaper.py) | Both routes for 10,416 changes of unordered pair to total rank 64, even angular eigenvalues through degree 16 and all 12 printed deviations in Table 4. |
-| What detects a regular addition? | [stretched_review.json](stretched_review.json) | In the crossing record, angular_weights gives the two rows for 1292 times the tests in (6.4). The regular_response matrix multiplies the coefficients of 1 and x², with the same factor of 1292 on the left. In each wavepacket record, max_angular_residual is the largest absolute unscaled test in units of the coupling product for degrees 5 through 10. |
+| How many residues and entries are tested? | [transferpaper.py](../code/scripts/transferpaper.py) | Both routes for 10,416 changes of unordered pair to total rank 64, even angular eigenvalues through degree 16 and all 12 printed deviations in Table S1 of the note. |
+| What detects a regular addition? | [stretched_review.json](stretched_review.json) | In the crossing record, angular_weights gives the two rows for 1292 times the tests N₅ and N₆ on p. 6 of the note. The regular_response matrix multiplies the coefficients of 1 and x², with the same factor of 1292 on the left. In each wavepacket record, max_angular_residual is the largest absolute unscaled test in units of the coupling product for degrees 5 through 10. |
 | Are the rotated beams equally normalized? | [rotatedcaps.json](rotatedcaps.json) | Each group gives the continuum integral, the individual powers of the dot product and both discrete sums. The arrays of ratios use the same continuum denominator. |
 
 The first three scripts print their results. The 27 JSON files below are regression checks. Some names use short labels for the two- and three-D0 states. All physical conventions are those of the paper.
@@ -18,7 +18,7 @@ The first three scripts print their results. The 27 JSON files below are regress
 
 | Record and source | Calculation |
 |---|---|
-| [stretched_review](stretched_review.json) · [source](../code/scripts/stretched_review.py) | Worked example on pp. 1–5 of the note. Hamiltonian, finite inverse, response, contact test, force and wavepacket measurements at two quadrature orders. |
+| [stretched_review](stretched_review.json) · [source](../code/scripts/stretched_review.py) | Worked example on pp. 1–6 of the note. Hamiltonian, finite inverse, response, contact test, force and wavepacket measurements at two quadrature orders. |
 | [traceweights](traceweights.json) · [source](../code/scripts/traceweights.py) | Angular weight at unit radial exponent, including two logarithmic moments. |
 | [elasticward](elasticward.json) · [source](../code/scripts/elasticward.py) | Solve for the two couplings using harmonics of degrees three through twelve. |
 | [transfer_review](transfer_review.json) · [source](../code/scripts/transfer_review.py) | Independent rational interpolation, two force coefficients and the mixed amplitude. |
@@ -37,15 +37,15 @@ The first three scripts print their results. The 27 JSON files below are regress
 | [rankwords](rankwords.json) · [source](../code/scripts/rankwords.py) | Both orders of color multiplication in the variation of the charge, including the longitudinal cancellation. |
 | [sevenosc](sevenosc.json) · [source](../code/scripts/sevenosc.py) | Exhaustive rank-seven calculation. Both external pairs, all sixteen charges and all products across the two blocks. This file is regenerated only in the full run. |
 | [sevenfeedback](sevenfeedback.json) · [source](../code/scripts/sevenfeedback.py) | Power counting for mixed slow terms and an order beyond the cancellation as a control. |
-| [dimer_matching](dimer_matching.json) · [source](../code/scripts/dimer_matching.py) | Split a rank-two state beside two different spectators. The detector field implements the weights of (5.3). |
+| [dimer_matching](dimer_matching.json) · [source](../code/scripts/dimer_matching.py) | Split a rank-two state beside two different spectators. The detector field implements the weights of (S1.12) in the note. |
 | [sevenmatch](sevenmatch.json) · [source](../code/scripts/sevenmatch.py) | Two descriptions of the same matrix point and the orientation of the filled fermion line. |
-| [seventilt](seventilt.json) · [source](../code/scripts/seventilt.py) | Projected precision, volume factor and transverse slice in (E.2). |
+| [seventilt](seventilt.json) · [source](../code/scripts/seventilt.py) | Projected precision, volume factor and transverse slice in Section S4.2 of the note. |
 | [sevenphase](sevenphase.json) · [source](../code/scripts/sevenphase.py) | Local phase of a product of polar-projected frames and a seventh-order example. |
 | [continuum_pairing](continuum_pairing.json) · [source](../code/scripts/continuum_pairing.py) | Ordered time integrals with both signs. Includes a resonant example showing why a divided source alone is insufficient. |
 | [local_propagation](local_propagation.json) · [source](../code/scripts/local_propagation.py) | Endpoint and cutoff-derivative checks for the passage from a local current to a propagated wave. |
 | [surface_contact](surface_contact.json) · [source](../code/scripts/surface_contact.py) | Trace of the contact terms and the deficit after projection onto measured angular moments. |
 
-## The force, Section 5.4 and Appendix B
+## The force, Appendix B
 
 | Record and source | Calculation |
 |---|---|
@@ -54,7 +54,7 @@ The first three scripts print their results. The 27 JSON files below are regress
 | [movingenergy](movingenergy.json) · [source](../code/scripts/movingenergy.py) | Integrated mode energies on a straight trajectory and the spatial Fourier coefficient. |
 | [sixthforce](sixthforce.json) · [source](../code/scripts/sixthforce.py) | Occupation basis and sixteen-charge comparison for the quadratic velocity response. At nine complex colors the difference is 606/7 − 669/7 = −9. |
 
-## Spatial rotations, Section 7 and Appendix D
+## Spatial rotations, Section 7 and Section S5 of the note
 
 | Record and source | Calculation |
 |---|---|

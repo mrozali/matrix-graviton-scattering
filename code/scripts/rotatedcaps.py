@@ -1,4 +1,4 @@
-"""Disjoint fixed-angle beams with pure graviton polarizations, Sec. 7.3 and Appendix D.
+"""Disjoint fixed-angle beams with pure graviton polarizations, Sec. S5.3 of the note.
 
 Expand in the small, bounded dot product only. Contract the two transverse
 spheres first, keeping the rank sums and finite aperture. Independently

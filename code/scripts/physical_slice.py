@@ -1,4 +1,4 @@
-"""Cartesian test of the charge in Sec. S2.5 and the tilt in Eq. (B.2).
+"""Cartesian test of the charge in Sec. S2.5 and the tilt in Eq. (S3.10).
 
 Use the full real SU(N) tangent map, with the off-block group parameter
 in units of 1/R. Compare with the cotangent reduction on *all* derivative

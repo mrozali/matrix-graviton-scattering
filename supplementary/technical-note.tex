@@ -19,7 +19,6 @@
 \newcommand{\Otr}{\mathcal O}
 \newcommand{\Ptr}{\mathcal P}
 \newcommand{\PP}{\mathbb P}
-\newcommand{\Rcal}{\mathcal R}
 \newcommand{\run}[1]{\par\medskip\noindent{\color{sea}\sffamily\bfseries Reproduction.\enspace}#1\par}
 \newcommand{\ii}{\mathrm i}
 \newcommand{\one}{\mathbf 1}
@@ -44,6 +43,7 @@
 \widowpenalty=5000
 \numberwithin{equation}{section}
 \renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
 \raggedbottom
 \begin{document}
 \thispagestyle{plain}
@@ -51,10 +51,10 @@
 \medskip
 \noindent Moshe Rozali\hfill{\small Department of Physics and Astronomy, UBC}\par
 \smallskip
-\noindent{\small Companion to \emph{Graviton scattering in Matrix theory --- Arbitrary longitudinal momentum transfer and the emergence of full rotational invariance}.\\
+\noindent{\small Companion to \emph{Low-energy graviton scattering in Matrix theory --- Locality, crossing symmetry and full rotational invariance}.\\
 References beginning with S are local. See p.~\pageref{note:guide} for a guide to the calculations.}
-\topic{1\quad How does elastic scattering fix the first transfer?}
-What is the size of a collision that transfers a D0-brane? For $(3,1)\to(2,2)$ write $T/p^2=\A/(1-3x^2/4)$ at threshold, where $x$ is the cosine of the transverse angle. We work out this example of (1.1) from the elastic $(2,1)$ and $(3,1)$ reactions. Section~\ref{note:general} extends the calculation to unequal transfers and Section~\ref{note:angles} tests the rotation of the external momenta and spins.
+\topic{1\quad Normalization of the angular test}
+For the angular test proposed in the Discussion of the paper we use $(3,1)\to(2,2)$. In this case $Z=\sqrt3\,x/2$, where $x$ is the cosine of the transverse scattering angle. We write $T/p^2=\A/(1-3x^2/4)$ at threshold and check the normalization of the two vertices using elastic scattering. Section~\ref{note:general} extends the calculation to unequal transfers and Section~\ref{note:angles} tests the rotation of the external momenta and spins.
 
 For two blocks of ranks $a,b$ with transverse center-of-mass positions $\mathbf R_1,\mathbf R_2$, the relative kinetic energy in the units of the paper is $\mu_{ab}|\dot{\mathbf R}_1-\dot{\mathbf R}_2|^2/2$. Thus we take
 \[
@@ -70,25 +70,17 @@ For the two elastic processes take $a=2,3$, $r=-1/a$ and $d=\sqrt{1-r^2}$. Put $
 In units of $p^2$, the long-range interaction gives $C_{a1}/4$ and exchange gives $-rG_a/(8d^3)$. Their sum must vanish. With the identical-particle factors in (2.4), (3.5) gives
 \[
 \begin{array}{c|c|c|c}
- a&G_a&G_a/C_{a1}&G_a/\pi^4\ \text{using (5.12)}\\ \hline
+ a&G_a&G_a/C_{a1}&G_a/\pi^4\ \text{using (B.7)}\\ \hline
  2&2|g_{11}|^2&-3\sqrt3/2&4\sqrt2\\
  3&|g_{21}|^2&-32\sqrt2/9&8\sqrt6
 \end{array}
 \]
-Each orientation of the intact pair has unit weight. Provided the normalized splitting $g_{11}$ is the same with either spectator, (3.2) together with (6.2) gives the ratio (6.3),
-\[
- \Rcal\equiv\frac{|\A|^2}{C_{21}C_{31}}
- =\frac12\left(\frac{3\sqrt6}{16}\right)^2
- \frac{G_2}{C_{21}}\frac{G_3}{C_{31}}=\frac{9\sqrt6}{16}.
-\]
-The factor $1/2$ comes from $G_2$. Dividing again for the two identical outgoing gravitons would count the projection twice.
-
-\paragraph{Check against the protected vertex.}
-In (B.9) set $M=a+b$, $ab=M\mu$ and $\Delta^2=M^2\mu\,p_9^2$. The momentum and state factors give $\mu^{9/4}M^2\Delta^2/[(ab)^2\sqrt{abM}\,p_9^2]=M\mu^{3/4}$. The remaining factor is $(2\pi)^{7/2}\ell_{11}^{9/2}/2=2\pi^2$, including the circular polarization. For identical daughters we divide the squared coupling by two, in agreement with (6.6).
+\paragraph{Check against the four-graviton amplitude.}
+For $(3,1)\to(2,2)$ we have $\mu_I=3/4$, $\mu_F=1$ and $\nu_I\nu_F=2$. With $s=4p^2$ and $G_{11}=2\pi^4$, the tree amplitude (6.3) gives $\mathcal M=-256\pi^5p^2/(1-3x^2/4)$. Multiplying by $(3/4)^{9/4}/(8\pi\sqrt{24})$ as in (6.4) gives $\A=-3^{7/4}\pi^4/2$, in agreement with (6.2).
 
 \newpage
 \topic{2\quad A measurement using only real momenta}
-Here we check the wavepacket construction of Appendix~C independently. Varying the energy at fixed angle also varies the momentum transfer, so the unknown functions $F_0(Q^2)$ and $F_1(Q^2)$ in Section~5.4 could contaminate the measurement.
+Here we check the construction of Appendix~C and Section~\ref{note:interpolate} independently. Varying the energy at fixed angle also varies the momentum transfer, so the unknown functions $F_0(Q^2)$ and $F_1(Q^2)$ in Appendix~B of the paper could contaminate the measurement.
 
 Write $p^2=p_0^2m$ inside the wavepacket, where $p_0$ is the reference scale. Holding $Q^2=4p_0^2my$ fixed amounts to fixing $u=my$. For the angular measure $140y^3(1-y)^3\dd y$ and $\operatorname{Re}s>-4$ we have
 \[
@@ -111,7 +103,7 @@ We can also compute $H_1$ directly. The zeros of $M_z(t)=\avg{y^{4+t}H_z}$ at $t
 \[
  \avg{y^4 H_1\log y}=\avg{y^5 H_1\log y}=0 .
 \]
-Together with $\avg{H_1 y^j}=\mathcal D(y^j)$ for $0\leq j\leq6$, these two equations fix the nine coefficients independently of the interpolation in Appendix~C.
+Together with $\avg{H_1 y^j}=\mathcal D(y^j)$ for $0\leq j\leq6$, these two equations fix the nine coefficients independently of the interpolation in Section~\ref{note:interpolate}.
 
 \paragraph{A direct check of the subtraction.}
 Take $\varphi$ proportional to $m^{20}(m-1)^6(2-m)^6$ on $1<m<2$, zero elsewhere, with unit integral. Its first five derivatives vanish at the endpoints. At fixed $u$ we integrate over $\max(1,u)<m<2$. On both $0<u<1$ and $1<u<2$ the weights on $F_0,F_1$ vanish identically. Freezing the radial derivatives spoils both cancellations. The force term $m^2/u$ survives.
@@ -119,13 +111,13 @@ Take $\varphi$ proportional to $m^{20}(m-1)^6(2-m)^6$ on $1<m<2$, zero elsewhere
 \run{Compare \file{angular\_filter} in \file{stretched\_review.py} with the interpolation in \file{transfer\_review.py}. The script \file{traceweights.py} reconstructs $H_1$ from the double zeros. The routine \file{fixed\_transfer} in \file{elasticward.py} checks both intervals.}
 
 \newpage
-\topic{3\quad What would change the angular dependence?}
+\topic{3\quad What would change the angular dependence?}\label{note:firstnull}
 We test the shape of the $(3,1)\to(2,2)$ amplitude at real angles. Both poles lie outside the physical interval. An extra term regular at both poles could change the result.
 
 \paragraph{Recovering the amplitude.}
 For each orientation we solve the Jacobi constraints at fixed $x=\mathbf n\cdot\mathbf n^{\prime}$. In units of $p^2$ the deficit is $-(1+r^2-2rx)/[2(1-r^2)]$, where $r=\pm1/\sqrt3$ and $d=\sqrt{1-r^2}$. We contract the two symmetric traceless polarizations, include the Jacobian $d^{-9}$, and rotate the fermions. On one pair of complex fermion modes the diagonal matrix elements in occupation order $00,01,10,11$ are $1,r,r,1$. Tracing the first mode gives $(1+r)\mathbf 1$. Weighting it by parity gives $(1-r)\operatorname{diag}(1,-1)$. Taking eight copies and normalizing the trace gives $(1\pm r)^8/256$ on the even internal polarization.
 
-Let $W_\pm=(1\pm x)^4/16$ and $P_\ell(1)=1$ for the degree $\ell$ zonal harmonic on $S^8$. With $X^\pm$ as in (3.2), we form twenty quotients
+Let $W_\pm=(1\pm x)^4/16$ and $P_\ell(x)=C_\ell^{7/2}(x)/C_\ell^{7/2}(1)$, the normalized zonal harmonic on $\sph^8$. We denote the average over the outgoing direction by $\avg{\cdot}$ and the moments of the ordinary trace by $\Otr_\ell=\avg{P_\ell\Otr}$. With $X^\pm$ as in (3.2), we form twenty quotients
 \[
  q_\ell^\pm=
  \frac{\avg{P_\ell(X_r^\pm+X_{-r}^\pm)}}
@@ -140,7 +132,6 @@ Quantity & Value rounded for display\\
 $G_2/C_{21}$ & $-2.598076211353316$\\
 $G_3/C_{31}$ & $-5.028314888437671$\\
 $q_\ell^\pm$ & $-0.459279326771846$\\
-$\Rcal$ & $1.377837980315538$\\
 Circular-polarization average & $0.458508841077792$\\
 \bottomrule
 \end{tabular}
@@ -152,7 +143,12 @@ Add $\lambda\A p^2$ to the stripped amplitude. This respects Bose symmetry and t
  p^{-2}(\delta\Otr_3,\delta\Otr_5,\delta\Otr_7)
  =\lambda\A(1/858,0,0).
 \]
-At leading order $-76\Otr_3+867\Otr_5-468\Otr_7=0$, since the corresponding polynomial equals $1292(1-3x^2/4)P_5$ and $W_+$ has degree four. The deformation changes the sum by $-76\lambda\A/858$ in units of $p^2$. This is the first test (6.5). We give a second test and the general construction on p.~\pageref{note:angular}.
+For constituent exchange, multiplying $\Otr$ by $1-3x^2/4$ removes the pole denominator, leaving a multiple of the quartic $W_+$ at order $p^2$. Its fifth moment vanishes independently of the splitting amplitudes, giving
+\[
+ \boxed{\displaystyle
+ -76\ord_3+867\ord_5-468\ord_7=o(p^2).}
+\]
+The deformation shifts the left hand side by $-76\lambda\A p^2/858$. An independent test of continuum propagation would require measuring these moments with the full BFSS current. We derive the combination and check it on the exchange kernels on p.~\pageref{note:angular}.
 
 \run{Run \file{./verify.sh quick} at the top level. In \file{data/stretched\_review.json}, compare the two entries of \file{packets} and inspect \file{crossing}. The numbers check the exchange calculation conditional on the form of the physical current.}
 
@@ -165,8 +161,8 @@ For a fixed internal color the current contains nine momenta and 36 commutator p
 
 For the virtual string excitations in Section~4.2.1 of the paper, we evaluate the interior current at each successive order. We denote by $r_{v,j}^{\mathrm{exc}}$ the coefficient of $R^{-j}$ in the part of this current that excites the connecting strings. The corresponding correction $J_{j+1/2}^{\mathrm{exc}}$ includes the factor $R^{-j-1/2}$. We write $E_{v0}$ for $D_{\rm fast}$ in (4.9), with $v$ the spinor selecting the supercharge. Here $\omega=1/\sqrt{\mu_{31}}=2/\sqrt3$. For the neutral excitation with $E_{v0}^2=2\omega$, the correction $J_2^{\mathrm{exc}}=-E_{v0}r_{v,3/2}^{\mathrm{exc}}/(2\omega R^2)$ gives $\sqrt R E_{v0}J_2^{\mathrm{exc}}=-R^{-3/2}r_{v,3/2}^{\mathrm{exc}}$. The inverse on this fast sector stays bounded by $(2\omega R)^{-1/2}$ as the internal energy goes to zero. In Section~\ref{app:twocharge} the residual from nine internal insertions scales at most as $R^{-6}\sqrt\rho$. Relative to $R^{-11/2}$ we gain $\sqrt{\rho/R}$. At $\rho$ of order $R$ this gain disappears. There we need the matching to the physical three-center wave.
 
-\paragraph{Returning to the vacuum.}
-For the force (5.12) we integrate the second and fourth order energies of one complex color over the scaled time of Appendix~B. The last line includes the multiplicities.
+\paragraph{Returning to the vacuum.}\label{note:modeintegrals}
+For the force (B.7) we integrate the second and fourth order energies of one complex color over the scaled time of Appendix~B. The last line includes the multiplicities.
 \begin{center}
 \begin{tabular}{@{}lrrr@{}}
 \toprule
@@ -180,7 +176,7 @@ Total per color & & $0$ & $-1$\\
 \bottomrule
 \end{tabular}
 \end{center}
-Dropping the constraint term in (B.1) gives $-2$ and $-1/3$. For the two elastic channels, $a=2,3$, we check the subtraction in (5.8) using a wave linear in momentum. The two terms in (\ref{eq:linearresult}) give
+Dropping the constraint term in (B.2) gives $-2$ and $-1/3$. For $a=2,3$ we check the squared-current subtraction in (B.1) with the wave linear in momentum discussed in Appendix~B of the paper. The two terms in (\ref{eq:linearresult}) give
 \[
  \frac{2a(2a^2+38a+1)}{105}
  -\frac{a(4a^2+76a+107)}{105}=-a .
@@ -196,20 +192,20 @@ Two assumptions on the scattering states affect the normalization of the rank-fo
 \paragraph{Changing the spectator.}
 In the elastic $(2,1)$ experiment the two-D0 state opens in the presence of a single D0-brane. In the transfer experiment the spectator at this vertex is the intact pair. Let $\beta_*$ denote the ratio of these two splitting amplitudes, with the latter in the numerator. The factors of $\sqrt2$ from identical particles have already been accounted for. A change in $|\beta_*|$ would survive even a perfect determination of the two elastic strengths.
 
-Equation (\ref{eq:commonopening}) gives the local current test (5.3). The finite changes of gauge slice in \file{dimer\_matching.py} check the oscillator normalization in the two descriptions. To pass from this local measurement to the propagated amplitude (5.4) we also need the current estimate (E.4) and the two norm comparisons in Section~\ref{app:boundpair}.
+Equation (\ref{eq:commonopening}) evaluates the numerator of (\ref{eq:measureopen}) per choice of parent. The finite changes of gauge slice in \file{dimer\_matching.py} check the oscillator normalization in the two descriptions. To pass from this local measurement to the propagated overlap (5.2) of the paper we also need the current estimate (D.4) and the two norm comparisons in Section~\ref{app:boundpair}.
 
 \paragraph{Changing the elastic measurement.}
-Let $\Delta_a$ be the contribution of a missed current to the projected Ward identity (C.1), divided by $p^2$. Solving the two modified linear equations gives
+Let $\Delta_a$ be the contribution of a missed current to the projected Ward identity (C.1), divided by $p^2$. Let $\A_0$ be the value of $\A$ in (6.2), with $\beta_*=1$ and $\Delta_a=0$. Solving the two modified linear equations gives
 \[
  G_a=\frac{2d^3}{r}(C_{a1}+4\Delta_a),\qquad
- \frac{\Rcal}{9\sqrt6/16}=|\beta_*|^2
+ \frac{|\A|^2}{|\A_0|^2}=|\beta_*|^2
  \left(1+\frac{4\Delta_2}{C_{21}}\right)
  \left(1+\frac{4\Delta_3}{C_{31}}\right).
 \]
-For example, for $\beta_*=1+\varepsilon$ the fractional change to first order is $2\operatorname{Re}\varepsilon+4\Delta_2/C_{21}+4\Delta_3/C_{31}$. Equal and opposite fractional shifts in the two measured strengths are invisible at this order. Thus agreement in the product alone would give limited information about the individual tails.
+For example, for $\beta_*=1+\varepsilon$ the fractional change in $|\A|^2$ to first order is $2\operatorname{Re}\varepsilon+4\Delta_2/C_{21}+4\Delta_3/C_{31}$. Equal and opposite fractional shifts in the two measured strengths are invisible at this order. Thus agreement in the product alone would give limited information about the individual tails.
 
 \paragraph{Propagation through the continuum.}
-An excited oscillator returning to the gapless sector could change the angular dependence. In Section~\ref{app:graphpair} we control a time derivative when checking (E.5) with the shorter wave. To see why, take a source $f(t)=e^{-i\lambda t}t(1-t)$ on $0<t<1$ and a single frequency $\lambda$. The retarded response obeys
+An excited oscillator returning to the gapless sector could change the angular dependence. In Section~\ref{app:graphpair} we control a time derivative when checking (D.5) with the shorter wave. To see why, take a source $f(t)=e^{-i\lambda t}t(1-t)$ on $0<t<1$ and a single frequency $\lambda$. The retarded response obeys
 \[
  \left|\int_0^1 e^{-i\lambda(1-t)} f(t)\,\dd t\right|=\frac16,\qquad
  \left\|\frac{f}{\lambda+i}\right\|_1=\frac1{6\sqrt{1+\lambda^2}} .
@@ -218,14 +214,19 @@ The second norm tends to zero while the first quantity stays fixed. Differentiat
 
 The physical assumption is that the expansion controls the interior current on the normalized three-D0 state up to the transition to three separated centers. Under this assumption we infer the splitting strength from elastic scattering.
 
-\run{Run \file{./verify.sh full}. The two time orderings and the boundary terms are tested in \file{continuum\_pairing.py}. We test the cutoff derivatives in \file{local\_propagation.py}. These are finite examples. Section 6.1 explains the scope of the BFSS result.}
+\run{Run \file{./verify.sh full}. The two time orderings and the boundary terms are tested in \file{continuum\_pairing.py}. We test the cutoff derivatives in \file{local\_propagation.py}. These are finite examples. Section 6.3 explains the scope of the BFSS result.}
 
 \clearpage
 \topic{6\quad Testing the angular distribution without fitting a coupling}\label{note:angular}
-We use the two assignments of the final gravitons in $(3,1)\to(2,2)$ before determining any of the missing moments of degree zero, one or two. Write $m_\ell$ for $\lim_{p\to0}\Otr_\ell/p^2$. As on p.~3, $P_\ell$ is the zonal harmonic on $S^8$ normalized at $x=1$.
+In $(3,1)\to(2,2)$ the prediction of Section~6.1 is $\Delta_4\Otr/p^2\to\A W_+$, where $\Delta_4=1-3x^2/4$ and $W_\pm=(1\pm x)^4/16$. With $P_j=C_j^{7/2}(x)/C_j^{7/2}(1)$ and $\avg{f}=\frac{35}{32}\int_{-1}^1(1-x^2)^3 f(x)\,\dd x$, orthogonality to this quartic gives
+\[
+ \mathcal N_j\equiv\lim_{p\to0}\frac{\avg{P_j\Delta_4\Otr}}{p^2}=0
+ \quad(j\ge5),\qquad m_\ell=\lim_{p\to0}\frac{\avg{P_\ell\Otr}}{p^2}.
+\]
+We take the limits with the same wavepackets as in (1.1).
 
 \paragraph{Constructing the tests.}
-For $\Delta_4=1-3x^2/4$, expand $\Delta_4 P_j$ in the same harmonics. Applying the recurrence
+To obtain the test on p.~\pageref{note:firstnull} and its generalizations we expand $\Delta_4P_j$ in the same harmonics. Applying the recurrence
 \[
  xP_j=\frac{(j+7)P_{j+1}+jP_{j-1}}{2j+7}
 \]
@@ -246,7 +247,10 @@ An addition $p^2(c_0+c_2x^2)$ to the amplitude leaves the pole residues unchange
  =-\frac1{1287}\begin{pmatrix}114&88\\9&54\end{pmatrix}
  \begin{pmatrix}c_0\\c_2\end{pmatrix},
 \]
-where $(a)_h$ is the rising factorial. For example, a term proportional to $44-57x^2$ escapes the first test and changes the second one. Neither test responds to changing the overall coefficient of $1/\Delta_4$. More generally the Ward and exchange relations on a quartic $A$ reduce to $W_- A(x)=W_+ A(-x)$. Equating polynomial coefficients gives four independent equations on its five coefficients. The remaining direction is $W_+$.
+where $(a)_h$ is the rising factorial. For example, a term proportional to $44-57x^2$ escapes the first test and changes the second one. Neither test responds to changing the overall coefficient of $1/\Delta_4$.
+
+\paragraph{What the full sequence determines.}
+If every $\mathcal N_j$ vanishes for $j\ge5$, the coefficient $A(x)$ of $p^2$ in $\Delta_4\Otr$ has degree at most four. The Ward identity and exchange of the identical outgoing gravitons give $W_- A(x)=W_+ A(-x)$. Since $W_+$ and $W_-$ are relatively prime, $W_+$ divides $A$, so $A$ is proportional to $W_+$. The reflected trace determines the scalar at the zero of $W_+$, and (6.2) fixes the overall coefficient.
 
 \paragraph{Evaluation on the two exchanges.}
 In units of $g_{21}g_{11}^*$ we integrate $P_\ell(X^+_{1/\sqrt3}+X^+_{-1/\sqrt3})$ for $3\le\ell\le12$ directly on $-1<x<1$. At 55 decimal digits the largest $|\mathcal N_j|$ for $5\le j\le10$ was below $5\times10^{-56}$ at both 56 and 96 nodes. In fact $h_r h_{-r}=16\Delta_4/9$ for $r=1/\sqrt3$, where $h_r=1+r^2-2rx$. Thus each exchange multiplied by $\Delta_4$ is a cubic or lower. The small residual tests this polynomial cancellation. It gives no bound on a contribution omitted from the exchange kernels.
@@ -256,23 +260,23 @@ In units of $g_{21}g_{11}^*$ we integrate $P_\ell(X^+_{1/\sqrt3}+X^+_{-1/\sqrt3}
 \clearpage
 \section*{\color{ink}Guide to the calculations}\label{note:guide}
 \addcontentsline{toc}{section}{Guide to the calculations}
-The first six pages work out the smallest change of partition and the angular tests (6.4)--(6.5). The sections below distinguish calculations on oscillator states, in which we can keep every color and polarization, from statements about the tails of the physical normalized threshold states. We calculate the current at fixed matrix size $N$ in the discrete light-cone quantization (DLCQ) of M-theory. Section~\ref{note:angles} takes the large-$N$ limit of the resulting low-energy coefficients.
+The first six pages work out the smallest change of partition, the angular test on p.~\pageref{note:firstnull} and its generalizations. The sections below distinguish calculations on oscillator states, in which we can keep every color and polarization, from statements about the tails of the physical normalized threshold states. We calculate the current at fixed matrix size $N$ in the discrete light-cone quantization (DLCQ) of M-theory. Section~\ref{note:angles} takes the large-$N$ limit of the resulting low-energy coefficients.
 
 \medskip
 \noindent\begin{tabular}{@{}p{0.12\linewidth}>{\raggedright\arraybackslash}p{0.57\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}@{}}
 \toprule
 Section & Calculation & Paper\\
 \midrule
-\ref{app:matching} & Normalization, phase and local current for different spectators. The bound-state tail at arbitrary fixed rank (Section~\ref{note:fixedtail}). & (A.5), (5.1)--(5.4), (E.2)--(E.5)\\[4pt]
-\ref{app:shell} & Response of the connecting strings to internal motion. The common wave, its vacuum projection and the shell estimates. & (4.10), (A.5)--(A.6), (E.1)\\[4pt]
-\ref{app:hamiltonian} & Internal energy denominators and the force with a wave linear in momentum. & (5.8)--(5.12), App.~B\\[4pt]
-\ref{note:general} & Interference, mixed internal motion, fermion phases and the last oscillator correction. & (3.6)--(3.10), (A.2)--(A.3), (5.10), (6.2)--(6.3)\\[4pt]
-\ref{note:angles} & Angular measure, spin and rotated graviton wavepackets. & (7.1)--(7.5), App.~D\\
+\ref{app:matching} & Normalization and phase, the tail at fixed rank (Section~\ref{note:fixedtail}) and propagation up to fusion (Section~\ref{note:propagation}). & (5.1)--(5.7), (D.1)--(D.5)\\[4pt]
+\ref{app:shell} & Response of the connecting strings to internal motion. The common wave, its vacuum projection and the shell estimates. & (4.10), (A.2)--(A.3), (A.5), (B.1), (B.7)\\[4pt]
+\ref{app:hamiltonian} & Energy denominators, the squared current, the fourth-order force and the wavepacket subtraction. & (B.1)--(B.7), App.~C\\[4pt]
+\ref{note:general} & Interference, internal motion, fermion phases, the oscillator correction, the polarized $s$-channel quadrupole and locality (Section~\ref{note:polarized}). & (3.6)--(3.10), (A.2), (A.4), (B.1), (6.1)--(6.2), App.~D\\[4pt]
+\ref{note:angles} & Angular measure, little-group rotations, graviton multiplet and rotated beams (Table~\ref{tab:caps} in Section~\ref{note:beams}). & (7.1)--(7.3)\\
 \bottomrule
 \end{tabular}
 
 \paragraph{What the programs measure.}
-The companion software uses the amplitudes, charges and local expansions given here. The script \file{rankward.py} reconstructs the angular test and \file{transferpaper.py} checks the two residues. The files \file{sevenosc.py} and \file{sixthforce.py} evaluate excitations before taking their ground-state matrix element. The program \file{rotatedcaps.py} evaluates the same angular operator in two coordinate systems. None of these computations samples a normalized BFSS bound state. The status of the extrapolation from the local calculation to those states is discussed in Sections~4.2, 4.3 and 6.1 of the paper.
+The companion software uses the amplitudes, charges and local expansions given here. The script \file{rankward.py} reconstructs the angular test and \file{transferpaper.py} checks the two residues. The files \file{sevenosc.py} and \file{sixthforce.py} evaluate excitations before taking their ground-state matrix element. The program \file{rotatedcaps.py} evaluates the same angular operator in two coordinate systems. None of these computations samples a normalized BFSS bound state. The status of the extrapolation from the local calculation to those states is discussed in Sections~4.2, 4.3 and 6.3 of the paper.
 
 \paragraph{How to reproduce the numbers.}
 Use the environment in the companion repository. From its top directory run \file{./verify.sh quick} for an initial check or \file{./verify.sh full} for the complete calculation. The latter regenerates the numerical tables in a fresh directory before comparing them with the distributed files. The file \file{data/README.md} relates each test to the paper. In the formulas below, local uses of $S$ as a large distance, $s$ as a scaled radius, and $v$ as a spinor are independent of the scattering operator, invariant energy and angular variable of Section~7.
@@ -281,11 +285,11 @@ Use the environment in the companion repository. From its top directory run \fil
 \small
 \renewcommand{\refname}{References (numbering of the paper)}
 \begin{thebibliography}{99}
-\bibitem[18]{tail} M. Qi,
+\bibitem[16]{tail} M. Qi,
 \emph{The Tail Wags the Graviton: Breakup, Exchange, and Einstein Amplitudes in Matrix Theory}, \ar{2612.15944}.
-\bibitem[20]{pieces} M. Qi,
+\bibitem[18]{pieces} M. Qi,
 \emph{The Matrix in Pieces: Complete BFSS Scattering at Finite Rank}, \ar{2611.31649}.
-\bibitem[21]{zero} OpenAI,
+\bibitem[19]{zero} OpenAI,
 \href{https://github.com/openai/math/blob/main/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/paper.pdf}{\emph{The unique threshold bound state of the $SU(N)$ BFSS model}}, 24 September 2026.
 \end{thebibliography}
 \endgroup
@@ -295,7 +299,7 @@ Use the environment in the companion repository. From its top directory run \fil
 We find the same $A_{11}$ per opening for a spectator of rank one or two. We match the normalized states and then test the full current in (\ref{eq:commonopening}) to account for corrections with small norms but large derivatives.
 
 \paragraph{Two measures of the same orbit.}
-Let $m=1,2$ denote the spectator rank. Put $S=1/p_0$ and let $Sy,Sz$ be the inner and outer Jacobi vectors, with $z$ pointing from the spectator to the opening pair. For $m=2$ reversing this convention acts by $\mathsf X$ of Section~2.3. Work on a compact scaled annulus with $|y|/|z|$ in any fixed closed interval inside the binary chart and bounded away from zero. This includes the enlarged transition region of $\chi$ and the support needed in (E.4). The three physical gaps at scalar centers are
+Let $m=1,2$ denote the spectator rank. Put $S=1/p_0$ and let $Sy,Sz$ be the inner and outer Jacobi vectors, with $z$ pointing from the spectator to the opening pair. For $m=2$ reversing this convention acts by $\mathsf X$ of Section~2.3. Work on a compact scaled annulus with $|y|/|z|$ in any fixed closed interval inside the binary chart and bounded away from zero. This includes the enlarged transition region of $\chi$ and the support needed in (D.4). The three physical gaps at scalar centers are
 \[
  S\sqrt2\,y,\qquad S\lambda_\pm,\qquad
  \lambda_\pm=\sqrt{1/2+1/m}\,z\ \pm y/\sqrt2 .
@@ -329,10 +333,10 @@ We now remove both truncations \emph{after} accounting for the factor $S^{9/2}$ 
 \]
 by (\ref{eq:tailnorm}), summing the two choices. When both radii are of order $S$ the rescaled cost is $O(S^{-9/2})$. On the remaining openings (\ref{eq:tailnorm}) replaces the extended pair by its tail at cost $o(1)$. The inner dilation contributes $S^{9/2}$ in flat measure, so $S^{9/2}S^{9/2}|Sy|^{-9}=|y|^{-9}$. The normalized oscillators now have uniformly small Gaussian tails as $T_0\to\infty$. For bounded $U$ the coordinate comparison holds first on smooth compact internal data and then on $b_2$ by norm approximation and the half-density isometries. The corrections to the binary column cost $O(S^{9/2}S^{-5})$ by (\ref{eq:table}) and the bounds on $h_j$ below it. Thus the only factor from the retained state in a pairing is $\langle b_2,b_2\rangle=1$.
 
-We spell out the norm comparison for the cutoffs of Section~5.2. With $a_{p_0}$ the physical cutoff, $a_j$ its expression in chart $j$, $u_c=\sum_j a_j\chi_j B_j f_c$ and $J^{(0)}_S$ the leading three-center insertion, we have on compact time intervals
+For the norm comparison we use the spectator sums in Appendix~D of the paper. As in Section~5 of the paper, the superscript $(3)$ denotes the effective three-graviton description. In particular, $\LL^{(3)}=D^{(3)}-\ii\partial_\tau$ in (5.1). With $a_{p_0}$ the physical cutoff, $a_j$ its expression in chart $j$, $u_c=\sum_j a_j\chi_j B_j f_c$ and $J^{(0)}_S$ the leading three-center insertion, we have on compact time intervals
 \[
  a_{p_0}\Psi_c=J^{(0)}_S u_c+o(1),\qquad
- [\LL,a_{p_0}]\Psi_c=J^{(0)}_S\sum_j[\LL_X,a_j]\chi_j B_j f_c+o(1)
+ [\LL,a_{p_0}]\Psi_c=J^{(0)}_S\sum_j[\LL^{(3)},a_j]\chi_j B_j f_c+o(1)
 \]
 in the full physical norm. For the second assertion $S[D,a_{p_0}]$ is uniformly bounded at fixed cutoffs. On the truncated set its radial derivatives select the $y_j,z_j$ directions and the component along $U$ vanishes. The return through the orbit costs $O(|W_{\rm all}|/S)$ by (\ref{eq:orbit}). The time derivative passes through the same norm limit. The extension of $a_{p_0}$ beyond the normal cutoff does not enter either product. For $(3,1)$ the intact pair is part of the three-D0 bound state. Equation~(\ref{eq:tailnorm}) for $b_3$ supplies both the replacement and tightness in $U$. The outer gaps now have multiplicities two and one, and the same calculation with $H=\mathrm U(3)\times\mathrm U(1)$ gives $1/\sqrt2$ per marked opening.
 
@@ -340,12 +344,12 @@ in the full physical norm. For the second assertion $S[D,a_{p_0}]$ is uniformly 
 Let $h$ be a smooth three-center test supported in the transition region of $\chi$ and compact in time. Take $a$ equal to one on a buffer of this support. The corrected lift $I_{p_0}$ of (\ref{eq:lift}) cuts the retained radius at order $S^{1/3}$ and the normals at bounded physical size. Hence $w\asymp |x|\asymp S$ on its support. Moving the charge and time derivative onto the test gives
 \[
  \pair{I_{p_0} h}{F_c}=\pair{\LL I_{p_0} h}{\Psi_c}
- \ \longrightarrow\ \pair{\LL_X h}{\psi_c}
- =\pair{h}{\mathfrak f_c}.
+ \ \longrightarrow\ \pair{\LL^{(3)} h}{\Psi_c^{(3)}}
+ =\pair{h}{F_c^{(3)}}.
 \]
 The localized $\Psi_c$ is bounded, so the $O(\sqrt{p_0})$ error in (\ref{eq:lift}) disappears. The two leading lifts then pair isometrically in the limit. We used the punctured tail equation at positive gaps, without differentiating the physical tail remainder.
 
-Use the same aperture and signed relative wavepacket $f(\tau,z)$ for both tests, choosing $\mathsf X f=f$ as required for $(2,2)$. Let $\mathfrak d_m$ denote $\mathfrak f_{(2,m)}$ in (5.1) with $A_{11}$ set to one. Choose a smooth nonnegative weight $\varpi$ of compact support in time and in $s=(|y|^2+|z|^2)^{1/2}>0$. For $m=1$ the three disjoint cones have weight $1/\sqrt3$ apiece. For $m=2$ the only cone has weight $\sqrt2$. The sum of squares equals $m$ in these two cases. Since $[D_X,\chi]^\dagger[D_X,\chi]=|\nabla_{y,z}\chi|^2/2$ and $\norm{Y}^2=8/9$, we obtain
+Use the same aperture and signed relative wavepacket $f(\tau,z)$ for both tests, choosing $\mathsf X f=f$ as required for $(2,2)$. In (\ref{eq:measureopen}) take $h=\varpi\mathfrak d_m$, where $\mathfrak d_m$ is the current $F_{(2,m)}^{(3)}$ of Appendix~D with $A_{11}=1$. Choose a smooth nonnegative weight $\varpi$ of compact support in time and in $s=(|y|^2+|z|^2)^{1/2}>0$. For $m=1$ the three disjoint cones have weight $1/\sqrt3$ apiece. For $m=2$ the only cone has weight $\sqrt2$. The sum of squares equals $m$ in these two cases. Since $[D^{(3)},\chi]^\dagger[D^{(3)},\chi]=|\nabla_{y,z}\chi|^2/2$ and $\norm{Y}^2=8/9$, we obtain
 \begin{equation*}
  \lim_{p_0\to0}\frac{1}{m}\pair{I_{p_0}(\varpi\mathfrak d_m)}{F_{(2,m)}}
  =A_{11}\,\frac49\int
@@ -353,12 +357,12 @@ Use the same aperture and signed relative wavepacket $f(\tau,z)$ for both tests,
  \norm{f(\tau,z)}^2\,\dd^9y\,\dd^9z\,\dd\tau .
  \tag{S1.1a}\label{eq:commonopening}
 \end{equation*}
-The integral is positive for a test meeting the transition with nonzero wavepacket. This fixes the relative coefficient, including its phase in the common frame, without an independent value of $A_{11}$. The test is local. For (E.4) we also need the two norm comparisons above away from the region where the cutoff varies. They allow us to estimate the propagated wave in the second line of (E.5).
+The denominator in (\ref{eq:measureopen}) is $4m/9$ times the same integral, which is positive when the probe overlaps the splitting current. Dividing the two overlaps gives $A_{11}$, including its phase in the common frame. The test is local. For (D.4) we also need the two norm comparisons above away from the region where the cutoff varies. They allow us to estimate the propagated wave in the second line of (D.5).
 
 We derive the norm profile first at rank two and then at rank three, since the lift with an intact pair uses its tail bound.
 
 \subsection{The tails of the two- and three-D0 bound states}\label{app:tail}
-To justify the tail replacement in Section~5.1 of the paper, we need convergence in norm on the support of the current, including configurations with one pair still bound. For $N=2,3$ let $a_N(S)$ be the norm of $b_N$ on the matrix shell $S<|Y|<2S$. On each fixed rescaled annulus we use the proper-stratum profiles of \cite[Props.~5.2, 6.3, 6.5]{zero} at zero mass and coupling $S^3$. We apply them after a smooth cutoff on a larger annulus. The commutator of the charge with this cutoff costs $O(S^{-1})$ in physical units. The only configuration with a single coincident block is the origin, which is outside the annulus. Thus all the limiting norm is accounted for. At zero mass the leading identifications are $\spin(9)$ equivariant. In the chart comparison of \cite[Lemma~5.3]{zero} rotate the slice axis with the matrices. Each occupied root line has an equivariant phase since its $\spin(8)$ stabilizer has no nontrivial character. This extends the subgroup covariance used in the mass deformation to each fixed spatial rotation here.
+To justify the tail replacement in Section~5.3 of the paper, we need convergence in norm on the support of the current, including configurations with one pair still bound. For $N=2,3$ let $a_N(S)$ be the norm of $b_N$ on the matrix shell $S<|Y|<2S$. On each fixed rescaled annulus we use the proper-stratum profiles of \cite[Props.~5.2, 6.3, 6.5]{zero} at zero mass and coupling $S^3$. We apply them after a smooth cutoff on a larger annulus. The commutator of the charge with this cutoff costs $O(S^{-1})$ in physical units. The only configuration with a single coincident block is the origin, which is outside the annulus. Thus all the limiting norm is accounted for. At zero mass the leading identifications are $\spin(9)$ equivariant. In the chart comparison of \cite[Lemma~5.3]{zero} rotate the slice axis with the matrices. Each occupied root line has an equivariant phase since its $\spin(8)$ stabilizer has no nontrivial character. This extends the subgroup covariance used in the mass deformation to each fixed spatial rotation here.
 
 We first show $a_N(S)=O(S^{-\nu})$ for every $0<\nu<9/2$. Otherwise choose successive record values of $2^{\nu j}a_N(2^j)$ and move each index forward to a maximum of the unweighted future norms. Such a maximum exists by square integrability. The new index is still a record. At these scales
 \begin{equation}
@@ -399,21 +403,21 @@ We conclude $a_N(S)\lesssim S^{-9/2}$. The argument fixes the radial dependence 
 Here $r_{\rm J}$ is the undilated, mass-weighted binary radius and $J^{(0)}$ in the second formula inserts the physical wave without further dilation. The norm conclusion follows by expanding the squared difference against smooth profile tests and then removing thin shell collars. In particular a region with pair radius tending to infinity but $o(S)$ carries $o(S^{-9/2})$ norm in the three-D0 bound state. The bound pair is tight in its own coordinate, and the remainder is small on the whole shell. No estimate of the rate of compactness for a sequence of physical states entered this argument.
 
 \subsection{The wave function of well-separated clusters}\label{note:lift}
-Both the endpoint argument (\ref{eq:telescope}) and the comparison of currents in (E.4) use a corrected lift. Only the former needs a rate. Here put $p_0=1/S$. For a smooth center test $u$ of compact support at fixed positive scaled gaps, with at most one intact pair, we use
+Both the endpoint argument (\ref{eq:telescope}) and the comparison of currents in (D.4) use a corrected lift. Only the former needs a rate. Here put $p_0=1/S$. We write the formulas for three centers. For the binary endpoint calculation replace $D^{(3)}$ by the free two-body supercharge $q$ throughout. For a smooth center test $u$ of compact support at fixed positive scaled gaps, with at most one intact pair, we use
 \begin{equation}
  \norm{I_{p_0} u-J_S^{(0)}u}+
- \norm{(D/p_0)I_{p_0} u-J_S^{(0)}D_Xu}\lesssim_u p_0^{1/2}.
+ \norm{(D/p_0)I_{p_0} u-J_S^{(0)}D^{(3)}u}\lesssim_u p_0^{1/2}.
  \label{eq:lift}
 \end{equation}
 An error of order $p_0$ in the unscaled charge would be too large. To compute the correction, scale the physical matrices by $p_0$. The pair's internal matrices become $p_0U$ and the off-block normals $p_0^{3/2}t$. With $E_0$ the dimensionless fast charge, $\Phi_0$ its normalized vacuum at scalar centers and $D_b$ the internal charge, expansion through order one gives
 \begin{equation}
- D/p_0=p_0^{-3/2}\big(E_0+p_0E'_0[U]\big)+p_0^{-1}D_b+D_X+\mathcal R+O(\sqrt{p_0}).
+ D/p_0=p_0^{-3/2}\big(E_0+p_0E'_0[U]\big)+p_0^{-1}D_b+D^{(3)}+\mathcal R+O(\sqrt{p_0}).
 \end{equation}
-For three centers use a plane transverse to each scaled gap, with the tangent matrix of \cite[Eqs.~(A.3)--(A.5)]{pieces}. At scalar centers the longitudinal gauge variation is a color rotation times that gap on each root. The orbit matrix and its inverse vary smoothly in $p_0U,p_0^{3/2}t$ on the cut tube. In front of $p_0^{-3/2}\partial_t$ the first variation in $p_0U$ contributes to $E'_0[U]$. The first variation in $p_0^{3/2}t$ mixes roots and contributes at order one, with a single fast fermion and zero vacuum expectation. We include it in $\mathcal R$ together with the quadratic normal bracket, gauge spin, frame and density terms. The next variation costs $O(\sqrt{p_0})$ with at most two powers of $U$ in norm on the leading insertion. A return to an internal momentum costs $p_0^{3/2}p_0^{-1}$ times a normal coordinate $t$. Gaussian moments suffice throughout. If every center has rank one, omit the terms for the bound pair. For the binary endpoint calculation $D_X=q$.
+For three centers use a plane transverse to each scaled gap, with the tangent matrix of \cite[Eqs.~(A.3)--(A.5)]{pieces}. At scalar centers the longitudinal gauge variation is a color rotation times that gap on each root. The orbit matrix and its inverse vary smoothly in $p_0U,p_0^{3/2}t$ on the cut tube. In front of $p_0^{-3/2}\partial_t$ the first variation in $p_0U$ contributes to $E'_0[U]$. The first variation in $p_0^{3/2}t$ mixes roots and contributes at order one, with a single fast fermion and zero vacuum expectation. We include it in $\mathcal R$ together with the quadratic normal bracket, gauge spin, frame and density terms. The next variation costs $O(\sqrt{p_0})$ with at most two powers of $U$ in norm on the leading insertion. A return to an internal momentum costs $p_0^{3/2}p_0^{-1}$ times a normal coordinate $t$. Gaussian moments suffice throughout. If every center has rank one, omit the terms for the bound pair.
 
 Primes on $E_0$ and $\Phi_0$ denote variations in the direction $U$ at scalar centers. For each basis variation of a single traceless color one can diagonalize that variation. Differentiation within the commuting family gives $E_0\Phi_0'[U]=-E'_0[U]\Phi_0$ with $\Phi_0'[U]\perp\Phi_0$. Thus adding $p_0\Phi_0'[U]$ cancels the order $p_0^{-1/2}$ error. At order one the source $A$ is
 \begin{equation}
- A=[D_X,\Phi_0]+\mathcal R\Phi_0+[D_b,\Phi_0'[U]] .
+ A=[D^{(3)},\Phi_0]+\mathcal R\Phi_0+[D_b,\Phi_0'[U]] .
 \end{equation}
 The last derivative survives because the internal charge is multiplied by $p_0^{-1}$. The compression of $A$ on $\Phi_0$ vanishes. For instance write a commuting outer gap as $\lambda_{\rm rt}=\alpha x+y_{\rm int}$ and $\delta=\mathbf n\cdot\lambda_{\rm rt}$, $\mathbf n=x/|x|$. The two real colors give orbit determinant $\delta^2$. In the slow $x$ row the half-density, gauge spin and moving plane give respectively
 \begin{equation}
@@ -423,7 +427,9 @@ The last derivative survives because the internal charge is multiplied by $p_0^{
 \end{equation}
 Indeed the eliminated longitudinal momentum is $-\lambda_{{\rm rt},\perp}\cdot p_W/\delta$. Returning it to the slow plane uses $\langle W_I p_{W_J}\rangle=\ii\delta_{IJ}/2$ for each real color. The axis does not vary in an internal derivative, for which the first two terms alone cancel. For the spin term the map from a gauge rotation to the longitudinal displacement on this root is $\delta$ times a color rotation. Its action on the Cartan direction $x$ is $\alpha$ times the same rotation. The inverse orbit matrix thus contracts the fast indices of the two fermions with $\alpha/\delta$ times the identity. Each real color has contraction $1/2$, giving the second term in (\ref{eq:drift}), in accord with \cite[Sec.~4]{zero}. On a commuting family the normalized root line has a real section, so its derivative has zero expectation. The torus excludes a single non-Cartan color and the normal bracket has zero mean by the real, color-diagonal covariance. This proves the cancellation for displaced commuting roots as well, with repeated entries included by continuity.
 
-Let $b_{2,p_0}$ be the two-D0 bound state cut smoothly at $|U|\sim p_0^{-1/3}$. Use
+At fixed nonzero scaled separations the excited part of $D/p_0$ starts with $p_0^{-3/2}E_0$. Once the vacuum projection of the order-one current $A$ vanishes, the required correction to the string wave is $-p_0^{3/2}E_0^{-1}A$. For several composite blocks one includes the first variation of the vacuum and the internal charge of each block in $A$. This inversion requires no gap in the internal spectra. The extension to growing internal sizes uses the tail assumptions of Section~\ref{note:fixedtail}.
+
+For one intact pair let $b_{2,p_0}$ be the two-D0 bound state cut smoothly at $|U|\sim p_0^{-1/3}$. Use
 \begin{equation}
  I_{p_0} u=(\Phi_0+p_0\Phi_0'[U]-p_0^{3/2}E_0^{-1} A)b_{2,p_0} u .
 \end{equation}
@@ -448,8 +454,86 @@ The differences are summable on successive doublings of $S$. If $S^{9/2}a_N(S)$ 
 \paragraph{From the tail to the dressing.}
 In the mixed term of order $R^{-5}$ in Section~S4.3, at most three internal coordinates multiply either tail. The weight in (\ref{eq:internal}) costs one additional power of $S$. The weighted source thus contributes at most $O_N(S^{-1/2})$ in norm, square summable over dyadic shells. The norm estimate on the tail alone does not control its derivatives. We still assume that the currents and the corrections to the normalized states satisfy the estimates of Appendix~A uniformly as the internal radii grow with the separation $R$.
 
+\subsection{From a local splitting to the outgoing pair}\label{note:propagation}
+In (D.5) we first compare the physical current with its three-graviton description on a smooth wave $h$ at fixed scaled separations. The second line of (D.5) then lets us replace $h$ by the missing incoming tail. This order of limits avoids applying the charge directly to a singular tail.
+
+\paragraph{Comparing the currents at fixed cutoffs.}
+Write $\norm{\cdot}_{p,2}$ for the $L^p$ norm in scaled time of the spatial norm. For the cutoff $a$ and the difference $Z_c$ of Appendix~D the product rule gives
+\[
+ aF_c-I_{p_0}(aF_c^{(3)})=\LL Z_c+
+  (\LL I_{p_0}-I_{p_0}\LL^{(3)})(a\Psi_c^{(3)})
+  + I_{p_0}[\LL^{(3)},a]\Psi_c^{(3)}-[\LL,a]\Psi_c .
+\]
+The second term vanishes in integrated norm. The last two terms involve the same center fermions for each spatial derivative of $a$, and its time derivative multiplies $Z_c$. Their sum thus vanishes in the same norm. This gives (D.4) at fixed cutoffs.
+
+For the first limit in~(D.5) we integrate by parts in~(D.4), transferring $\LL$ from $Z_c$ to the dressed wave $I_{p_0}h$. The time cutoff removes the boundary term. Since the dressing keeps $\norm{\LL I_{p_0}h}_{1,2}$ bounded, we obtain
+\[
+ \left|\pair{I_{p_0}h}{\LL Z_c}\right|
+ =\left|\pair{\LL I_{p_0}h}{Z_c}\right|
+ \leq \norm{\LL I_{p_0}h}_{1,2}\,\norm{Z_c}_{\infty,2}\longrightarrow0 .
+\]
+
+For the second bound we use the time cutoff in $Z_c$ to eliminate the distant endpoint in (5.7). The endpoint $\tau'=\tau$ is the upper limit for $\mathcal U_+$ and the lower limit for $\mathcal U_-$, accounting for the two signs.
+
+We now propagate $F_c+\LL I_{p_0}h$ in the full matrix Hilbert space. By~(5.7), $\mathcal U_{\pm}\LL I_{p_0}h=\mp\ii I_{p_0}h$, and the contribution of $\LL Z_c$ is bounded by $\norm{Z_c}_{\infty,2}$. The remaining current is $I_{p_0}(F_c^{(3)}+\LL^{(3)} h)$ up to errors small in integrated norm. Using $\norm{\mathcal U_\pm F}_{\infty,2}\leq\norm F_{1,2}$ by unitarity and removing the cuts gives (D.5).
+
+Propagating the incoming current forward and writing $M_{\mathrm{out}}=\limsup_{p_0\to0}\norm{F_{\mathrm{out}}}_{1,2}$, finite by (D.1), we obtain from the two lines of (D.5)
+\[
+ \limsup_{p_0\to0}
+ \left|\pair{F_{\mathrm{out}}}{\mathcal U_\pm F_{\mathrm{in}}}\mp\ii\pair{F_{\mathrm{out}}^{(3)}}{h}\right|
+ \le M_{\mathrm{out}}\norm{F_{\mathrm{in}}^{(3)}+\LL^{(3)} h}_{1,2}.
+\]
+
+\paragraph{The normalized probe.}
+For $c=(a+b,m)$ let $\mathfrak d_m$ be the effective splitting current for $A_{ab}=1$ with spectator of rank $m$. Choose a smooth nonnegative weight $\varpi$ supported away from pair coincidences where $F_c^{(3)}=A_{ab}\mathfrak d_m$. Use the same wavepacket $f_c$ and weight on all permuted copies of this region. With $h=\varpi\mathfrak d_m$ and $\pair{h}{\mathfrak d_m}>0$, the first line of (D.5) gives
+\begin{equation}
+ \lim_{p_0\to0}\frac{\pair{I_{p_0}h}{F_c}}{\pair{h}{\mathfrak d_m}}=A_{ab}.
+ \label{eq:measureopen}
+\end{equation}
+The overlap is linear in the physical current and hence retains the phase of the tail coefficient. The squared charge symbol gives $1/2$ and the polarization tensor has squared norm $8/9$. Thus
+\[
+ \pair{\varpi\mathfrak d_m}{\mathfrak d_m}
+ =\frac{4\nu_c}9
+ \int\frac{\varpi\,|\nabla_{y,z}\chi|^2}{|y|^{18}}\,
+      \norm{f_c(\tau,z)}^2\,\dd^9y\,\dd^9z\,\dd\tau ,
+ \qquad \nu_c=1+\delta_{a+b,m}.
+\]
+For identical parents $\mathsf X f_c=f_c$ in the graded convention of Section~2.3 of the paper. The factor $\nu_c$ is the sum of the squared weights of disjoint transitions, derived in Section~\ref{note:spectators}. It multiplies the numerator as well. For $a=b=1$ and $m=1,2$ this gives (\ref{eq:commonopening}).
+
+\paragraph{Removing the cutoffs in (D.5).}
+For the corrected wave $I_{p_0}h$ the internal cutoff at radius $p_0^{-1/3}$ costs $O_N(p_0^{5/6})$ in the scaled charge. Its derivative supplies $p_0^{1/3}/p_0$ times a tail of norm $O_N(p_0^{3/2})$. The next variation is $O_N(\sqrt{p_0})$ times at most a second internal moment in norm. These estimates also hold for fixed smooth derivatives of the external cutoffs.
+
+Let $\sigma=(|y_j|^2+|z_j|^2)^{1/2}$. We approximate $H_{\rm in}$ by a compactly supported wave $h$ away from every coincidence. In the norm $\norm{F_{\rm in}^{(3)}+\LL^{(3)} h}_{1,2}$ of Appendix~D the omitted current tends to zero by (D.1). At small $\sigma$ the projected wavepacket is $O(\sigma^2)$ for $\ell\ge3$. The norm of the tail on a shell is then $O(\sigma^2)$, leaving $O(\sigma)$ after differentiating the radial cutoff. At large $\sigma$ the omitted wave has norm $O(\sigma^{-9/2})$ and the travel time of order $\sigma$ compensates the inverse radius of the derivative. With radial cuts fixed, integration by parts in the radial momentum controls the time tails. The missing wave is zero near its own pair coincidence and smooth at other pair coincidences. Removing a tube of width $\delta$ around any such pair costs $O(\delta^{9/2-1})$, including the derivative of the cutoff. We may therefore use (D.5) at fixed cuts before taking $h$ to $H_{\rm in}$ in (5.2).
+
+\paragraph{Boundary terms at fusion.}
+Consider first the recombination of the original daughters in elastic scattering (Section~5.2 and Appendix~D of the paper). The spectator is unchanged. In unscaled coordinates the derivative in $y_j$ gives zero by parity. The derivative in $z_j$ acts on $(1-\chi)^2/2$, giving $[q,N_\chi]/2$ with $N_\chi=\int(1-\chi)^2B_j^\dagger B_j\,\dd^9y_j\propto|z_j|^{-9}$. Between equal charge eigenvalues this commutator vanishes.
+
+For distinct spectators $i,f$ the cutoffs have disjoint supports. Thus $H_i=B_i$ wherever $F_f^{(3)}$ contributes. In the outgoing current $[D^{(3)},\chi_f]B_f$, the cutoff is one near the support of $d_f$ and zero near that of $d_i$. Between states of equal free charge eigenvalue $\lambda$, the current acting on the outgoing wavepacket is $(D^{(3)}-\lambda)(\chi_f B_f)-d_f$. Cutting off both radial ends with $\beta$ and integrating by parts gives
+\[
+ \langle F_f^{(3)},\beta H_i\rangle
+ =-\langle d_f,\beta B_i\rangle
+   +\langle \chi_f B_f,[D^{(3)},\beta]B_i\rangle .
+\]
+The derivative in $d_f$ also acts on the incident spectator wave. The rotation of Section~2.4 gives
+\[
+ \mathbf p\cdot z_i-\mathbf p'\cdot z_f=\boldsymbol{\xi}_f\cdot y_f-\boldsymbol{\xi}_i\cdot y_i,\qquad
+ \dd^9y_i\,\dd^9z_i=d^{-9}\,\dd^9y_i\,\dd^9y_f .
+\]
+
+For recombination of the same daughters the errors at the two radial ends in Appendix~D of the paper are $O(\sigma^3)$ and $O(\sigma^{-1})$. For distinct spectators $i,f$ the coordinate pairs $y_i,y_f$ are independent. The product $d_f^\dagger B_i$ in Appendix~D is a tensor product of distributions of combined degree $-19$. The two projected wavepackets are each $O(\sigma^2)$ through two rescaled derivatives. Together with the volume $\sigma^{18}$ this gives $O(\sigma^3)$ at the inner boundary, including the term with the differentiated cutoff.
+
+At the outer boundary the factor $|y_f|^{-9}$ appears to give a logarithm. The angular average of the quadrupole is zero. In the spherical principal value we can therefore subtract the value of the smooth factors at $y_f=0$. A H\"older estimate of exponent $1/2$ gains $(|y_f|/\sigma)^{1/2}$, leaving the integrable radial singularity $(|y_f|/\sigma)^{-1/2}$ in rescaled coordinates. The boundary term is bounded by a constant times $\sigma^{-1}$ times the rescaled H\"older norm. The waves are bounded and their rescaled derivatives are $O(\sigma)$, so interpolation gives a norm $O(\sigma^{1/2})$ and a vanishing boundary term $O(\sigma^{-1/2})$. The outer cutoff convolves the momentum kernel with an approximate delta function. Since the angular denominator satisfies $h\ge(1-|r|)^2$ and the kernel grows at most linearly away from the momentum constraints, the limit gives the on-shell overlap $-d_f^\dagger B_i$. Substituting it into (5.3) gives (5.5). The first term of (5.5) gives the single propagator in (5.6).
+
+\newpage
+\paragraph{The contact term from constituent exchange.}
+We evaluate the trace and supertrace of the second term $d_f^\dagger d_i$ of (5.5). In the notation of Section~3.1 of the paper, $d^2=1-r^2$, $h=1+r^2-2rx$ and $b_r=(1+r^2)x-2r$. The overlap in Appendix~D is $4\boldsymbol{\xi}_f\cdot\boldsymbol{\xi}_i/9=-4p^2 b_r/(9d^2)$. The current has odd fermion parity, reversing the sign in the supertrace. Including the factor of $-2g_j$ in each current, the Jacobian $d^{-9}$ and the trace factors of (3.2), we obtain the correction to $X_r^\pm$ after factoring out $p^2g_f^*g_i$,
+\[
+ \Delta X_r^\pm(x)=\mp\frac{16}{9d^{11}}\frac{(1\pm r)^8}{256}\,b_r .
+\]
+At $x=\pm1$ we have $b_r=\pm h$, so $X_r^-(1)+\Delta X_r^-(1)=X_r^+(-1)+\Delta X_r^+(-1)=0$. This checks the endpoint values for a single exchange. Section~\ref{note:polarized} treats the full contact interaction after subtracting all three exchanges.
+
 \section{The internal dynamics of an extended graviton}\label{app:shell}
-We work out the current $D_vJ-Jq_v$ entering (4.6) for the two elastic calibrations and for $(3,1)\to(2,2)$. As in the paper, we distinguish the dressing of the scattering states (Section~4.2.1) from the effective interaction (Section~4.2.2). We derive the momentum dependence of the wave function in (4.10) and detail the bounds (A.5) used in Section~4.3. The estimates use the stated properties of the physical bound states. We indicate where a failure of the expansion would affect the matching in Section~6.1.
+We work out the current $D_vJ-Jq_v$ of (4.3) entering the transition matrix (4.7) for the two elastic calibrations and for $(3,1)\to(2,2)$. As in the paper, we distinguish the dressing of the scattering states (Section~4.2.1) from the effective interaction (Section~4.2.2). We derive the momentum dependence of the wave function in (4.10) and detail the bounds (A.5) used in Section~4.3. The estimates use the stated properties of the physical bound states. We indicate where a failure of the expansion would affect the amplitude as discussed in Section~6.3.
 
 \subsection{Internal motion in a threshold bound state}\label{note:internal}
 Let $b$ be a normalized internal scalar or the product of two such states. On a dyadic shell $\rho\le w<2\rho$, starting at $\rho=1$, we use $w=(1+|Y|^2)^{1/2}$ for one block and $w=\sqrt{w_1^2+w_2^2}$ for two. Equation~(\ref{eq:tailnorm}) gives $\norm b_\rho\lesssim\rho^{-9/2}$. For two bound pairs one of the two radii is comparable to $\rho$ and the other factor has norm at most one.
@@ -477,7 +561,7 @@ Acting on $w^{-a}z$ loses at most $a$ from $c$. This leaves a weighted inequalit
 For clarity, the duality here uses $\langle g,z\rangle$ on the range of $w^{-a}\mathcal D_b z$. Removing the weighted projection of $z$ on $b$ changes neither quantity. The weighted lower bound controls this functional by $C\norm{w^{a+1}g}$. Its Hilbert space representative is $w^a u$. In particular (\ref{eq:internal}) assumes no gap in the continuous spectrum.
 
 \subsection{One scattering wave for all sixteen supercharges}\label{note:sixteen}
-In a channel of separated D0-branes one can decouple the excited states in a common frame for all the charges \cite[App.~C.1]{tail}. Here each block can itself be at a continuous threshold. We invert the long oscillator on its excited space and use (\ref{eq:internal}) inside a block only on the sources produced by this inversion.
+We give the details of the common dressing discussed in Section~4.2.1 and Appendix~A of the paper. In a channel of separated D0-branes one can decouple the excited states in a common frame for all the charges \cite[App.~C.1]{tail}. Here each block can itself be at a continuous threshold. We invert the long oscillator on its excited space and use (\ref{eq:internal}) inside a block only on the sources produced by this inversion.
 
 Denote the two block ranks by $a_1,a_2$, set $\omega^2=1/a_1+1/a_2$, and choose axis nine along the external separation $R\mathbf n$. Let $\sqrt R\,E_v(Z,\mathbf n)$ be the fast charge at fixed $Z=Y/R$. On the space of $a_1\times a_2$ color matrices put
 \begin{align}
@@ -524,6 +608,14 @@ At $j=3,4,5$ the remaining error at this order is $R^{-j}\Phi(0)s_v$. Test its c
 \end{equation}
 The common form domain makes $D_{b,w'}h_j^\perp+R^{-j}(1-\iota\iota^\dagger)s_{w'}$ square integrable. Applying $D_{b,v}$ to it in distributions gives zero by the mixed equation. It is perpendicular to the kernel and therefore vanishes. This step requires no strong second derivative of $h_j^\perp$. The test on $b$ uses no information about this solution.
 
+\paragraph{Projection onto the two internal states.}
+With the connecting strings unexcited,
+\[
+ D_b=D_{(1)}\otimes\one+(-1)^{F_{(1)}}\otimes D_{(2)},\qquad
+ D_b^2=H_{(1)}\otimes\one+\one\otimes H_{(2)} .
+\]
+The second identity gives (A.2) of the paper. Section~\ref{app:parallel} treats the projection onto the common zero mode.
+
 \subsection{The supercharge projected onto the bound state}\label{app:parallel}
 A diagonal charge correction at orders three through five would defeat the estimate even with perfect control of the excited oscillators. To see its restrictions, assign weight $3m+3f/2$ to $m$ external derivatives and $f$ relative fermions. An excited coefficient $J_i^{\mathrm{exc}}$ has weight at most $i$, and a charge source at $j$ has weight at most $j+1/2$. Each external derivative in units of $Rp_x$ costs three inverse powers of $R$ in the column. The eliminated gauge spin carries at most one slow fermion. Commuting with $q$ either differentiates a coefficient and adds a fermion or contracts one and adds a derivative. At order three, at most one relative fermion and no momentum can return to the vacuum. Indeed the one-relative-fermion part of $J_{3/2}^{\mathrm{exc}}$ is independent of the internal coordinates apart from $b$, so the internal charge kills it and $J_2^{\mathrm{exc}}$ has no relative fermion. The first returns involve just these two coefficients. Equality in the weight bound for an excited coefficient can propagate only from a purely external term on $b$. Each internal momentum, each power of $Y/R$ and each replacement of a relative fermion by an internal one leaves a strict deficit.
 
@@ -548,10 +640,20 @@ The Clifford scalar in the anticommutator forces $d_0=0$ from the traceless part
 \end{equation}
 The common kernel is the span of the $\gamma_i$. Indeed after subtracting the projection on this span we have $M\gamma_i=-\gamma_i M^{\mathsf T}$, so the remainder commutes with the even Clifford algebra. A scalar satisfying the same relation vanishes. But $Me_c=0$ by antisymmetry, and the nine $\gamma_i e_c$ are orthonormal. Thus $T=0$.
 
-The perpendicular correction $h_3^\perp$ has weight at most $3/2$. For $j=4$ the maximum weight $9/2$ in the source is purely external and is removed by projection off $b$, so $h_4^\perp$ has weight at most three. For $j=5$ the bound is $9/2$. These facts justify the count of momentum and spin used in (5.11). We set $h_5^\parallel=0$ and need no parallel equation at $j=6$.
+The perpendicular correction $h_3^\perp$ has weight at most $3/2$. For $j=4$ the maximum weight $9/2$ in the source is purely external and is removed by projection off $b$, so $h_4^\perp$ has weight at most three. For $j=5$ the bound is $9/2$. These facts justify the count of momentum and spin used in Appendix~B of the paper. We set $h_5^\parallel=0$ and need no parallel equation at $j=6$.
 
 \subsection{The response of the connecting strings to internal motion}\label{app:current}
-For a rank-three graviton and a single D0-brane we calculate the first correction that depends on the internal momenta. Although $D_{b,v}b_3=0$, the internal charge now acts on a wave in which the fast and slow fermions are coupled.
+At order $R^{-3/2}$ the internal charge acts on $\theta_Y$ in $J_{3/2}^{\mathrm{exc}}$. Since $D_b b=0$, we use
+\[
+ \{D_b,\theta_A\}=\sum_i P_{Y,i}^A\gamma_i v
+       -\sum_{i<j}(\ii[Y_i,Y_j])^A\gamma_i\gamma_j v
+\]
+for an internal generator $T_A$. Two further terms come from the quadratic displacement of the fast vacuum and the longitudinal momentum fixed by Gauss' law. Take the separation along axis nine. For one transverse boson of polarization $I$ and one fast fermion, the spinor coefficient in color component $A$, suppressing the common color factor, is
+\[
+ \frac{\sqrt{\mu_{ab}}}{2}\gamma_9\left(\sum_{l=1}^9\gamma_l\gamma_I P_{Y,l}^A
+       +2\sum_{J<9}\gamma_J(\ii[Y_I,Y_J])^A\right)v .
+\]
+Here the ranks are $a,b$ and the fast frequency in scaled units is $1/\sqrt{\mu_{ab}}$. We give the individual contributions below for $(a,b)=(3,1)$.
 
 Let $T_a$ be the trace-orthonormal generators of the rank-three block, $H_a^{\rm col}$ their real left actions on the three long complex colors, $J_{\rm col}$ multiplication by $\ii$, and $K_a=J_{\rm col}H_a^{\rm col}$. Set $t_I=\sqrt R W_I$ for the eight real transverse vectors in color space. The part of the first correction involving the internal spin $\theta_a$ is
 \begin{equation}
@@ -732,7 +834,13 @@ The weaker second term includes the free commutator on the preceding correction.
 \paragraph{Why a finite calculation suffices.}
 Keep the two rows $Q_\Phi\mathcal F^\circ$ and $\Phi^\dagger\mathcal F^\circ$ separate. In particular $D_{b,v}h_i$ could be too large for the last row of (\ref{eq:table}). In the excited row it is absent and in the vacuum row it occurs with coefficient \emph{exactly one}, since $\Phi^\dagger\Phi=1$. It is a polynomial of degree $2i\leq10$ in $\zeta$ and drops out of the twelfth derivative. The free commutator on $h_i$ has degree $2i+2$, so only $[q_v,h_5]$ contributes to this derivative, at cost $\rho^{-6}c_\rho$. Expanding the outside projector separately and estimating the resulting terms in absolute value would lose this cancellation.
 
-After the last excited solve by $J_6^{\mathrm{exc}}$ the first twelve Taylor coefficients, of degrees zero through eleven, vanish in both rows. This is an identity on every fixed shell, including for the coefficients multiplying derivatives of the test. For either row $U$ the derivative in (A.6) of the paper controls the remainder,
+After the last excited solve by $J_6^{\mathrm{exc}}$ the first twelve Taylor coefficients, of degrees zero through eleven, vanish in both rows. This is an identity on every fixed shell, including for the coefficients multiplying derivatives of the test. For either row $U$ a sufficient uniform estimate for (A.5) is
+\[
+ \sup_{0\le z\le\zeta}\norm{\partial_z^{12}U(z)}_\rho
+ \lesssim_N\rho^{-11/2}+\rho^{-6}c_\rho,\qquad
+ \sum_{\rho=1,2,4,\ldots}c_\rho^2<\infty .
+\]
+The first power follows from a tail of norm $\rho^{-9/2}$, a charge of size $\sqrt\rho$ and a factor $\rho^{-3/2}$ gained when a commutator replaces two internal coordinates. The second includes the free commutator on $h_5$. Applying these estimates on the normalized states as the shells grow with $R$ is a physical assumption at arbitrary fixed rank. Taylor's formula gives
 \begin{equation}
  \norm{U(\zeta)}_\rho\lesssim
  (\rho/R)^6\sup_{0\leq z\leq\zeta}
@@ -753,9 +861,9 @@ The second bound is on the whole tube and $(m)$ selects $m$ derivatives in units
  \lesssim\lambda+R^{-1}.
  \label{eq:checkinner}
 \end{equation}
-Here the sum is dyadic. This gives the second bound in (A.5), used in Sections~4.3, 5.2 and 5.4. The momentum estimate in (\ref{eq:finalshell}) checks (5.11) separately.
+Here the sum is dyadic. This gives the second bound in (A.5), used in Sections~4.3 and 5.3 and in Appendix~B. The momentum estimate in (\ref{eq:finalshell}) checks (\ref{eq:shift}) separately.
 
-For the shifted column, an excited term in the first column of (\ref{eq:table}) of order $i$ with $m$ wavepacket derivatives costs $L^{3m-i}\rho^{i-6-3m/2}$ after the shift. For $i\leq6$ the shell sum grows at most logarithmically, and at $i=3m$, $m=1,2$, it is summable. The order-three external coordinate change acts on $b$ itself. An internal correction carrying one derivative at order four or five costs at most $L^{3-i}\rho^{i-5} c_\rho$ and its excited descendants obey the second column of (\ref{eq:table}). Only at fully saturated weight can a term survive. In that case the derivatives leave no weight for an internal insertion. Dividing the internal momenta or commutators by $\sqrt L$ costs at most $\sqrt{\rho/L}$ in the divided norms and gives convergence to zero on fixed shells. These estimates give the tightness used in Section~5.4.
+For the shifted column, an excited term in the first column of (\ref{eq:table}) of order $i$ with $m$ wavepacket derivatives costs $L^{3m-i}\rho^{i-6-3m/2}$ after the shift~(\ref{eq:phase}). For $i\leq6$ the shell sum grows at most logarithmically, and at $i=3m$, $m=1,2$, it is summable. The order-three external coordinate change acts on $b$ itself. An internal correction carrying one derivative at order four or five costs at most $L^{3-i}\rho^{i-5} c_\rho$ and its excited descendants obey the second column of (\ref{eq:table}). Only at fully saturated weight can a term survive. In that case the derivatives leave no weight for an internal insertion. Dividing the internal momenta or commutators by $\sqrt L$ costs at most $\sqrt{\rho/L}$ in the divided norms and gives convergence to zero on fixed shells. At $\eta L\le\rho\lesssim L$ the excited terms are $O_\eta(L^{-9/2})$ for $m=1$ and $O_\eta(L^{-3})$ for $m=2$. The coordinate shift at order three acts on the original tail. For $i=4,5$ an internal correction linear in momentum costs at most $O_\eta(L^{-2})$. With two momenta all six powers of $L^{-1}$ are already used. These are the large-radius estimates used in (\ref{eq:shift}).
 
 \subsection{The shift in the relative coordinate and its effect on the force}\label{app:successive}
 We first justify the use of (\ref{eq:parallelsquare}) before the next internal equation is solved. We then calculate the displacement of the external coordinate, retaining the effect of moving a constituent inside either block. Finally we calculate how this change in the excited state affects the long-range interaction.
@@ -835,7 +943,7 @@ $-\omega\sum_I d_I\,\theta_f^{\mathsf T}(\eta\otimes t_I)/(\sqrt R\,r)$,
 since $T d_\perp=\delta^2 d_\perp/r$ for the precision in (\ref{eq:section}). Dividing by $-2Rr$ gives precisely the second term. A second gauge generator costs $R^{-2}$ in the Hamiltonian and the internal momentum in $\ell$ costs $R^{-3/2}$ before pairing with the spin. Neither enters this variation.
 
 \paragraph{The two contributions to the projected velocity.}
-On this root write the sum of $J^\dagger[z_i,J]$ and $J^\dagger(V_i-z_i)J$ as $R^{-3}\eta^{\mathsf T}M_i(d)v$. The first return gives $-\omega^2\gamma_i/r^3$ through linear order. Indeed in (\ref{eq:colorgram}) the frequency changes to $r$, and the cross term with the new excitation is proportional to $\{\gamma(d/r),\gamma(d_\perp)\}$, hence quadratic. For the second return the radial covector is unchanged by the phase-gradient correction (B.2), since the radial momentum has no transverse component. The fast and slow changes on axis $I$ are, to the orders needed,
+On this root write the sum of $J^\dagger[z_i,J]$ and $J^\dagger(V_i-z_i)J$ as $R^{-3}\eta^{\mathsf T}M_i(d)v$. The first return gives $-\omega^2\gamma_i/r^3$ through linear order. Indeed in (\ref{eq:colorgram}) the frequency changes to $r$, and the cross term with the new excitation is proportional to $\{\gamma(d/r),\gamma(d_\perp)\}$, hence quadratic. For the second return the radial covector is unchanged by the phase-gradient correction (\ref{eq:phaseorbit}), since the radial momentum has no transverse component. The fast and slow changes on axis $I$ are, to the orders needed,
 \[
  \frac{\omega}{\delta R^{3/2}}\sum_c t_{Ic}\theta_{f,c}^{\mathsf T}\gamma_9 v,\qquad
  \frac{\omega}{\delta R^3}\sum_{c,J}t_{Ic}t_{Jc}z_J .
@@ -895,7 +1003,7 @@ We can also isolate the first new excited source, at $11/2$. Its part from $J_{<
 Indeed $J_3^{\mathrm{exc}}$ cancels the $5/2$ defect of $J_{<3}$. Only the first term has two wavepacket derivatives. Inverting on the full source therefore includes the quadratic part of $J_3^{\mathrm{exc}}T_3$ in $J_6^{\mathrm{exc}}$. In the recursion we fix $h_4$ including its norm adjustment before $J_5^{\mathrm{exc}},J_{11/2}^{\mathrm{exc}}$, then $h_5^\perp$ before $J_6^{\mathrm{exc}}$. Equation~(\ref{eq:table}) controls the resulting sums up to the aperture.
 
 \paragraph{Check in the force.}
-Under (5.9) set $t_P=-\ii u(X)\cdot P$. Let $A$ be the limit of $L^{3/2}J_{3/2}^{\mathrm{exc}}$, $C(P)$ the surviving excited part of $\big(J_3^{\mathrm{exc}}\big)^{[1]}$ and $\Lambda(P)$ the limit of $L^{3/2}(\Sigma_L(P)-q(P))$. At scalar centers write $E_X=\sqrt{|X|}E_{v0}$ and suppress $b$. The one-derivative equation at $5/2$ reads
+With the momentum shift (\ref{eq:phase}) set $t_P=-\ii u(X)\cdot P$. Let $A$ be the limit of $L^{3/2}J_{3/2}^{\mathrm{exc}}$, $C(P)$ the surviving excited part of $\big(J_3^{\mathrm{exc}}\big)^{[1]}$ and $\Lambda(P)$ the limit of $L^{3/2}(\Sigma_L(P)-q(P))$. At scalar centers write $E_X=\sqrt{|X|}E_{v0}$ and suppress $b$. The one-derivative equation at $5/2$ reads
 \begin{equation}
  E_X C(P)+\Lambda(P)\Phi_0+[q(P),A]=0 .
  \label{eq:shiftedcheck}
@@ -919,7 +1027,7 @@ where we used the line variables of Appendix~B for a single D0-brane and a block
 We checked (\ref{eq:shiftedcheck}) for all sixteen charges in $(2,1),(3,1),(2,2)$, using $(1,1)$ to check the single-color normalization and $C(P)=\ii H_0^{-1}P\cdot\partial_X\Phi_0$ from the moving oscillator. On the sampled gaps the coefficient error in (\ref{eq:rootwave}) was below $10^{-13}$. Extrapolated centered differences reproduced (\ref{eq:rootresponse}) to $2\times10^{-11}$ in Frobenius norm.
 
 \subsection{Can excited oscillators feed the three-center continuum?}\label{app:graphpair}
-In Section~\ref{app:linearforce} we check the force with a wave linear in the relative momentum. To use that wave we must verify that its larger excited current leaves the continuum pairing (5.4) unchanged. Keep all the $h_i$ in (\ref{eq:column}) but stop at $J_5^{\mathrm{exc}}$, using Section~\ref{app:successive} to determine the coefficients. Before differentiating the aperture we need
+In Section~\ref{app:linearforce} we check the force with a wave linear in the relative momentum. To use that wave we must verify that its larger excited current leaves the continuum pairing (5.2) unchanged, as required in Section~5.3 of the paper. Keep all the $h_i$ in (\ref{eq:column}) but stop at $J_5^{\mathrm{exc}}$, using Section~\ref{app:successive} to determine the coefficients. Before differentiating the aperture we need
 \[
  \norm{Q_\Phi\mathcal F^\circ}\lesssim R^{-5},\qquad
  \norm{\Phi^\dagger\mathcal F^\circ}\lesssim R^{-6}.
@@ -941,11 +1049,11 @@ The slow square is positive even on nonsinglets. The neutral fast gap controls $
 
 We use (\ref{eq:otherwave}) only for the excited part of the current. The vacuum error of order $R^{-6}$ is already smaller than the splitting current of order $R^{-11/2}$.
 
-Let $G$ be the scaled excited current inside the aperture. Its $W^{1,1}_\tau L^2$ norm on a shell with $s=p_0R$ is bounded by $\sqrt R\,\min(s,s^{-3/2})$ by the count in (E.1). Pairing with $T$ multiplies this bound by (\ref{eq:otherwave}). Summing gives $\|G\|_{1,2}=O(p_0^{-1/2})$ but $V=(D_{p_0}-\ii)^{-1}G$ has $W^{1,1}_\tau L^2$ norm $O(p_0\log(2/p_0))$. For either time ordering $\sigma=\pm1$, integration by parts gives $\mathcal U_\sigma G=\ii\mathcal U_\sigma(\partial_\tau V-V)-\ii\sigma V$. Thus even pairing two such defects costs $O(\sqrt{p_0}\log(2/p_0))$ in either time ordering. Move the evolution onto $G$ in mixed pairings. The remaining vacuum error costs $O(\sqrt{p_0})$ in integrated norm. Only the splitting current survives. These estimates persist under the fixed cutoffs in (E.4). For the first test of (E.5) pair the resolvent against $(D_{p_0}+\ii) I_{p_0} h$, bounded by (\ref{eq:lift}).
+Let $G$ be the scaled excited current inside the aperture. Its $W^{1,1}_\tau L^2$ norm on a shell with $s=p_0R$ is bounded by $\sqrt R\,\min(s,s^{-3/2})$ by the count in (D.1). Pairing with $T$ multiplies this bound by (\ref{eq:otherwave}). Summing gives $\|G\|_{1,2}=O(p_0^{-1/2})$ but $V=(D_{p_0}-\ii)^{-1}G$ has $W^{1,1}_\tau L^2$ norm $O(p_0\log(2/p_0))$. For either time ordering $\sigma=\pm1$, integration by parts gives $\mathcal U_\sigma G=\ii\mathcal U_\sigma(\partial_\tau V-V)-\ii\sigma V$. Thus even pairing two such defects costs $O(\sqrt{p_0}\log(2/p_0))$ in either time ordering. Move the evolution onto $G$ in mixed pairings. The remaining vacuum error costs $O(\sqrt{p_0})$ in integrated norm. Only the splitting current survives. These estimates persist under the fixed cutoffs in (D.4). For the first test of (D.5) pair the resolvent against $(D_{p_0}+\ii) I_{p_0} h$, bounded by (\ref{eq:lift}).
 
 \clearpage
 \section{Hamiltonian checks of the interior current and the force}\label{app:hamiltonian}
-We can test the current of an extended rank-three graviton directly in the Hamiltonian. We can also calculate the long-range interaction with a wave for which the squared current contributes at leading order. These checks separate the effects of the long oscillators from the assumption about the normalized internal state.
+We test the current of an extended rank-three graviton directly in the Hamiltonian. We can also calculate the long-range interaction with a wave for which the squared current contributes at leading order. These checks separate the effects of the long oscillators from the assumption about the normalized internal state.
 
 \subsection{Can the internal continuum enhance the oscillator excitation?}\label{app:twocharge}
 Use the real color matrices of Section~\ref{app:current} and write $\Phi_0=\Phi(0)$, $Z=Y/R$. After the first Yukawa correction the coefficient of $R^{-1}$ in $(HJ-Jq^2)$ on the three-D0 bound state, before adding $J_2^{\mathrm{exc}}$, defines $\mathcal S$ by
@@ -982,15 +1090,15 @@ Let $r_{v,3/2}^{\mathrm{exc}}(\rho)$ denote the smooth restriction of $r_{v,3/2}
 This gains $\sqrt{\rho/R}$ relative to $R^{-11/2}$, just as in (\ref{eq:finalshell}). No convergent expansion in the unbounded internal charge is needed. This test isolates repeated internal action on the large source. The moving line and the return to the gapless vacuum still require the matching in Section~\ref{app:shell}.
 
 \subsection{The force with a wave function linear in the relative momentum}\label{app:linearforce}
-We now compute the direct term in (4.6) with the wave of Section~\ref{app:graphpair} for the two elastic reactions $(a,1)$, $a=2,3$. Removing $J_{11/2}^{\mathrm{exc}}$ and $J_6^{\mathrm{exc}}$ leaves at most one wavepacket derivative. Write $U=-Q_\Phi(J_{11/2}^{\mathrm{exc}}+J_6^{\mathrm{exc}})$ for the change in $J$ with the same cutoffs and set $\mathcal F_U=DU-Uq$. This alternative wave gives the same scattering states at infinity. To check the direct term separately, (5.8) gives
+We now check the dependence on the dressing discussed in Appendix~B of the paper. We evaluate the direct term of (4.7) with the wave of Section~\ref{app:graphpair} for the two elastic reactions $(a,1)$, $a=2,3$. Removing $J_{11/2}^{\mathrm{exc}}$ and $J_6^{\mathrm{exc}}$ leaves at most one wavepacket derivative. Write $U=-Q_\Phi(J_{11/2}^{\mathrm{exc}}+J_6^{\mathrm{exc}})$ for the change in $J$ with the same cutoffs and set $\mathcal F_U=DU-Uq$. This alternative wave gives the same scattering states at infinity. To check the direct term separately, (B.1) gives
 \begin{equation}
- K[J+U]-K[J]=[q^2,J^\dagger U]
+ \mathbb T_{\mathrm{dir}}[J+U]-\mathbb T_{\mathrm{dir}}[J]=[q^2,J^\dagger U]
  +\{q,U^\dagger\mathcal F+\mathcal F^\dagger U+U^\dagger\mathcal F_U\}.
  \label{eq:forcechange}
 \end{equation}
-The commutator vanishes on shell since $q^2$ is the free energy. On unit scaled tests, $U=O(L^{-11/2})$ by (\ref{eq:table}). The fast charge costs $\sqrt L$, giving $\mathcal F_U=O(L^{-5})$. Thus the anticommutator costs $L^{-23/2}$ before the volume factor. With $s=p_0L$, its angular matrix elements cost at most $L^{-5/2}s^6$ at small $s$ and $L^{-5/2}s^{-2}$ at large $s$. Each leg supplies three powers at the origin and loses at most three of four powers of stationary phase decay at infinity. This is $o(p_0^2)$ after the shell sum. Thus each of the two terms of (4.6) has the same leading high moments as before.
+The commutator vanishes on shell since $q^2$ is the free energy. On unit scaled tests, $U=O(L^{-11/2})$ by (\ref{eq:table}). The fast charge costs $\sqrt L$, giving $\mathcal F_U=O(L^{-5})$. Thus the anticommutator costs $L^{-23/2}$ before the volume factor. With $s=p_0L$, its angular matrix elements cost at most $L^{-5/2}s^6$ at small $s$ and $L^{-5/2}s^{-2}$ at large $s$. Each leg supplies three powers at the origin and loses at most three of four powers of stationary phase decay at infinity. This is $o(p_0^2)$ after the shell sum. Thus each of the two terms in (4.7) retains its leading moments for $\ell\ge3$.
 
-Use the shortened insertion from now on and write $J_1$ for its part linear in $P$ after (5.9). The first term in the decomposition of $\mathcal F_L^{[2]}/\sqrt L$ in Section~\ref{app:successive} is now absent. Writing $\mathcal V$ for the limiting fast excitation, we have
+Use the shortened insertion from now on and write $J_1$ for its part linear in $P$ after (\ref{eq:phase}). The first term in the decomposition of $\mathcal F_L^{[2]}/\sqrt L$ in Section~\ref{app:successive} is now absent. Writing $\mathcal V$ for the limiting fast excitation, we have
 \begin{equation}
  L^{3/2}\big((\Sigma_L(P)-q(P))J_1+[q(P),J_1]\big)\longrightarrow b\,\mathcal V .
  \label{eq:linearforce}
@@ -1002,7 +1110,7 @@ We can determine the norm of $\mathcal V$ at fixed internal coordinates. Write $
  E_X \mathcal V=\mathcal D_1j_1+\mathcal D_2\Phi_0,\qquad
  \norm{\mathcal V}^2=b_\perp\epsilon^4\langle z,H_w z\rangle,
 \]
-where the second equality uses the line units of Appendix~B of the paper. Indeed $\mathcal V$ has odd fast parity, $E_X^2=H_0$ and the right side of the first equation is the source for $-j_2$. Since $J$ is linear in $P$, the only degree-four term of $J^\dagger HJ-J^\dagger Jq^2$ comes from the quadratic kinetic energy on $j_1$. Integrating the two terms using Appendix~B of the paper gives
+where the second equality uses the line units of Appendix~B of the paper. Indeed $\mathcal V$ has odd fast parity, $E_X^2=H_0$ and the right side of the first equation is the source for $-j_2$. Since $J$ is linear in $P$, the only degree-four term of $J^\dagger HJ-J^\dagger Jq^2$ comes from the quadratic kinetic energy on $j_1$. Integrating the two terms using the matrix elements in Section~\ref{note:fourth} gives
 \begin{equation}
  \int v^{\mathsf T} Wv\,\dd\tau=\frac{2a(2a^2+38a+1)}{105},\qquad
  \int z^{\mathsf T} H_w z\,\dd\tau=\frac{a(4a^2+76a+107)}{105}.
@@ -1010,18 +1118,115 @@ where the second equality uses the line units of Appendix~B of the paper. Indeed
 \end{equation}
 Their difference is $-a$. All nonlinear powers of the rank cancel. Dropping the square for this wave would give the wrong sign.
 
-We can also vary the dressing continuously. Denote the two integrals in (\ref{eq:linearresult}) by $A$ and $D$ respectively. Replace the quadratic part $z$ of the wave by $\alpha z$ before imposing its equation of motion. After one integration by parts the integrated fourth-order energy is
+\paragraph{Continuous variation of the dressing.} Denote the two integrals in (\ref{eq:linearresult}) by $A$ and $D$ respectively. Replace the quadratic part $z$ of the wave by $\alpha z$ before imposing its equation of motion. After one integration by parts the integrated fourth-order energy is
 \[
  A+(\alpha^2-2\alpha)D=-a+(\alpha-1)^2D .
 \]
-The term linear in $\alpha$ comes from the coupling to $v$. The quadratic term is the excitation energy. The error in the equation for $z$ is $(\alpha-1)H_w z$, so the leading change in the current is the fast supercharge acting on $(\alpha-1)z$. Its squared norm integrates to $(\alpha-1)^2 D$. Subtracting it as in (5.8) leaves $-a$ for every $\alpha$, including $\alpha=0$ for the wave linear in momentum.
+The term linear in $\alpha$ comes from the coupling to $v$. The quadratic term is the excitation energy. The error in the equation for $z$ is $(\alpha-1)H_w z$, so the leading change in the current is the fast supercharge acting on $(\alpha-1)z$. Its squared norm integrates to $(\alpha-1)^2 D$. Subtracting it as in (B.1) leaves $-a$ for every $\alpha$, including $\alpha=0$ for the wave linear in momentum.
 
-To check the mode integrals on p.~4 of this note independently, we compute the phase of a single complex color from the time-dependent Gaussian. Its width $\Omega_c$ satisfies $\ii\epsilon\Omega_c'=\Omega_c^2-w^2-\epsilon^2 c$, with $c=3/w^4$ for a special mode and zero otherwise. For the ratio $z_s$ of excited to ground spin amplitudes, $\ii\epsilon z_s'=2wz_s+\ii\epsilon(1+z_s^2)/(2w^2)$. Expand from $\Omega_c=w$, $z_s=0$ at order zero. The phase density per complex off-block color at fourth order is
+\paragraph{Independent check.} To check the mode integrals on p.~\pageref{note:modeintegrals}, we compute the phase of a single complex color from the time-dependent Gaussian. Its width $\Omega_c$ satisfies $\ii\epsilon\Omega_c'=\Omega_c^2-w^2-\epsilon^2 c$, with $c=3/w^4$ for a special mode and zero otherwise. For the ratio $z_s$ of excited to ground spin amplitudes, $\ii\epsilon z_s'=2wz_s+\ii\epsilon(1+z_s^2)/(2w^2)$. Expand from $\Omega_c=w$, $z_s=0$ at order zero. The phase density per complex off-block color at fourth order is
 \[
  [\epsilon^4]\left(7\Omega_0+\Omega_{3/w^4}-8w-\frac{4\ii\epsilon z_s}{w^2}\right)
  =-\frac{9(33\tau^4-55\tau^2+7)}{16w^{11}} .
 \]
 Its integral is $-1$. The second-order density integrates to zero.
+\subsection{Extracting the fourth-order force}\label{note:fourth}
+\paragraph{Derivatives of the current.}
+On a shell $R\sim L$ write $x_{\rm rel}=LX$. To extract the term with four momenta, we multiply the test wave by $\exp(\ii L^2P\cdot x_{\rm rel})$, where $P$ is an auxiliary momentum. The momentum acting on the profile becomes
+\begin{equation}
+ p_x=L^2P+L^{-1}p_X .
+ \label{eq:phase}
+\end{equation}
+Here $p_X=-\ii\nabla_X$ acts on the slowly varying profile. The power $L^2$ ensures that $p_x^4/R^7$ gives a finite coefficient of $P^4$ in $\mathbb T_{\mathrm{dir}}/L$. Since we take Taylor coefficients at $P=0$ \emph{before} sending $L$ to infinity, we need no high-energy approximation. In the expansion of $J$ at fixed $Lp_x$, each external momentum costs three powers of $1/L$ (Sections~\ref{app:parallel} and~\ref{note:shells}). The shift (\ref{eq:phase}) compensates precisely these powers for one momentum at order three and two at order six, leaving the internal bound state to enter only through its norm.
+
+Denote the degree $m$ part of the shifted current by $\mathcal F_L^{[m]}$. The leading splitting current is independent of $P$. Since the current is at most cubic, the coefficient of degree four in $\mathcal F^\dagger\mathcal F/L$ is
+\begin{equation}
+ \frac{1}{L}\left(
+ \mathcal F_{L}^{[2]\dagger}\mathcal F_{L}^{[2]}+
+ \mathcal F_{L}^{[1]\dagger}\mathcal F_{L}^{[3]}+
+ \mathcal F_{L}^{[3]\dagger}\mathcal F_{L}^{[1]}\right).
+ \label{eq:danger}
+\end{equation}
+Each shifted derivative supplies $L^3$ in units of $Lp_x$. The first bound of (A.5) gives $\|\mathcal F_L^{[m]}\|\lesssim L^{3m-11/2}$ for $m=1,2$ by testing on finitely many smooth profiles. At $m=2$ this allows a current of order $\sqrt L$, whose square could change the force.
+For small $\eta>0$ and $w<\eta L$ the second bound in (A.5) limits the norm of $\mathcal F_{L}^{[2]}/\sqrt{L}$ by $O_N(\sqrt\eta+L^{-1/2})$. For $w\ge\eta L$ we can use the falloff of the internal wave function itself. By the displaced wave estimates in Section~\ref{note:shells} the shifted one- and two-momentum coefficients of $J$ in this region are at most $O_\eta(L^{-2})$. The unshifted charge acting on these oscillator states costs $O(\sqrt{L})$ and its shift costs $O(L^2)$, so that this region gives a vanishing contribution to $\mathcal F_{L}^{[2]}/\sqrt{L}$ at fixed $\eta$. Taking $L$ large and then $\eta$ small, we obtain
+\begin{equation}
+ \norm{\mathcal F_{L}^{[1]}}=O_N(L^{-5/2}),\qquad
+ \norm{\mathcal F_{L}^{[2]}}=o(\sqrt{L}),\qquad
+ \norm{\mathcal F_{L}^{[3]}}=O_N(L^2).
+ \label{eq:shift}
+\end{equation}
+For the linear term the first estimate in (A.5) already suffices. The cubic term comes from the shift of the charge acting on the bounded quadratic part of the insertion. Its product with the linear term divided by $L$ is $O_N(L^{-3/2})$, while the square of the quadratic term divided by $L$ is $o(1)$. All three terms in (\ref{eq:danger}) therefore vanish in the limit. To reach this conclusion we needed the corrected wave function through order $L^{-6}$, including the phase induced by the radial shift of Section~4.2.2 of the paper.
+
+\paragraph{Gauss' law on the moving trajectory.}
+The factor of three in the last term of (B.2) is a consequence of imposing Gauss' law in the rotating plane. Let $A$ and $C$ map an infinitesimal gauge parameter to the induced displacements of the longitudinal oscillators and of the slow coordinates, respectively, and denote by $A_0$ the value of $A$ at pointlike centers. Differentiating the constraint $W_c\cdot x_{\rm rel}=0$ as the plane tilts gives the compensating displacement $(\mathsf E P)_c=-W_c\cdot P_\perp/|x_{\rm rel}|$. By skew symmetry $C^{\mathsf T}P=A_0^{\mathsf T}\mathsf E P$. Requiring the phase gradient to be orthogonal to the gauge orbit, we find for its longitudinal and slow components, in units of $L^2$,
+\begin{equation}
+ \ell_P=-(A-\mathsf EC)^{-\mathsf T} A_0^{\mathsf T}\mathsf EP,\qquad
+ P-\mathsf E^{\mathsf T}\ell_P ,
+ \label{eq:phaseorbit}
+\end{equation}
+respectively. To leading order $\ell_P=-\mathsf EP$, so that squaring the longitudinal component gives $|\mathsf EP|^2$ while the cross term in the slow kinetic energy gives another $2|\mathsf EP|^2$.
+
+The first-order equation fixes the excited oscillator wave, but we also need the phase in the vacuum. Let $j$ denote the oscillator wave remaining in $J$ through second order in $P$ after projecting both blocks onto their bound states. Testing $HJ-Jq^2=D\mathcal F+\mathcal Fq$ on the internal state and oscillator basis gives $\mathcal D_P j=0$ through this order. Indeed, after division by $L$ the error at degree $m=1,2$ is $O(L^{-1/2}\norm{\mathcal F_L^{[m]}}+L\norm{\mathcal F_L^{[m-1]}})$, which vanishes by (A.5) and (\ref{eq:shift}). Projecting the second-order equation onto the vacuum fixes the phase of the first-order wave along the trajectory. Thus the matching of supercharges used for exchange already determines the phase needed for the force.
+
+\paragraph{Matrix elements in the instantaneous basis.}
+We use $\tau,w,\epsilon,G,W$ and the real amplitudes $v,z$ of Appendix~B. There are $16a$ real oscillators of frequency $w$ with annihilation operators $a_i$ and $8a$ occupied spin doublets. For each real color the sum in $W$ picks out the oscillator polarized along $P_\perp$, the direction of motion perpendicular to the line of centers. Since the transverse velocity is $V/w$, the constraint term in (B.2) shifts the squared frequency of these $2a$ modes by $3\epsilon^2/w^4$. The change of frequency along the trajectory gives the bosonic connection $\tau(a_i^2-a_i^{\dagger 2})/(4w^2)$. A spin doublet rotates through half the angle swept out by the line of centers, giving $(G_i)_{10}=-1/(2w^2)$ in a real antisymmetric convention.
+
+Let $E_4$ denote the coefficient of $\epsilon^4$ in the oscillator energy in units of $b_\perp$. To calculate it we move one derivative and $G$ onto the bra and use the second equation in (B.4). This gives
+\begin{equation}
+ E_4=v^{\mathsf T} Wv-z^{\mathsf T} H_w z-(v^{\mathsf T}z)',\qquad
+ v^{\mathsf T} Wv=2au\big(v^{\mathsf T}v+2\sqrt2\,v_0 v_B+4v_B^2\big),
+\end{equation}
+where $v_B=-\sqrt2\,\tau/(8w^3)$ is the amplitude for creating a pair of bosons. By (B.4) we can evaluate $z^{\mathsf T}H_w z$ by summing the squared excited components of $v'+Gv+W|0\rangle$ divided by their excitation energies. In the table below $\one_{i\parallel P_\perp}$ is one only for a pair in the selected bosonic polarization.
+\begin{center}
+\begin{tabular}{@{}llc@{}}
+\toprule
+Excitation & Source & Gap\\
+\midrule
+One pair or spin flip $i$ & $v_i'-v_0 d_i+\sqrt2\,u\,\one_{i\parallel P_\perp}$ & $2w$\\
+Two distinct excitations $i<j$ & $-d_i v_j-d_j v_i$ & $4w$\\
+Four quanta of one boson & $-\sqrt6\,d_i v_i$ & $4w$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The middle row includes excitations of different colors. Only a bosonic mode contributes to the last row, since a spin cannot flip twice in the same direction. Substituting these matrix elements gives
+\begin{equation}
+ E_4=-\frac{15a}{16 w^7}
+       +\frac{\dd}{\dd\tau}
+        \frac{a\tau((2a^2-23)\tau^2-33)}{48 w^9}.
+ \label{eq:E4}
+\end{equation}
+The quantity differentiated in (\ref{eq:E4}) is $\mathcal B$ in (B.6) of the paper. In physical units this term is a derivative along the free trajectory of a function of order $v^3/R^6$, smooth at radial incidence. Its flux through a small eight-sphere vanishes as $R^2$, so integration by parts produces no contact term at the origin. The on-shell matrix element is proportional to $\bar{\mathbf p}\cdot\mathbf Q=0$.
+Allowing a real vacuum component $z_0$ would change the energy only by the total derivative $-(v_0z_0)'$.
+
+Integrating (\ref{eq:E4}) along the trajectory gives $-a$, as expected for the sum of the contributions of $a$ complex colors. Setting $v_0=0$ while solving only the excited equations and keeping the truncated norm would give $-a+16a^2/105$. The spurious term quadratic in the rank arises because this choice leaves a residual $a(1-2\tau^2)/(2w^5)$ in the vacuum equation. We thus need the phase and normalization of the same channel wave to recover the absolute strength of (B.7).
+
+\paragraph{Large separations dominate the leading amplitude.}
+For momentum transfer $Q$ of order $p_0$, the radial measure times the potential gives $p_0^4 R\,\dd R$. Thus separations of order $1/p_0$ can give an amplitude of order $p_0^2$, whereas at fixed radius each partial wave with $\ell\ge3$ starts at order $p_0^3$ or higher. We need to check that the extra derivatives in the current do not undo this centrifugal suppression.
+
+We write $\mathbb T_{\mathrm{dir}}=\sum_\alpha \mathbb T_{\mathrm{dir},\alpha}(x_{\rm rel})p_x^\alpha$ with the derivatives on the right and $\alpha$ a multi-index counting the momentum factors in each direction. On a locally constant test after the shift (\ref{eq:phase}), the coefficient of $P^\alpha$ in $\mathbb T_{\mathrm{dir}}/L$ is $L^{2m'-1}\mathbb T_{\mathrm{dir},\alpha}(LX)$, where $m'=|\alpha|$. For $m'=4,5,6$ the respective bounds on $C^3$ tests are $O(1),O(L^{3/2}),O(L^3)$, allowing for the product of the quadratic and cubic currents and the square of the cubic current.
+
+For $\sigma=p_0L\le1$ the two harmonics together supply at least $6-m'$ powers of $\sigma$ after differentiation. At large $\sigma$ stationary phase gives $\sigma^{-8}$, with at most three powers lost to derivatives of the tests. Including the volume and momentum factors, we obtain for the three degrees respectively
+\begin{equation}
+ O(L^{-2},L^{-7/2},L^{-5})\ \times\
+ \begin{cases}\sigma^6,&\sigma\leq1,\\ \sigma^{m'-5},&\sigma\geq1.\end{cases}
+ \label{eq:dom}
+\end{equation}
+After division by $p_0^2$ all three terms admit the summable bound $C\min(\sigma,\sigma^{-3})$, and only degree four survives at fixed $\sigma$ as $p_0\to0$. The contribution from the core is $O(p_0^6)$. Changes of ordering drop out of the wavepacket combination (C.1) of Appendix~C.
+
+\subsection{Wavepackets at fixed momentum transfer}\label{note:interpolate}
+We take wavepackets with smooth radial profiles $p_0^{-9/2}h_{\rm rad}(p/p_0)$ supported in a fixed finite band away from zero. The prefactor keeps the norm fixed since $p^8\dd p$ scales as $p_0^9$, and energy conservation gives $\int_0^\infty (p')^8\dd p'\,\delta(E'-E)=p^7$. We absorb this density into the profiles in (C.1). At fixed $u=my$ the logarithmic derivative $\mathcal E=m\partial_m-y\partial_y$ has eigenvalue $z-t$ on $m^zy^t$. The moment conditions (C.3) remove eigenvalues zero and one while preserving the cubic coefficient needed in (3.4).
+
+With $(w)_j=w(w+1)\cdots(w+j-1)$ the rising factorial, take
+\begin{equation}
+ M_z(t)=\frac{t(t-1)(t-2)(t-z)(t-z+1)L_z(t)}{(t+8)_{12}} .
+ \label{eq:mellin}
+\end{equation}
+The five zeros impose the two energy conditions and remove the three lowest harmonics of the ordinary trace. For generic $z$ we interpolate the cubic $L_z(t)$ at $-4,-3,-2,-1$ using (C.3). At each node $(t-z)(t-z+1)$ divides $120N(z)$, leaving degree at most three in $z$ for $L_z$ and at most five for $M_z$. We cancel common factors before setting $z=1$, where the moving zeros coincide with the fixed ones at $t=0,1$, giving two double zeros. Denoting by $R_i$ the residue of $M_z$ at $t=-8-i$, we take
+\begin{equation}
+ H_z(y)=\frac{\sum_{i=0}^{11}R_i y^i}{140(1-y)^3}.
+\end{equation}
+The $t^{-4}$ falloff gives $\sum_i i^jR_i=0$ for $j=0,1,2$. Thus the numerator has a triple zero at $y=1$ and $H_z$ is a polynomial of degree at most eight. Integrating term by term gives $\sum_i R_i/(t+8+i)$, precisely the partial fraction expansion of (\ref{eq:mellin}). Expanding $H_z(y)=\sum_j z^j h_j(y)$ gives the wavepacket weights, of maximal angular degree twelve after multiplication by the fourth powers in (3.1).
+
 \section{Interference at arbitrary fixed rank}\label{note:general}
 
 \subsection{A sign that can be measured}
@@ -1056,29 +1261,66 @@ The identical final state in the first row enforces equality by exchange. In the
 
 \run{The two pole divisions and all 10\,416 changes of unordered partition up to $N=64$ are checked by \file{transferpaper.py}. The three arguments of \file{check} are the intermediate ranks $(a',k_1,b)$ on the first route. The symbolic division is independent of the finite range of the integer check.}
 
+\paragraph{The nonvanishing assumption in Section~3.3.}
+As we show after (3.10) in Section~3.3 of the paper, if every composite graviton has at least one nonvanishing splitting amplitude, then each can emit a D0-brane. We can therefore choose phases so that $s_n=\kappa_{n,1}>0$.
+
+To see where this assumption enters, leave the $\kappa_{ab}$ in (3.8) arbitrary. The common kinematic factor in (S4.1) cancels between the two terms in (3.6), leaving
+\[
+ \kappa_{a',k_1}\kappa_{k_1,b}^*=\kappa_{b',k_2}\kappa_{k_2,b}^* .
+\]
+Both products contain a splitting of the rank-$a$ graviton. For example, set $\kappa_{ij}=1$ for $i+j\le L$ and zero above a fixed rank $L\ge2$. For $a>L$ both products vanish, while for $a\le L$ both equal one. Thus the inelastic Ward identity admits this truncation at any rank $L$. The elastic calculation at arbitrary rank in (3.5) excludes it.
+
 \subsection{Comparing a splitting beside different spectators}\label{note:spectators}
 Take three ranks $(a,b,m)$, with $m$ the marked spectator. Let $n_m$ denote its multiplicity and $\nu_3$ the product of the factorials of the multiplicities. Removing a marked occurrence leaves $(a,b)$, so $\nu_3=n_m(1+\delta_{ab})$. In the channel $c=(a+b,m)$ the square of each coefficient on the labeled cover is
 \begin{equation}
  w_m^2=\frac{(1+\delta_{a+b,m})(1+\delta_{ab})}{\nu_3}.
 \end{equation}
-Indeed, the normalized external pair, the two daughters and the triple supply a factor $1/\sqrt{\nu_c(1+\delta_{ab})\nu_3}$, where $\nu_c=1+\delta_{a+b,m}$. There are $\nu_c$ choices of parent and $1+\delta_{ab}$ assignments of the daughters to the remaining labels. Hence $\sum w_m^2=1+\delta_{a+b,m}=\nu_c$, summing the marked copies of this split. A symmetric incoming state for two identical parents can open either one. This factor belongs to the initial channel. It cancels upon dividing the local measurement by $\nu_c$.
+Indeed, the normalized external pair, the two daughters and the triple supply a factor $1/\sqrt{\nu_c(1+\delta_{ab})\nu_3}$, where $\nu_c=1+\delta_{a+b,m}$. There are $\nu_c$ choices of parent and $1+\delta_{ab}$ assignments of the daughters to the remaining labels. Hence $\sum w_m^2=1+\delta_{a+b,m}=\nu_c$, summing the marked copies of this split. A symmetric incoming state for two identical parents can open either one. The same factor $\nu_c$ enters both overlaps in (\ref{eq:measureopen}) and cancels in their ratio.
 
-For example, for the split $(2,2)$ with a spectator of rank one or three, $n_m=1$, $\nu_3=2$ and $w_m=1$. Beside a rank-two spectator the triple is $(2,2,2)$, with $w_m=1/\sqrt3$ on each of three cones. Beside a rank-four spectator $w_m=\sqrt2$ and the division is by two. In every case the local test (5.3) has coefficient $4A_{22}/9$. This equality uses disjoint transition supports, the same test in the local Jacobi variables and the phase convention of Section~\ref{app:boundpair}. An independent experiment on the bound state would have to measure the left hand side of (5.3). Counting the copies alone does not measure $A_{22}$.
+For example, for the split $(2,2)$ with a spectator of rank one or three, $n_m=1$, $\nu_3=2$ and $w_m=1$. Beside a rank-two spectator the triple is $(2,2,2)$, with $w_m=1/\sqrt3$ on each of three cones. Beside a rank-four spectator $w_m=\sqrt2$ and both overlaps acquire a factor of two. In each case their ratio in (\ref{eq:measureopen}) gives $A_{22}$. This equality uses disjoint transition supports, the same test in the local Jacobi variables and the phase convention of Section~\ref{app:boundpair}. An independent experiment on the bound state would have to measure the left hand side of (\ref{eq:measureopen}). Counting the copies alone does not measure $A_{22}$.
 
 \paragraph{Identical particles in the exchange amplitude.}
 In elastic $(2,1)$ scattering any of the three D0-branes can be the spectator. The rank-two state already includes the symmetrization of the other two, so each choice has weight $\sqrt{2!/3!}=1/\sqrt3$. Exchange requires different incoming and outgoing spectators. The six ordered choices each contribute $|g_{11}|^2/3$, giving $G_2=2|g_{11}|^2$.
 
 More generally, fix the ranks of the incoming spectator, the outgoing spectator and the transferred graviton. Permuting equal ranks gives $\nu_3$ distinct assignments of these three roles. Summing the product of the two spectator weights cancels the $\nu_3$ in the denominator. To display each assignment of external momenta separately we divide by $\nu_I\nu_F$, since the weights already include all choices of identical parents on either side. With (2.4) this gives $U_\alpha/\sqrt{\nu_I\nu_F}$ for each route $\alpha$. For $(3,1)\to(2,2)$ the $\sqrt2$ in $\widehat g_{11}$ cancels $\sqrt{\nu_F}$, leaving unit weight for each of the two assignments of outgoing momenta.
 
+\paragraph{The rotation of the transverse plane.}
+In (D.3), $\nabla_x\delta=\alpha\widehat x+(\boldsymbol{\Delta}-\delta\widehat x)/|x|$. The tilt of the transverse plane gives the last term by $\langle W_I p_{W_J}\rangle=\ii\delta_{IJ}/2$ for a real transverse oscillator coordinate $W_I$ and its conjugate momentum $p_{W_I}$.
+
 \paragraph{Comparing the bosons.}
-Writing $H$ for the column $\mathsf H$ of Appendix~E, set $U=HG^{-1}$ with $G,\mathsf P$ as in (E.2). The difference between the two Gaussian precisions satisfies
+Let $H_l$ act on a connecting string by left minus right multiplication by the two blocks in direction $l$, in units of $L$, including the centers. The column $\mathsf H=(H_l)_l$ maps infinitesimal gauge rotations to displacements. Set $G=(\mathsf H^\dagger\mathsf H)^{1/2}$ and let $\mathsf P=1-\mathsf HG^{-2}\mathsf H^\dagger$ project perpendicular to the orbit. In the gauge transverse to a unit vector $u$, the embedding $\mathsf E$ of the slice satisfies $\mathsf E\mathsf E^\dagger=\one-uu^{\mathsf T}$ on spatial indices. For $H_u=\sum_l u_lH_l$ the determinant lemma gives
+\[
+ \det(\mathsf E^\dagger\mathsf P\mathsf E)
+ =\det(G^{-1}H_u^\dagger H_u G^{-1})
+ =|\det H_u|^2/(\det G)^2 .
+\]
+We can now check explicitly the unitary equivalence used in Section~5.3 and Appendix~D of the paper. Put $T_*=\mathsf P(\one_9\otimes G)\mathsf P$. The map $\mathsf P\mathsf E$ takes the slice coordinates to the physical displacement in (D.2). Taking the determinant of the quadratic form pulled back by this map gives
+\[
+ \det(\mathsf E^\dagger T_*\mathsf E)
+ =\det_{\operatorname{ran}\mathsf P}T_*\,\det(\mathsf E^\dagger\mathsf P\mathsf E).
+\]
+Each complex mode has two real color components, so the gauge-fixing Jacobian is $|\det H_u|^2$. Dividing the Gaussian normalization by its square root gives, up to a common constant,
+\[
+ \frac{\sqrt{\det(\mathsf E^\dagger T_* \mathsf E)}}{|\det H_u|}
+ =\frac{\sqrt{\det_{\operatorname{ran}\mathsf P} T_*}}{\det G}.
+\]
+The right-hand side is independent of the slice direction $u$. Both $G$ and $H_u$ have bounded inverses on the common patch.
+
+Writing $H=\mathsf H$, set $U=HG^{-1}$. The Gaussian precision $T=\one_9\otimes G-HG^{-1}H^\dagger$ satisfies $\mathsf P T\mathsf P=T_*$ and
+\[
+ TU=\big([G,H_l]\big)_l G^{-1},\qquad
+ \{G,[G,H_l]\}=\sum_m\{H_m,[H_m,H_l]\}.
+\]
+Consequently
 \[
  \|T-\mathsf P T\mathsf P\|\leq2\|TU\|,\qquad
  \|TU\|\ \lesssim\ \sum_{i,j}\|[H_i,H_j]\| .
 \]
-Indeed the inverse of $B\mapsto GB+BG$ is the integral of $e^{-tG}B e^{-tG}$ over $t>0$, bounded on a fixed opening patch. In the original binary plane $E^\dagger U$ is itself first order in the dimensionless internal displacement. Each term in $E^\dagger(T-\mathsf P T\mathsf P)E$ has at least one such factor. This explains why the difference can be cubic on one slice and quadratic on a tilted slice. The comparison is on the waves. The derivatives of the displaced precision are kept in (4.10).
+Indeed the inverse of $B\mapsto GB+BG$ is the integral of $e^{-tG}B e^{-tG}$ over $t>0$, bounded on a fixed opening patch. In the original binary plane $E^\dagger U$ is itself first order in the dimensionless internal displacement. Each term in $E^\dagger(T-\mathsf P T\mathsf P)E$ has at least one such factor. This explains why the difference can be cubic on one slice and quadratic on a tilted slice. The comparison is on the waves. The derivatives of the displaced precision are kept in (4.10). At bounded internal size the change in the Gaussian is $O(L^{-2})$, which can give an $O(L^{-3/2})$ current under the fast charge. A gauge rotation of order $L^{-3/2}$ changes the retained coordinates by only $O(L^{-2})$ since the linear variation is off diagonal. Even an internal momentum of order $\sqrt L$ then gives a vanishing error in the wave.
 
 \paragraph{Comparing the fermions.}
+For commuting matrices each string has sixteen fermionic modes with mass matrix $\boldsymbol{\Delta}\cdot\boldsymbol{\gamma}$. Its square is $|\boldsymbol{\Delta}|^2\one$ and its trace vanishes. The eight negative-energy modes are occupied in the ground state. Choose an oriented real frame for them on each string. Interchanging two frames gives $(-1)^{8\times8}=1$. If $d_\alpha$ annihilate the sixteen complex fermions on a string, reversal acts by $\prod_{\alpha=1}^{16}[-\ii(d_\alpha-d_\alpha^\dagger)]$ in the convention of Section~2.3 of the paper. This particle-hole transformation interchanges creation and annihilation operators. It maps the empty state to the filled state with positive sign and either occupied half to its complement with sign $(-1)^{8\times7/2}=1$. Rotation preserves this sign.
+
 Let $P_0,P_1$ be the negative spin projectors for the two reference axes and $P_H$ the occupied projector at the same matrix point. Use a common root orientation and frames with positive mutual determinant. Project each frame onto the occupied space and divide by the positive polar factor. The phase of their overlap is the argument of
 \begin{equation}
  \det_{\operatorname{ran}P_0}(P_0P_HP_1P_0).
@@ -1090,11 +1332,17 @@ The scalar gap and the two reference directions lie in the plane of the centers.
 \run{Compare the two groupings on one matrix in \file{sevenmatch.py}. The projected quadratic forms and volumes are tested in \file{seventilt.py}. The example in \file{sevenphase.py} has phase $(7815/32)t^7+o(t^7)$ for its specified family. This phase measures a choice of local frames.}
 
 \subsection{What can return to both internal states?}
-Here is the counting behind (A.2). For each internal color group a single adjoint index has zero invariant projection. Count each commutator as one adjoint with one internal momentum weight. The number of available adjoints in a term with at least one external fermion is at most $u+e+F-1$. A projected term on the two zero states must have even internal fermion parity separately. Thus it requires this external fermion.
+For the mixed term in (A.4) we count powers in the vacuum projection of the charge at order $R^{-j}$ before solving for $h_j$. After removing an overall $\sqrt R$, let $l$ count explicit factors of $R^{-3/2}$ and $u$ count internal coordinates in units of $R$. Count internal momenta or commutators ($e$) and external momenta ($m$) in units of $\sqrt R$. At fixed $Rp_x$ an external momentum thus costs $R^{-3/2}$. If $F$ counts slow fermions, including the internal ones, the charge expansion gives
+\[
+ 2j+1=3l+2u+e+3m,\qquad F+e+m\le l,\qquad F\ \text{odd}.
+\]
+The left and right actions of unit internal generators on a complex $a\times b$ connecting matrix have squared norms $2b$ and $2a$ in the real color trace. Their cross trace vanishes by tracelessness.
+
+For each internal color group a single adjoint index has zero invariant projection. Count each commutator as one adjoint with one internal momentum weight. The number of available adjoints in a term with at least one external fermion is at most $u+e+F-1$. A projected term on the two zero states must have even internal fermion parity separately. Thus it requires this external fermion.
 
 At $j=3$ there are too few adjoints to involve both blocks, even allowing odd internal parity. At $j=4$ the only mixed possibility has one internal fermion and three coordinates. At $j=5$ a mixed term diagonal on the two states must have $l=1$, one external fermion and four coordinates. Each of the latter color structures has a pair of adjoint indices in each block. The invariant tensor is proportional to the trace pairing in each. It suffices to take the coordinates in each block along a fixed Cartan generator, retaining arbitrary spatial components and choosing the same generator for a possible internal fermion. The $l=1$ interaction vanishes on these tests by the cancellation on each commuting root in Section~\ref{app:successive}. The argument would fail for three independent color indices on one side.
 
-The remaining mixed source at order five is odd on one block and contains no external momentum. For a decomposable term use the odd block for $f$ in (A.3). The zero state has even parity. Before any commutator improvement the largest growth on either factor is three powers of the internal radius $\lambda$. A source with this growth times the binary tail costs $\lambda^{3-9/2}$ on a dyadic shell. Losing one power in the weighted charge inverse still gives $\lambda^{-1/2}$, square summable on dyadic shells. This count explains the margin in the assumed estimate. It does not establish the required bound on the inverse for the physical state. Solving the separate lower orders on just one block is consistent because the other charge kills its zero state. The first product of two order-three corrections would be of order six.
+The remaining mixed source at order five is odd on one block and contains no external momentum. For a decomposable term use the odd block for $f$ in (A.2). The zero state has even parity. Before any commutator improvement the largest growth on either factor is three powers of the internal radius $\lambda$. A source with this growth times the binary tail costs $\lambda^{3-9/2}$ on a dyadic shell. Losing one power in the weighted charge inverse still gives $\lambda^{-1/2}$, square summable on dyadic shells. This count explains the margin in the assumed estimate. It does not establish the required bound on the inverse for the physical state. Solving the separate lower orders on just one block is consistent because the other charge kills its zero state. The first product of two order-three corrections would be of order six.
 
 \run{The enumeration in \file{sevenfeedback.py} tests the count and shows where it stops working. For the two external pairs in $(5,2)\to(4,3)$, \file{sevenosc.py} tests 1\,215 and 1\,035 internal momenta and commutator planes respectively, together with 5\,832 and 9\,720 products between blocks. The latter numbers are $81(a^2-1)(b^2-1)$ for ranks $a,b$. The independent check in \file{rankwords.py} keeps the two orders of color multiplication distinct until the end.}
 
@@ -1119,36 +1367,200 @@ $9$ & $606/7$ & $669/7$ & $-9$\\
 \bottomrule
 \end{tabular}
 \end{center}
-In the first two cases the difference fixes the elastic calibrations. The last row exercises the oscillator multiplicity of two rank-three blocks. The cancellation is sensitive to the normalization of the degree-two excited wave in velocity. All three rows concern the local oscillator calculation. To derive a force between extended blocks the control on growing shells in (5.11) is still required.
+In the first two cases the difference fixes the elastic calibrations. The last row exercises the oscillator multiplicity of two rank-three blocks. The cancellation is sensitive to the normalization of the degree-two excited wave in velocity. All three rows concern the local oscillator calculation. To derive a force between extended blocks the control on growing shells in (\ref{eq:shift}) is still required.
 
 \run{See \file{sixthforce.py} for the oscillator basis, all sixteen charges and the integrated coefficients. The two terms in the table can be much larger than their difference.}
 
+\subsection{The single graviton in the polarized amplitude}\label{note:polarized}
+
+In Section~6.2 of the paper we isolate the rank-$N$ graviton in the BFSS propagator and recover its residue from the polarization rotation in (6.2). Here we give the details of the comparison and of the argument in Appendix~D that subtracting all three exchanges leaves a contact interaction quadratic in the momenta. We work at order $p^2$ for an inelastic reaction at fixed $N$, suppressing the identity on the center-of-mass multiplet. We keep the relative polarization indices open throughout the comparison.
+
+\paragraph{The rotational singlet.}
+The spherical harmonics of degree two transform as the $\mathbf{44}$ of $\spin(9)$, which occurs once among the relative polarizations $\mathbf{44}\oplus\mathbf{84}\oplus\mathbf{128}$. With angular measure of total mass one on $\sph^8$, the normalized singlet is $\sqrt{9/8}\,Y(\mathbf n)$, since $\langle Y(\mathbf n')|Y(\mathbf n)\rangle=x^2-1/9$. The bound-state contribution of Section~6.2 maps this singlet into the outgoing singlet with coefficient $16p^2 g_Fg_I^*/9$ and annihilates its orthogonal complement.
+
+Conjugating a vector gamma matrix by $\gamma(\mathbf n')\gamma(\mathbf n)$ gives the product of reflections $R=(\one-2\mathbf n'\mathbf n'^{\mathsf T})(\one-2\mathbf n\mathbf n^{\mathsf T})$. Thus $U$ acts on $Y(\mathbf n)$ by taking $\mathbf n$ to $R\mathbf n=2x\mathbf n'-\mathbf n$. Since $\mathbf n'\cdot R\mathbf n=x$, the singlet matrix element of (6.2) is
+\[
+ \frac98\int_{-1}^1\frac{35}{32}(1-x^2)^3(x^2-1/9)T_{FI}(x)\,\dd x .
+\]
+This includes both constituent exchanges. To isolate the single graviton we separate the energy denominators before doing the angular integral.
+
+\paragraph{The coefficient of the single-graviton propagator.}
+Write $w=\mathbf p'\cdot\mathbf p$, $Z=Z_0+\beta x$ with $Z_0=(a-b)(a'-b')/N^2$ and $\beta=4\sqrt{\mu_I\mu_F}/N$. On the energy shell $\mathbf p^2=\mathbf p'^2=p^2$ the two exchange denominators are proportional to $H_\mp=p^2(1\mp Z)=(1\mp Z_0)p^2\mp\beta w$. We can write the leading term of (6.2) as
+\begin{equation}
+ \mathcal M=-K\frac{p^8 U}{p^2 H_- H_+},\qquad
+ K=\frac{8\pi^4(\mu_I\mu_F)^{7/4}}{\sqrt{\nu_I\nu_F}} .
+ \label{eq:commonpoles}
+\end{equation}
+The numerator is polynomial in the momenta. Indeed, on a vector we have
+\[
+ R=\one-\frac{2}{p^2}(\mathbf p\mathbf p^{\mathsf T}+\mathbf p'\mathbf p'^{\mathsf T})
+       +\frac{4w}{p^4}\mathbf p'\mathbf p^{\mathsf T}.
+\]
+On a three-form antisymmetry allows at most one rank-one insertion from each reflection, giving at most $1/p^4$. On a vector-spinor the factor $\gamma(\mathbf p')\gamma(\mathbf p)/p^2$ multiplying $R$ gives at most $1/p^6$. The projections removing the trace and gamma trace are independent of momentum. Only the $\mathbf{44}$ can give $1/p^8$, by taking the last term in $R$ on both tensor indices.
+
+Let $Y(\mathbf p)=p_i p_j|ij\rangle=p^2Y(\mathbf n)$. Keeping terms in the numerator and in $H_-H_+$ that are not divisible by $p^2$, we find
+\[
+ p^8 U\equiv16w^2|Y(\mathbf p')\rangle\langle Y(\mathbf p)|,\qquad
+ H_-H_+\equiv-\beta^2w^2\pmod{p^2}.
+\]
+Thus subtracting the following term from (\ref{eq:commonpoles}) removes the $1/p^2$ denominator,
+\begin{equation}
+ \mathcal M_s=\frac{16K}{\beta^2p^2}|Y(\mathbf p')\rangle\langle Y(\mathbf p)|
+ =\frac{g_Fg_I^*}{E}|Y(\mathbf p')\rangle\langle Y(\mathbf p)| .
+ \label{eq:singleresidue}
+\end{equation}
+Here $E=p^2/2$ and $16K/\beta^2=2g_Fg_I^*$ by (2.4) and (3.10) in the phase convention of the paper. This is a polynomial calculation on the energy shell. The physical amplitude remains finite as real momenta go to zero.
+
+\paragraph{The two constituent exchanges.}
+Each exchange $\mathcal M_t,\mathcal M_u$ of Section~6.1 has a quartic numerator and a denominator proportional to $H_-,H_+$, respectively. We check that the residues in (\ref{eq:commonpoles}) agree for all polarizations. We may evaluate these polynomials at complex momenta, continuing the momentum dependence of the bra bilinearly. This requires no analytic continuation of the exact BFSS amplitude.
+
+At either pole the corresponding $\boldsymbol\xi_i$ and $\boldsymbol\xi_f$ of (2.8) have zero square. Each vertex then obeys the internal supersymmetry Ward identity, since
+\[
+ q_v(\mathbf k)Y(\mathbf k)=
+ \frac{2\mathbf k^2}{11}\sum_{ij}k_j q_v(\mathbf e_i)|ij\rangle ,
+\]
+where $\mathbf e_i$ are Cartesian unit vectors. Indeed the relative fermion acting on $|ij\rangle$ gives a vector-spinor with a gamma matrix on one of the two indices, symmetrized in $i,j$. Contraction gives $\gamma(\mathbf k)^2=\mathbf k^2$, and taking the momentum Laplacian fixes the coefficient. The rotation in Section~2.4 preserves the sum of the external and internal supercharges. Since the internal charge annihilates each vertex at the pole, the residue intertwines the external charges.
+
+For $p^2\ne0$ the argument of Section~2.1 therefore fixes the residue up to a scalar multiplying $U$. Its ordinary trace suffices to fix this scalar since $W(x)\ne0$ at either pole for an inelastic reaction. Equations (3.2)--(3.3) give precisely the trace residues of (6.1). We use supersymmetry here only on the residues of the individual exchanges.
+
+\paragraph{The remaining quadrupole.}
+Each of the three denominators thus divides the common numerator of $\mathcal M-\mathcal M_t-\mathcal M_u-\mathcal M_s$. They are distinct prime factors on the energy shell. Indeed, setting $p^2=0$ gives two independent complex null vectors. Setting either $H_\mp=0$ gives the same conditions in the invertible variables $\boldsymbol\xi_i,\boldsymbol\xi_f$ of that exchange. Each locus is a product of two irreducible reduced null cones. The remainder is therefore a homogeneous polynomial of degree two. Since an orbital quadrupole needs two momenta on each leg, we obtain
+\begin{equation}
+ [\mathcal M-\mathcal M_t-\mathcal M_u]_{2\leftarrow2}
+ =2p^2g_Fg_I^*|Y(\mathbf n')\rangle\langle Y(\mathbf n)| .
+ \label{eq:fullquadrupole}
+\end{equation}
+The entire operator agrees with the bound-state calculation, including its vanishing on the orthogonal complement of the singlet. We use the assumptions of the paper in obtaining (6.2). This comparison gives no independent bound on the continuum at $\ell=2$.
+
+\clearpage
+\setlength{\parskip}{1pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
 \section{Spatial rotations of two graviton states}\label{note:angles}
-\subsection{Which operator has the multiplets?}
-At each finite $N$ we extract the coefficient of $\ii s^{9/2}$ in $S-\one$ and retain the entries which change the unordered ranks. In the large-$N$ limit of these coefficients the sampling map in (7.1) gives
+\subsection{The transfer operator and its orbital eigenvalues}
+We call the scalar part of (7.1), with $U$ factored out and the elastic entries set to zero, the \emph{transfer operator} $A_N$. With the usual area measure on $\sph^8$, the kernel of $S-\one$ is $-\ii p^7\mathbb T/(2\pi)^8$. We represent unequal pairs twice, at $\Omega$ and $-\Omega$, with a factor $1/\sqrt2$ on each copy. Equal pairs occur only once, so including the $\nu$ factors in (6.2) gives the same overall factor $1/2$ for every entry. To check (7.1) we use $p^9/s^{9/2}=N^{-9/2}$ and the factor $(N/4)^{7/2}$ from the two reduced masses. With $\dd\widehat\Omega_8=\dd\Omega_8/|\sph^8|$ the coefficient multiplying $\sqrt{w(q)w(q')}/(1-Z^2)$ is
+\[
+ \frac{8\pi^4|\sph^8|}{(2\pi)^8}\,\frac12\,\frac{(N/4)^{7/2}}{N^{9/2}}
+ =\frac{2}{N}\frac{|\sph^8|}{16384\pi^4}=\frac{\Delta q}{53760}.
+\]
+Sampling $f$ at each rank as $\sqrt{\Delta q\,w(q)}\,f(\Omega)$ gives the Riemann sum for its squared norm with measure $w(q)\dd q\,\dd\widehat\Omega_8$. The large-$N$ limit of $A_N$ is then
 \begin{equation}
  (Af)(\Omega')=\frac1{53760}\int_{\sph^9}
- \frac{f(\Omega)}{1-(\Omega'\cdot\Omega)^2}\frac{\dd\Omega}{|\sph^8|}.
+ \frac{f(\Omega)}{1-(\Omega'\cdot\Omega)^2}\frac{\dd\Omega_9}{|\sph^8|}.
+ \label{eq:note-transferlimit}
 \end{equation}
-Here the two spin spaces have been transported to the common space by (7.3). For an exchange-even wave, reflection of the integration variable interchanges the two simple poles. Choosing the polar axis $\Omega'$ leaves the angular measure $(1-Z^2)^{7/2}\dd Z$. The degree-$J$ harmonic eigenvalue for even $J$ is
+In the common polarization basis of (7.2) this operator acts on each component of the angular wave function. Its matrix element between two polarized wavepackets gives (7.3) of the paper.
+
+\paragraph{The omitted elastic entries.}
+With $Z=qq'+vv'x$ and $x=\mathbf n\cdot\mathbf n'$, we have
+\[
+ 1\mp Z=\tfrac12\big[(q\mp q')^2+(v-v')^2\big]+vv'(1\mp x).
+\]
+Thus each term in $1/(1-Z^2)=[1/(1-Z)+1/(1+Z)]/2$ is bounded after multiplication by $w(q)=v^7$ and $w(q')=(v')^7$ by $(vv')^6/(1\mp x)$. The transverse measure is proportional to $(1-x^2)^3\dd x$, so the bound is integrable uniformly in $q,q'$. After transverse integration the weighted kernel between fixed smooth waves is continuous, including at the endpoints, and the rank sums converge. In particular, continuing the kernel to $q'=\pm q$ gives a transverse integral of order at most $1/v^2$. In the scalar part of (7.1) the weight on either omitted entry reduces its integrated size to $O(\Delta q\,v^5)$. This estimates only the contribution of the continued kernel.
+
+\paragraph{Orbital eigenvalues.}
+Rotations mixing the longitudinal and transverse directions relate different transverse partial waves. The transfer operator~(\ref{eq:note-transferlimit}) has the same eigenvalue $a_J$ on every harmonic of even degree $J$ on $\sph^9$. Taking $\Omega'$ as the polar axis, the azimuthal average of a degree-$J$ harmonic is its value at $\Omega'$ times $C_J^4(Z)/C_J^4(1)$. The measure contributes $(1-Z^2)^{7/2}\dd Z$, so we find
 \begin{equation}
- \frac1{53760}\int_{-1}^1(1-Z^2)^{5/2}
+ a_J=\frac1{53760}\int_{-1}^1(1-Z^2)^{5/2}
  \frac{C_J^4(Z)}{C_J^4(1)}\,\dd Z
- =\frac{\pi}{172032}\binom{J+7}{7}^{-1}.
+ =\frac{\pi}{172032}\binom{J+7}{7}^{-1},\quad J=0,2,4,\ldots .
+ \label{eq:orbital-eigenvalue}
 \end{equation}
+In particular the $SO(9)$ scalar, vector and traceless tensor in the orbital quadrupole all acquire the coefficient $a_2=a_0/36$.
+
 For $J\ge2$, $C_J^4-C_{J-2}^4=(J+3)C_J^3/3$ integrates to zero by orthogonality, leaving the same unnormalized integral for all even $J$. As an independent check expand $C_{2l}^4(Z)=(-1)^l(4)_l\,{}_2F_1(-l,l+4;1/2;Z^2)/l!$. Integration of each power gives $B(1/2,7/2)(1/2)_i/(4)_i$. The remaining finite sum is $\vphantom{F}{}_2F_1(-l,l+4;4;1)=(-1)^l l!/(4)_l$. Its cancellation leaves $5\pi/16$ before division by the value at one and by $53760$.
 
-The polarization wave (7.4) has orbital degree four. Its orbit under joint rotations has highest weight $(4,4,0,0,0)$. Interlacing under restriction to $SO(9)$ gives $(4,j,0,0)$ for $j=0,\ldots,4$. One can check the dimensions using $\rho_i=n/2-i$ and $x_i=\rho_i+\lambda_i$ for the highest weight $\lambda$ of $SO(n)$. The dimension is
+\subsection{A multiplet of two-graviton states}\label{note:multiplet}
+\paragraph{The little-group rotations in (7.2).}
+Let $\gamma_i$ be the nine transverse Clifford matrices. For the ten spatial directions take
+\[
+ \Gamma_i=\begin{pmatrix}0&\gamma_i\\ \gamma_i&0\end{pmatrix}
+ \quad (i=1,\ldots,9),\qquad
+ \Gamma_{10}=\begin{pmatrix}\one&0\\0&-\one\end{pmatrix}.
+\]
+Write $\Omega=(\sin\theta\,\mathbf n,\cos\theta)$ and $\Gamma_\perp(\mathbf n)=\sum_{i=1}^9 n_i\Gamma_i$. The spin rotation taking the north pole $e_{10}$ to $\Omega$ is
+\[
+ L(\Omega)=\exp\!\left[\tfrac{\theta}{2}\Gamma_\perp(\mathbf n)\Gamma_{10}\right],
+ \qquad L(\Omega)\Gamma_{10}L(\Omega)^{-1}=\Gamma(\Omega).
+\]
+Let $P$ embed a sixteen-component spinor in the upper half of a 32-component spinor. The two block columns of $\mathsf W(\Omega)$ in (7.2) are $L(\Omega)P$ and $L(-\Omega)P$. Indeed, the first has blocks $c\,\one$ and $d\,\gamma(\mathbf n)$ with $c=\cos(\theta/2)$ and $d=\sin(\theta/2)$. Replacing $\theta$ by $\pi-\theta$ and $\mathbf n$ by $-\mathbf n$ gives the second. They span the two eigenspaces of $\Gamma(\Omega)$.
+
+For $g\in\spin(10)$ the rotation seen in the frame of the first particle is
+\[
+ h(g,\Omega)=L(g\Omega)^{-1}gL(\Omega).
+\]
+It fixes $e_{10}$ and hence belongs to $\spin(9)$. On the graviton it acts by the usual rotation of a symmetric traceless tensor in nine transverse dimensions. The second particle has the corresponding rotation $h(g,-\Omega)$. Thus the same rotation of the common charges induces the correct little-group rotations for both particles. This construction uses only the asymptotic states and does not construct rotation generators on the interacting matrix Hilbert space.
+
+Returning to particle variables gives the change of Jacobi basis on each side and the spin rotation of Section~2.1 of the paper, with the phase convention fixed by the common splittings of Section~5.3. Exchanging the particles interchanges the two block columns and gives the graded flip.
+
+\paragraph{The two-graviton multiplet.}
+We now include intrinsic spin and construct a single $SO(10)$ multiplet of $52\,920$ two-graviton states. It contains five inequivalent representations of the manifest $SO(9)$, all with the same eigenvalue of the transfer operator. The key is to vary the polarizations with the direction of motion so that they remain transverse and every component of the wave has the same orbital degree.
+
+Consider the symmetric traceless tensor of rank four in ten dimensions contained in the common polarization space defined by (7.2) in the paper. The $32$ generators form sixteen complex modes of weight $1/2$ under rotations in the $1,2$ plane, so the largest angular momentum in this plane is four and occurs once. This one-dimensional space is invariant under the remaining $\spin(8)$, giving highest weight $(4,0,0,0,0)$. At the north pole the state is the product of two highest weight gravitons. Let $\mathcal C$ denote the isometric inclusion of this tensor representation.
+
+Rotating this state, we see that for a complex polarization vector $e$ with $e\cdot e=e\cdot\Omega=0$, $\mathcal C e^{\otimes4}$ describes two physical gravitons moving along $\Omega$ and $-\Omega$. In the common frame the spin overlap with an outgoing pair specified by $e^{\prime}$ is $(e'^\dagger e)^4$.
+
+Writing $\Omega=(v\mathbf n,q)$, we undo the rotations of the two spinor frames defined in (7.2) of the paper. The individual light-cone polarization tensors are $e_+^{\otimes2}$ and $e_-^{\otimes2}$, respectively, where
+\begin{equation}
+ e_+=e_\perp-\frac{v \mathbf n}{1+q}e_{10},\qquad
+ e_-=e_\perp+\frac{v \mathbf n}{1-q}e_{10}.
+ \label{eq:rotpol}
+\end{equation}
+Here $e_\perp$ contains the first nine components of $e$ and $v=\sqrt{1-q^2}$.
+
+To construct an angular wave entirely out of such pairs we choose two complex vectors $z,w$ orthonormal in the Hermitian inner product, with $z^2=w^2=z\cdot w=0$, and set
+\begin{equation}
+ e(\Omega)=z(w\cdot\Omega)-w(z\cdot\Omega),\qquad
+ \Psi_{z,w}(\Omega)=\mathcal C e(\Omega)^{\otimes4}.
+ \label{eq:rotbeam}
+\end{equation}
+For each direction $e(\Omega)$ is null and perpendicular to $\Omega$, so the two polarization tensors are transverse and traceless. It is important to keep the angular dependence of the magnitude of $e(\Omega)$ and normalize only the whole wavepacket. Indeed, every component of $\Psi_{z,w}$ is then an exchange-even harmonic of degree four, since every trace contracts two of the mutually orthogonal null vectors. The entire wave thus has the eigenvalue $a_4$ of~(\ref{eq:orbital-eigenvalue}).
+
+For the choice $z=(e_1+\ii e_2)/\sqrt2$, $w=(e_3+\ii e_4)/\sqrt2$ in an orthonormal basis, $z\wedge w$ is a highest weight two-form. Its fourth power in (\ref{eq:rotbeam}) is nonzero and has highest weight $(4,4,0,0,0)$. By rotating this wave we generate the full representation with only gravitons on the external legs.
+
+Interlacing under restriction to $SO(9)$ gives $(4,j,0,0)$ for $j=0,\ldots,4$. One can check the dimensions using $\rho_i=n/2-i$ and $x_i=\rho_i+\lambda_i$ for the highest weight $\lambda$ of $SO(n)$. The dimension is
 \[
  \dim V_\lambda=\prod_{i<j}\frac{x_i^2-x_j^2}{\rho_i^2-\rho_j^2}
  \times\begin{cases}1&n\ \text{even},\\ \prod_i x_i/\rho_i&n\ \text{odd}.\end{cases}
 \]
-The five dimensions sum to $52\,920$, all at $a_4=a_0/330$. This is a degeneracy of the limiting transfer operator. A physical term confined to the omitted elastic ranks would require a separate calculation for overlapping beams.
+The five dimensions are $450$, $2772$, $8748$, $18\,018$ and $22\,932$, respectively. They sum to $52\,920$, the dimension of the $SO(10)$ representation, and all five representations have eigenvalue $a_4=a_0/330$. This is a degeneracy of the limiting transfer operator. A physical term confined to the omitted elastic ranks would require a separate calculation for overlapping beams.
 
-\subsection{Why the two beams isolate the transfer amplitude}
-The incoming cap is centered at $e_5$, the outgoing one has longitudinal component $q_0=1/3$ or $2/3$. Their longitudinal supports are separated by at least $1/3-2/12=1/6$, even after reflecting either cap. All nonzero products of wavepacket values therefore multiply rank-changing entries. At finite $N$ the two threshold coefficients generally differ. Their common limit tests the rotation of a graviton beam, including its polarization. The rank sum gives no estimate of the remainder if we decompactify at fixed physical momenta before taking $s$ to zero.
+\subsection{Two right-angle collisions with different momentum transfers}\label{note:beams}
+Consider two right-angle collisions with the same incident gravitons of ranks $(N/2,N/2)$. Take $N$ divisible by six. A rotation of the outgoing beam towards the longitudinal direction can take the outgoing ranks from $(2N/3,N/3)$ to $(5N/6,N/6)$. The two experiments then transfer $N/6$ and $N/3$ units of longitudinal momentum, respectively. At the same energy and $Z=0$, the leading scalar amplitude (6.2) in the second experiment is only $(5/8)^{7/4}$ times that in the first, since the outgoing reduced mass changes from $2N/9$ to $5N/36$.
 
-Use the positive caps and the factor of two in Appendix~D. In the continuum choose the polar axis of each cap along its own center and integrate the cosine $u$ with weight $(1-u^2)^{7/2}\dd u$. The remaining directions are uniform in nine dimensions. In the rank sum fix the longitudinal component $q$ first and set $v=\sqrt{1-q^2}$. For a cap centered at longitudinal component $q_0$ use
+The same solid angle subtends different sets of final states in the two experiments. We therefore compare normalized wavepackets of the same angular width, keeping the incoming and outgoing ranks disjoint. The transfer operator then gives the full leading amplitude between the wavepackets.
+
+Let $e_j$ be the ten coordinate unit vectors and $q_0$ the longitudinal direction cosine at the center of the outgoing beam. We choose the incident and outgoing directions $A$ and $B_{q_0}$ to be
+\[
+ A=e_5,\qquad B_{q_0}=\sqrt{1-q_0^2}\,e_6+q_0\,e_{10},\qquad
+                               q_0=1/3,\ 2/3 .
+\]
+Since $A\cdot B_{q_0}=0$, both collisions are at right angles. A rotation in the $6,10$ plane takes one outgoing beam into the other. We rotate its polarization with it and choose the incident polarization to be invariant under this rotation.
+
+\paragraph{Beam profiles and polarization overlap.}
+For the incident wave we use~(\ref{eq:rotbeam}) with $z=(e_1+\ii e_2)/\sqrt2$ and $w=A+\ii e_7$. For the outgoing beam we keep $z$ and take $w=B_{q_0}+\ii e_8$. The omitted factor $1/\sqrt2$ cancels on normalization. The spin overlap reduces to
+\[
+       [(A+\ii e_7)\cdot\Omega]^4[(B_{q_0}-\ii e_8)\cdot\Omega']^4
+\]
+since the two $w$'s are orthogonal. For either beam center $a$ we include both particle orderings by multiplying the wave by $g(a\cdot\Omega)+g(-a\cdot\Omega)$, where
+\[
+ g(u)=\one_{u>u_0}\exp[-0.3(1-u)/(u-u_0)],\qquad u_0=287/288 .
+\]
+Here $\one_{u>u_0}$ is the indicator of the stated interval and we set $g$ to zero outside it. Each cap has chordal radius $\sqrt{2(1-u_0)}=1/12$, so that $|Z|\le1/6$. The longitudinal supports are separated by at least $1/3-2/12=1/6$, even after reflecting either cap.
+Before multiplication by $g^2$ the squared spin norm is $(|w\cdot\Omega|^2+2|z\cdot\Omega|^2)^4$, since $w^\dagger w=2$.
+
+\paragraph{Normalization of the beams.}
+At finite $N$ we normalize each wave by its sampled norm and denote the resulting transfer coefficient by $F_{N,q_0}$. With the common radial average of $(p/p_0)^9$ removed, we compare the coefficients of $\ii s^{9/2}$ between the wavepackets at finite and infinite $N$.
+Let $\Psi_A,\Psi_{B_{q_0}}$ include the profiles on the positive caps. In $\dd\gamma=w(q)\dd q\,\dd\widehat\Omega_8$ we either integrate over $q$ or sum with spacing $2/N$ at $q=2a/N-1$, $1\le a<N$. Using the same measure $\dd\gamma_*$ for both norms, we obtain for $F_*=F_\infty$ or $F_{N,q_0}$
+\begin{equation}
+ F_*=\frac{2}{53760\,\norm{\Psi_A}_*\norm{\Psi_{B_{q_0}}}_*}
+ \int\dd\gamma_*'\dd\gamma_*
+ \frac{\Psi_{B_{q_0}}(\Omega')^\dagger\Psi_A(\Omega)}{1-Z^2}.
+\end{equation}
+All four choices of signs give equal integrals, while including both caps multiplies each norm by $\sqrt2$. This accounts for the factor of two.
+
+\paragraph{Integration over the caps.}
+In the continuum choose the polar axis of each cap along its own center and integrate the cosine $u$ with weight $(1-u^2)^{7/2}\dd u$. The remaining directions are uniform in nine dimensions. In the rank sum fix the longitudinal component $q$ first and set $v=\sqrt{1-q^2}$. For a cap centered at longitudinal component $q_0$ use
 \begin{equation}
  u=q_0q+\sqrt{1-q_0^2}\,v\,a,\qquad
  \dd\gamma_N=\frac2N v^7\frac{35}{32}(1-a^2)^3\dd a\,\dd\widehat\Omega_7
@@ -1160,11 +1572,35 @@ for each rank. Here $a$ is the transverse polar cosine and $\dd\widehat\Omega_7$
 \end{equation}
 This follows by dividing the moments of an isotropic Gaussian by its radial moment. Odd powers vanish. Apply this rule to the spin overlap times each $Z^{2l}$ for $0\le l\le10$, as well as to the squared spin norm. Only one continuous polar integral per beam remains in each term.
 
-The first three continuum terms after wavepacket normalization are $3.8630072156724\,10^{-16}$, $3.9581472967360\,10^{-19}$ and $1.1302964340588\,10^{-21}$. The full sum is $3.866976716395\,10^{-16}$. Comparing the two sampled amplitudes only to each other could conceal a common normalization error. The reference integral has no sum over ranks and supplies an absolute comparison.
+The first three continuum terms after wavepacket normalization are $3.8630072156724\,10^{-16}$, $3.9581472967360\,10^{-19}$ and $1.1302964340588\,10^{-21}$. Summing gives the common limiting coefficient
+\begin{equation}
+ F_\infty\simeq 3.866976716395\times10^{-16}\qquad(q_0=1/3,\ 2/3).
+ \label{eq:caps}
+\end{equation}
+The small value reflects the solid angle occupied by the wavepackets. Comparing the two sampled amplitudes only to each other could conceal a common normalization error. In Table~\ref{tab:caps} we therefore compare both sums over ranks with the independent continuum integral.
 
-\newpage
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}r rr@{}}
+\toprule
+ $N$ & $q_0=1/3$ & $q_0=2/3$\\ \midrule
+ 24 & $0.34117$ & $0.50623$\\
+ 48 & $-0.003523$ & $-0.012369$\\
+ 96 & $-1.769\cdot10^{-4}$ & $-5.272\cdot10^{-4}$\\
+ 192 & $7.532\cdot10^{-7}$ & $-1.359\cdot10^{-6}$\\
+ 384 & $1.929\cdot10^{-8}$ & $-8.148\cdot10^{-8}$\\
+ 768 & $-6.53\cdot10^{-11}$ & $-2.469\cdot10^{-10}$\\
+\bottomrule
+\end{tabular}
+\caption{Relative deviations $F_{N,q_0}/F_\infty-1$ for the two rotated beams. The two columns sample the scalar part of (7.1) over different sets of ranks.}
+\label{tab:caps}
+\end{table}
+
+Although the individual rank amplitudes differ at the beam centers, the normalized wavepackets give the same limiting amplitude. Both sums use (6.2) as input. The comparison checks how the discrete ranks reproduce the invariant angular integral, including the polarization overlap and the wavepacket normalization. It gives no independent test of the assumed continuum dynamics.
+
 \paragraph{Accuracy of the two beam integrals.}
-To bound the error in (7.5) we must account for the phase of the spin overlap in Appendix~D of the paper. Set $u_0=287/288$. On the positive caps each of the two factors before taking its fourth power has real part at least $u_0$ and imaginary part of magnitude at most $1/12$. The phase of the product is thus bounded in magnitude by $\phi_{\max}=8\arctan[1/(12u_0)]<\pi/2$. Since the remaining weights are nonnegative, the real part of the integral is at least $\cos\phi_{\max}$ times the integral of the absolute value.
+To bound the error in (\ref{eq:caps}) we must account for the phase of the spin overlap above. Set $u_0=287/288$. On the positive caps each of the two factors before taking its fourth power has real part at least $u_0$ and imaginary part of magnitude at most $1/12$. The phase of the product is thus bounded in magnitude by $\phi_{\max}=8\arctan[1/(12u_0)]<\pi/2$. Since the remaining weights are nonnegative, the real part of the integral is at least $\cos\phi_{\max}$ times the integral of the absolute value.
 
 Expanding the kernel through $Z^{20}$ leaves a remainder $Z^{22}/(1-Z^2)$ bounded by $6^{-22}/(1-6^{-2})$ since $|Z|\le1/6$. More importantly, the remainder is at most $6^{-22}$ times the full kernel. For either measure the relative truncation error in the amplitude is therefore bounded by
 \[
@@ -1172,6 +1608,6 @@ Expanding the kernel through $Z^{20}$ leaves a remainder $Z^{22}/(1-Z^2)$ bounde
 \]
 We integrated the polynomial moments on the nine-sphere and independently at fixed rank on transverse eight-spheres. Comparing 96 and 156 angular quadrature nodes with 256 at 19 values of $N$ changed the ratios by less than $3\times10^{-14}$. This tests the integration of the threshold coefficient and gives no estimate of corrections at nonzero energy.
 
-\run{The stand-alone script \file{physicalchecks.py} enumerates the marked openings, integrates the two original traces at 27 real angles and checks the dimensions. The program \file{beamspin.py} constructs the two Clifford representations and tests the graded rotation of the physical polarization tensors. In \file{rotatedcaps.json} the field \file{ref} gives the continuum integral, \file{series} its individual terms and \file{grid} the finite-rank results. Subtract one from each entry in \file{ratios} to obtain Table~4.}
+\run{The stand-alone script \file{physicalchecks.py} enumerates the marked openings, integrates the two original traces at 27 real angles and checks the dimensions. The program \file{beamspin.py} constructs the two Clifford representations and tests the graded rotation of the physical polarization tensors. In \file{rotatedcaps.json} the field \file{ref} gives the continuum integral, \file{series} its individual terms and \file{grid} the finite-rank results. For Table~\ref{tab:caps} use the results with 256 quadrature nodes and subtract one from each entry in \file{ratios} at the indicated ranks.}
 
 \end{document}

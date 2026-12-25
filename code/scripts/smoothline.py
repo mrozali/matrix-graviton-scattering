@@ -1,4 +1,4 @@
-"""A single binary comparison away from the commuting locus (Sec. 5.1).
+"""A single binary comparison away from the commuting locus (Sec. 5.3).
 Use a deliberately charge-independent Gaussian and a filled spin determinant.
 Compare their errors with the separately diagonalized 16 fast charges.
 """

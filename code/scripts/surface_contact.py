@@ -1,4 +1,4 @@
-"""Contact and exchange in Sec. 5.3, Eqs. (5.4)-(5.7).
+"""Contact and exchange in Sec. 5.2, Eqs. (5.2)-(5.6), and Sec. S1.5.
 
 Inputs are the 44 in the existing Clifford basis and the fixed-aperture
 integral of surface.py. The occupation-number rotation below is independent

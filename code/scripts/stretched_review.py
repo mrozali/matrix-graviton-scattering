@@ -304,7 +304,7 @@ def crossing():
     x=s.Symbol('x')
     def P(ell):
         return s.gegenbauer(ell,s.Rational(7,2),x)/s.binomial(ell+6,ell)
-    # Section 6.4 and Appendix B, Eqs. (6.6) and (B.9). Convert from the auxiliary circle
+    # Supergravity vertex, compared with Eqs. (2.4) and (3.10). Convert from the auxiliary circle
     # and contract with a unit circular polarization before stripping p9^2.
     mass,mu,p9,R9=s.symbols('M mu p9 R9',positive=True)
     lp=(2*s.pi)**(-s.Rational(1,3))
@@ -320,7 +320,7 @@ def crossing():
     assert s.simplify(opening(2,1)/opening(1,1))==4*s.sqrt(3)
     assert opening(2,2)==32*s.pi**4
 
-    # Section 6.3. Work directly with polynomials and the S^8 measure.
+    # Angular tests on p. 6 of the note. Work directly with polynomials and the S^8 measure.
     D=1-3*x**2/4
     W=(1+x)**4/16
     weight=35*(1-x*x)**3/32
