@@ -4,8 +4,7 @@
 
 Uses the Python standard library only and takes about a second. The ratios, the dimensions and the rotation parameters
 are evaluated here. For the rest it reads data/rotatedcaps.json, data/stretched_review.json
-and data/sixthforce.json, which
-./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
+and data/sixthforce.json, which ./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
 import json
 import sys
 from decimal import Decimal
@@ -27,22 +26,22 @@ def report(label, paper, observed, ok):
     print(f"{'ok  ' if ok else 'FAIL'} {label}\n       paper    {paper}\n       observed {observed}")
 
 
-# Table 2, for (4,1) -> (3,2). The splitting is parent -> (a, c) and the exchange carries c units.
+# Equation (2.8), for (4,1) -> (3,2). The splitting is parent -> (a, c) and the exchange carries c units.
 def rotation(a, b, c):
     return F(a * c, (a + b) * (b + c)), F(c * (b + c), (a + b) * a)
 
 
 r1, r2 = rotation(3, 1, 1)
-report("Table 2, squares of the rotation parameters", "3/8 and 1/6", f"{r1} and {r2}", (r1, r2) == (F(3, 8), F(1, 6)))
+report("(2.8), squares of the rotation cosines for (4,1) -> (3,2)", "3/8 and 1/6", f"{r1} and {r2}", (r1, r2) == (F(3, 8), F(1, 6)))
 
 
-# Relative weight of the two exchanges, squared, (a,b) -> (a',b'), from the formula in Table 3.
+# Relative weight of the two exchanges, squared, (a,b) -> (a',b'), from the formula in Table 2.
 def weight2(a, a1, b1):
     return F(b1, a1) * F(a - b1, a - a1)**3
 
 
 w = weight2(4, 3, 2)
-report("(3.7) and Table 3, ratio of the two coupling products in (4,1) -> (3,2)", "4/sqrt(3) = 2.309401",
+report("(3.7) and Table 2, ratio of the two coupling products in (4,1) -> (3,2)", "4/sqrt(3) = 2.309401",
        f"sqrt({w}) = {sqrt(w):.6f}", w == F(16, 3))
 
 # Page 3 of the note: the exchange in (3,1) -> (2,2) and the two elastic strengths behind it, from 96 nodes.
@@ -57,7 +56,12 @@ report("Note pp. 3 and 6, largest residual of the angular tests, degrees 5 to 10
 
 # Appendix B: the integrated fourth-order coefficient for M = 3 complex colors, energy minus squared current.
 rec = load("sixthforce")["exact"]
-a, b = (eval(rec[k].replace("/105", ""), {"__builtins__": {}}, {"M": F(3)}) / 105 for k in ("first", "omission"))
+# Check the recorded formulas before substituting M = 3.
+if (rec["first"], rec["omission"]) != ("2*M*(2*M**2 + 38*M + 1)/105", "M*(4*M**2 + 76*M + 107)/105"):
+    sys.exit("Check the two polynomial coefficients against sixthforce.json")
+M = F(3)
+a = 2*M*(2*M**2 + 38*M + 1)/105
+b = M*(4*M**2 + 76*M + 107)/105
 report("(B.1) and Section S4.4 of the note, energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
 
 # Section S5.2 of the note: the five SO(9) representations of graviton pairs fill one representation of SO(10).

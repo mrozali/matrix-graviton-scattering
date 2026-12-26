@@ -164,7 +164,7 @@ def finite_cone():
 
 def angular():
     # Test every radial coefficient separately and distinguish an actual
-    # cubic. Use the Mellin interpolation of Appendix C with exact rationals.
+    # cubic. Use the Mellin interpolation of Section S3.4 of the technical note with exact rationals.
     y, z = tr.y, tr.z
     H = tr.polynomial()
     x = 1-2*y

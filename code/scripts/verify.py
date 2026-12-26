@@ -76,7 +76,10 @@ def replay(mode):
                       "  line integral", fresh["force"]["integral"], flush=True)
         check(set(p.stem for p in data.glob("*.json")) == set(names), "unexpected output set")
         print(f"{len(names)} calculation(s) reproduced.",flush=True)
-        for test in ('physicalchecks','rankward','transferpaper'):
+        tests = ['physicalchecks','rankward','transferpaper']
+        if mode in ('core','full'):
+            tests.append('polarized_quadrupole')
+        for test in tests:
             args = [sys.executable, "-B", "-Werror", str(scripts / (test + ".py"))]
             if mode == "quick" and test == 'transferpaper':
                 args.append('--identities')

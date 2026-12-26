@@ -1,4 +1,4 @@
-"""Cubic Ward measurement in Section 3 and Appendix C at z=1.
+"""Cubic Ward measurement in Section 3 and Section S3.4 of the technical note at z=1.
 
 The zeros at t=z and z-1 coincide with those at t=1 and 0. We impose
 the two double zeros by inserting log(y) in the angular integrals.
@@ -38,7 +38,7 @@ def harmonics(t):
 
 
 def find():
-    # For f=y^j, the projection in Appendix C gives 20, 10, 4, 1, 0, 0, 0 for j=0,...,6.
+    # For f=y^j, the projection in Section S3.4 of the technical note gives 20, 10, 4, 1, 0, 0, 0 for j=0,...,6.
     conditions = [(j, False) for j in range(7)] + [(j, True) for j in (4, 5)]
     A = s.Matrix([[moment(i+j, log) for i in range(9)] for j, log in conditions])
     c = A.inv()*s.Matrix([20, 10, 4, 1, 0, 0, 0, 0, 0])

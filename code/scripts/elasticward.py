@@ -1,4 +1,4 @@
-"""Elastic BFSS normalization using only l=3,...,12 (Sec. 3.2 and Appendix C).
+"""Elastic BFSS normalization using only l=3,...,12 (Sec. 3.2 and Section S3.4 of the technical note).
 All checks use exact arithmetic. Couplings are solved for, never supplied.
 """
 from pathlib import Path
@@ -34,7 +34,7 @@ def test():
             assert mean(H*character*y**i)==0
     for j in range(1,5):
         assert mean(H*y**(4-j))==s.expand(N*comb(j+2,3))
-    # Check the z=1 specialization independently with the double zeros of Appendix C.
+    # Check the z=1 specialization independently with the double zeros of Section S3.4 of the technical note.
     cubic = json.loads((DATA/'traceweights.json').read_text())['polynomial']
     assert s.expand(H.subs(z,1)-sum(s.Rational(t)*y**i for i,t in enumerate(cubic)))==0
     return H

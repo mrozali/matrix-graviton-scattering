@@ -9,10 +9,11 @@ Each record links to the script with the same base name. The [driver](../code/sc
 | What sets the phase of the two routes? | [physicalchecks.py](../code/scripts/physicalchecks.py) | The ordinary trace and supertrace give positive ratios 1, 2.3094010767585 and 2.4494897427832. Changing the relative sign doubles the first contribution in the projected identity. |
 | How do the elastic calibrations propagate? | [rankward.py](../code/scripts/rankward.py) | The signed cubic projection, the rank-five ratio and 961 successive links through parent rank 64. Its final orbital test concerns the degree of a harmonic on the nine-sphere in Section 7. |
 | How many residues and entries are tested? | [transferpaper.py](../code/scripts/transferpaper.py) | Both routes for 10,416 changes of unordered pair to total rank 64, even angular eigenvalues through degree 16 and all 12 printed deviations in Table S1 of the note. |
+| Does the single-graviton contribution agree for all polarizations? | [polarized_quadrupole.py](../code/scripts/polarized_quadrupole.py) | Section 6.2 and Section S4.5 of the note. In the three examples the singlet difference is $16/9$. After subtracting the three exchanges, the script checks the angular dependence of the remainder in all 256 relative polarization states. |
 | What detects a regular addition? | [stretched_review.json](stretched_review.json) | In the crossing record, angular_weights gives the two rows for 1292 times the tests N₅ and N₆ on p. 6 of the note. The regular_response matrix multiplies the coefficients of 1 and x², with the same factor of 1292 on the left. In each wavepacket record, max_angular_residual is the largest absolute unscaled test in units of the coupling product for degrees 5 through 10. |
 | Are the rotated beams equally normalized? | [rotatedcaps.json](rotatedcaps.json) | Each group gives the continuum integral, the individual powers of the dot product and both discrete sums. The arrays of ratios use the same continuum denominator. |
 
-The first three scripts print their results. The 27 JSON files below are regression checks. Some names use short labels for the two- and three-D0 states. All physical conventions are those of the paper.
+The first four scripts print their results. The core and full checks run all four. The 27 JSON files below are regression checks. Some names use short labels for the two- and three-D0 states. All physical conventions are those of the paper.
 
 ## Normalizations, Sections 2, 3 and 6
 

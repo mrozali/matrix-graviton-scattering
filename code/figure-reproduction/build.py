@@ -10,9 +10,9 @@ DOCS = [
     ("paper", "main", ["jheppub.sty"], [
         "Figure 1. Intermediate states in (4, 1)", "Figure 2. Elastic scattering of a D0-brane",
         "(a) Long-range interaction", "(b) Constituent exchange",
-        "Table 1. Contributions to elastic (A, 1) scattering", "Table 2. The two exchanges in", "Fig. 2(a) direct interaction",
-        "Fig. 2(b) constituent exchange", "Figure 3. Splittings of a rank-six graviton.",
-        "Table 3. Graviton splitting from elastic scattering.", "Figure 4. (a) The cutoff retains part of the tail",
+        "Table 1. Contributions to elastic (A, 1) scattering", "Fig. 2(a) direct interaction",
+        "Fig. 2(b) constituent exchange", "Figure 3. Splittings for the example of a rank-six graviton.",
+        "Table 2. Graviton splitting from elastic and inelastic scattering.", "Figure 4. (a) The cutoff retains part of the tail",
         "4 A scattering formalism for Matrix theory", "4.2.1 Dressing of the scattering states",
         "4.2.2 The effective interaction", "4.3 The length scales of constituent exchange",
         "The internal size of the gravitons.", "The separation between the gravitons.",
@@ -23,11 +23,11 @@ DOCS = [
         "6.1 Graviton scattering with arbitrary longitudinal momentum transfer", "6.2 The emergence of crossing symmetry",
         "6.3 Agreement with eleven-dimensional supergravity", "(6.1)", "(6.2)", "(6.3)", "(6.4)",
         "7 Full rotational invariance at large N", "(7.1)", "(7.2)", "(7.3)", "8 Discussion",
-        "(A.2)", "(A.3)", "(A.4)", "(A.5)", "(B.1)", "(B.2)", "(B.7)", "(C.1)", "(C.3)", "(D.1)", "(D.2)", "(D.3)", "(D.4)", "(D.5)",
+        "(A.1)", "(A.2)", "(A.3)", "(B.1)", "(B.2)", "(B.7)", "(C.1)", "(C.2)", "(C.3)", "(C.4)", "(C.5)",
         "Reproducing graviton scattering and spatial rotations in Matrix theory"]),
     ("supplementary", "technical-note", [], [
         "Value rounded for display", "Total per color", "Testing the angular distribution",
-        "Guide to the calculations", "From a local splitting to the outgoing pair", "(S1.1a)", "(S1.12)", "(S2.28b)", "(S3.6)", "(S3.10)",
+        "Guide to the calculations", "From a local splitting to the outgoing pair", "(S1.1a)", "(S1.12)", "(S2.28b)", "(S3.6)", "(S3.10)", "(S3.14)", "(S3.15)", "(S3.16)",
         "Comparing a splitting beside different spectators", "The single graviton in the polarized amplitude", "(S4.4)", "(S5.4)",
         "Table S1: Relative deviations", "Accuracy of the two beam integrals."])
 ]

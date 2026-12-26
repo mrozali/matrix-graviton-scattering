@@ -12,7 +12,7 @@ Section S4.2 of the technical note compares the same physical oscillator on two 
 
 ### Why is the pairing with the continuum essential?
 
-Equation (D.4) allows the large derivative of a small wave to be kept as a total charge derivative. Equation (D.5) controls its propagated contribution in the full Hilbert space. The local test alone cannot exclude a later return. The finite resonant example is in [continuum_pairing.json](../data/continuum_pairing.json).
+Equation (C.4) allows the large derivative of a small wave to be kept as a total charge derivative. Equation (C.5) controls its propagated contribution in the full Hilbert space. The local test alone cannot exclude a later return. The finite resonant example is in [continuum_pairing.json](../data/continuum_pairing.json).
 
 ### Would measuring the equal split test for a missing continuum term?
 

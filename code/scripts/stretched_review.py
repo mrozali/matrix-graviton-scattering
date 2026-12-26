@@ -304,7 +304,7 @@ def crossing():
     x=s.Symbol('x')
     def P(ell):
         return s.gegenbauer(ell,s.Rational(7,2),x)/s.binomial(ell+6,ell)
-    # Supergravity vertex, compared with Eqs. (2.4) and (3.10). Convert from the auxiliary circle
+    # Supergravity vertex, compared with Eqs. (2.5) and (3.10). Convert from the auxiliary circle
     # and contract with a unit circular polarization before stripping p9^2.
     mass,mu,p9,R9=s.symbols('M mu p9 R9',positive=True)
     lp=(2*s.pi)**(-s.Rational(1,3))
