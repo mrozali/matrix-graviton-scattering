@@ -1,6 +1,6 @@
 """Checks for the angular Ward identity and the limiting rotation kernel.
 
-No files written. The input is the assumed two-opening current.
+No files written. The input is the two-exchange current of Sections 3 and 5.
 The angular experiment uses the derived transfer kernel only.
 """
 from fractions import Fraction

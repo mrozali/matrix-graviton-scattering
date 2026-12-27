@@ -1,7 +1,7 @@
 """Finite checks of the current and momentum shift in Secs. S2.4 and S2.6.
 
 Only inputs are the real Clifford representation and the order constraints
-printed in Appendix B. No profile, wave function, force or amplitude is read.
+of Secs. S2.4 and S2.6. No profile, wave function, force or amplitude is read.
 """
 from fractions import Fraction
 from itertools import combinations, product

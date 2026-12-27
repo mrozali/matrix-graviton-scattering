@@ -23,13 +23,16 @@ DOCS = [
         "6.1 Graviton scattering with arbitrary longitudinal momentum transfer", "6.2 The emergence of crossing symmetry",
         "6.3 Agreement with eleven-dimensional supergravity", "(6.1)", "(6.2)", "(6.3)", "(6.4)",
         "7 Full rotational invariance at large N", "(7.1)", "(7.2)", "(7.3)", "8 Discussion",
-        "(A.1)", "(A.2)", "(A.3)", "(B.1)", "(B.2)", "(B.7)", "(C.1)", "(C.2)", "(C.3)", "(C.4)", "(C.5)",
+        "(A.1)", "(A.2)", "(A.3)", "(B.1)", "(B.2)", "Recovering the full elastic amplitude.",
+        "(C.1)", "The continuum in the quadrupole.", "Locality of the full contact interaction.",
         "Reproducing graviton scattering and spatial rotations in Matrix theory"]),
     ("supplementary", "technical-note", [], [
         "Value rounded for display", "Total per color", "Testing the angular distribution",
-        "Guide to the calculations", "From a local splitting to the outgoing pair", "(S1.1a)", "(S1.12)", "(S2.28b)", "(S3.6)", "(S3.10)", "(S3.14)", "(S3.15)", "(S3.16)",
-        "Comparing a splitting beside different spectators", "The single graviton in the polarized amplitude", "(S4.4)", "(S5.4)",
-        "Table S1: Relative deviations", "Accuracy of the two beam integrals."])
+        "Guide to the calculations", "From a local splitting to the outgoing pair", "(S1.1a)", "(S1.12)", "Corrections as the bound state grows", "(S2.22)", "(S2.23)",
+        "(S2.28b)", "(S3.6)", "(S3.10d)", "(S3.11)", "(S3.12)", "(S3.14)", "(S3.15)", "(S3.16)",
+        "S3.5 Recovering the elastic amplitude before subtraction", "(S3.18)",
+        "Comparing a splitting beside different spectators", "The single graviton in the polarized amplitude", "(S4.4)", "(S4.7)", "(S5.4)",
+        "Table S1: Relative deviations", "Accuracy of the two beam integrals.", "S6 Scattering with any number of gravitons"])
 ]
 
 

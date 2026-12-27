@@ -121,7 +121,7 @@ def channel(a, b, rng):
 
 
 def line_check():
-    """Compare the missing term in Sec. S2.6 with the occupation amplitudes in Appendix B."""
+    """Compare the missing term in Sec. S2.6 with the occupation amplitudes in Sec. S3.3."""
     a, b, V, tau = sp.symbols('a b V tau',positive=True)
     mu = a/(a+1)
     w = sp.sqrt(1+tau**2)

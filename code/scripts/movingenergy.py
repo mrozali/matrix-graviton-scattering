@@ -1,4 +1,4 @@
-"""Independent local energy of one moving rectangular color (Sec. S3.2).
+"""Independent local energy of one moving rectangular color (Sec. S3.3).
 Compute the real quadratic form before any integration over the trajectory.
 All frequencies are divided by the impact parameter. No scattering data.
 """

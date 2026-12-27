@@ -320,7 +320,7 @@ def crossing():
     assert s.simplify(opening(2,1)/opening(1,1))==4*s.sqrt(3)
     assert opening(2,2)==32*s.pi**4
 
-    # Angular tests on p. 6 of the note. Work directly with polynomials and the S^8 measure.
+    # Angular tests on p. 7 of the note. Work directly with polynomials and the S^8 measure.
     D=1-3*x**2/4
     W=(1+x)**4/16
     weight=35*(1-x*x)**3/32

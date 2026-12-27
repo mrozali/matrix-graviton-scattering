@@ -1,4 +1,4 @@
-"""Recompute the algebra and rotated-beam table in the scattering paper.
+"""Recompute the algebra and rotated-beam table in the technical note.
 
 The input is the exchange of two normalized tails, not a BFSS simulation.
 Sympy checks the cubic division. Integer arithmetic checks each residue

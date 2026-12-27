@@ -239,7 +239,7 @@ def normalization():
     ratio=sp.simplify(A*A/sp.prod(C))
     assert sp.simplify(A+3**Q(7,4)/2)==0
     assert ratio==9*sp.sqrt(6)/16
-    # Constant angular harmonic and radial measure in the worked example on p. 3 of the note.
+    # Constant angular harmonic and radial measure for the rank-four example of the note.
     omega=2*pi**Q(9,2)/sp.gamma(Q(9,2))
     radial=sp.simplify(-2*pi*A*pi**4*omega/(2*pi)**9)
     assert sp.simplify(radial-3**Q(7,4)/1680)==0

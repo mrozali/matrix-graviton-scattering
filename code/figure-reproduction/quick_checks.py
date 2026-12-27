@@ -4,7 +4,7 @@
 
 Uses the Python standard library only and takes about a second. The ratios, the dimensions and the rotation parameters
 are evaluated here. For the rest it reads data/rotatedcaps.json, data/stretched_review.json
-and data/sixthforce.json, which ./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
+and the force records data/sixthforce.json and data/movingenergy.json, which ./verify.sh core recomputes. Ends with RESULT: PASS or RESULT: FAIL."""
 import json
 import sys
 from decimal import Decimal
@@ -44,14 +44,14 @@ w = weight2(4, 3, 2)
 report("(3.7) and Table 2, ratio of the two coupling products in (4,1) -> (3,2)", "4/sqrt(3) = 2.309401",
        f"sqrt({w}) = {sqrt(w):.6f}", w == F(16, 3))
 
-# Page 3 of the note: the exchange in (3,1) -> (2,2) and the two elastic strengths behind it, from 96 nodes.
+# Page 4 of the note: the exchange in (3,1) -> (2,2) and the two elastic strengths behind it, from 96 nodes.
 s = load("stretched_review")["packets"][-1]
 for label, exact, form, got in [
         ("elastic strength at A = 2, G/C", -3 * Decimal(3).sqrt() / 2, "-3 sqrt(3)/2", s["elastic"][0]),
         ("elastic strength at A = 3, G/C", -32 * Decimal(2).sqrt() / 9, "-32 sqrt(2)/9", s["elastic"][1]),
         ("(3,1) -> (2,2), partial waves 3 to 12 against (1.1)", -3 * Decimal(6).sqrt() / 16, "-3 sqrt(6)/16", s["orientations"])]:
-    report(f"Note p. 3, {label}", f"{form} = {exact:.15f}", got, abs(Decimal(got) - exact) < Decimal("1e-14"))
-report("Note pp. 3 and 6, largest residual of the angular tests, degrees 5 to 10", "0", s["max_angular_residual"],
+    report(f"Note p. 4, {label}", f"{form} = {exact:.15f}", got, abs(Decimal(got) - exact) < Decimal("1e-14"))
+report("Note pp. 4 and 7, largest residual of the angular tests, degrees 5 to 10", "0", s["max_angular_residual"],
        Decimal(s["max_angular_residual"]) < Decimal("1e-50"))
 
 # Appendix B: the integrated fourth-order coefficient for M = 3 complex colors, energy minus squared current.
@@ -62,7 +62,14 @@ if (rec["first"], rec["omission"]) != ("2*M*(2*M**2 + 38*M + 1)/105", "M*(4*M**2
 M = F(3)
 a = 2*M*(2*M**2 + 38*M + 1)/105
 b = M*(4*M**2 + 76*M + 107)/105
-report("(B.1) and Section S4.4 of the note, energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
+report("(B.1) and (S3.6), energy and squared current at a = 3", "38/5 - 53/5 = -3", f"{a} - {b} = {a - b}", (a, b) == (F(38, 5), F(53, 5)))
+
+# In (B.2) the integral of the velocity profile along the straight line is 16/15.
+# With x = tau / sqrt(1+tau**2), the integral is that of (1-x**2)**2 from -1 to 1.
+profile = 2 * (1 - F(2, 3) + F(1, 5))
+energy = F(load("movingenergy")["integrals"]["polar"][1])
+report("(B.2) and (S3.12), fourth-order coefficient per connecting string", "-15/16",
+       str(energy / profile), energy == -1 and energy / profile == -F(15, 16))
 
 # Section S5.2 of the note: the five SO(9) representations of graviton pairs fill one representation of SO(10).
 def dim(rows, n):
