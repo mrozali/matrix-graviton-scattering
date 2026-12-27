@@ -71,7 +71,9 @@ def replay(mode):
                 print("  1292 times the first two tests on 1 and x^2", fresh["crossing"]["regular_response"],flush=True)
                 for row in fresh["packets"]:
                     print("  max angular residual for j=5 through 10", row["max_angular_residual"],flush=True)
-                    print("  {order} nodes   ratio {ratio}   A/pi^4 {amplitude_per_pi4}   circular {circular}".format(**row))
+                    print("  {order} nodes   G2/C21 {elastic[0]}   G3/C31 {elastic[1]}".format(**row))
+                    print("  moment quotient q_l^+/- {orientations}   |A|^2/(C21 C31) {ratio}".format(**row))
+                    print("  A/pi^4 {amplitude_per_pi4}   circular {circular}".format(**row))
                 print("  shifts per A", fresh["crossing"]["moment_shifts_per_A"],
                       "  line integral", fresh["force"]["integral"], flush=True)
         check(set(p.stem for p in data.glob("*.json")) == set(names), "unexpected output set")

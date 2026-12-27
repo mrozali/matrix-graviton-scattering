@@ -1,6 +1,17 @@
 # Reader checks
 
-These are worked checks against this package. They are intended for a reader or a local assistant. They carry no independent peer-review claim.
+## Independent reader test, 26 December 2026
+
+A fresh AI agent worked from a clean checkout of commit ef92ee6 without the editing history. It submitted its answers before consulting the worked examples below. It ran the hash checks, the quick suite, the checks against the figures and the polarized quadrupole calculation.
+
+- From (2.8) and (3.6) it obtained the rank-five ratio $4/\sqrt{3}$ and reproduced 2.3094010767585.
+- For $(3,1)\to(2,2)$ it obtained $\mathcal A/\pi^4=-3^{7/4}/2$. With 56 and 96 quadrature nodes the calculated value was $-3.41926058543216646$. Separate integration of the moments at $(\ell,\pm)=(3,+)$ and $(12,-)$ gave the same quotient $-0.459279326771845893$.
+- It recovered $16/9$ for the double quadrupole at total ranks four, five and seven. The largest forbidden Fourier coefficient was below $10^{-15}$.
+- It identified where the order of limits enters (7.3) and why the disjoint beams in Table S1 cannot test the suppression of elastic scattering.
+
+The reader could locate and reproduce these results. Its comments led us to distinguish two ratios in the quick output, correct a comment identifying the exchanged particle and specify the number of terms in the sum for (S5.8). This exercise tested access to the calculations. It did not independently establish the bounds on BFSS scattering states.
+
+## Worked examples
 
 ### What distinguishes the rank-five reaction from the rank-four one?
 

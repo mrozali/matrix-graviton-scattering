@@ -26,7 +26,8 @@ def report(label, paper, observed, ok):
     print(f"{'ok  ' if ok else 'FAIL'} {label}\n       paper    {paper}\n       observed {observed}")
 
 
-# Equation (2.8), for (4,1) -> (3,2). The splitting is parent -> (a, c) and the exchange carries c units.
+# Equation (2.8) for (a + b, c) -> (a, b + c). The parent splits into a and b.
+# The exchanged graviton carries b units and c is the spectator.
 def rotation(a, b, c):
     return F(a * c, (a + b) * (b + c)), F(c * (b + c), (a + b) * a)
 

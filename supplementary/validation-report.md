@@ -8,6 +8,10 @@ Both documents were rebuilt in isolated directories using the distributed source
 
 The local audit checked 529 internal links in the paper and 322 in the note, as well as the references between the paper, note, programs and records. Page inspection covered the diagrams, equations, tables and page breaks, including the pages affected by the final edits. The PDFs contain no attachments.
 
+## Reader test
+
+On 26 December 2026 a fresh agent used the repository alone to follow the derivations, check their scope and reproduce selected results. The [reader report](paper-agent-test.md) lists the calculations and distinguishes them from the full numerical replay below.
+
 ## Computational coverage
 
 A core replay regenerated 26 numerical records in a new directory. All 26 matched the reference bytes on the test machine. The separate rank-seven oscillator replay reproduced the remaining record byte for byte. Together these runs cover all 27 records. The tests include the following calculations.
