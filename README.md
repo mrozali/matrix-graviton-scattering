@@ -2,7 +2,7 @@
 
 **Moshe Rozali · University of British Columbia**
 
-[Manuscript](paper/main.pdf) · [Technical note](supplementary/technical-note.pdf) · [Calculation guide](data/README.md) · [Figures and tables](code/figure-reproduction/README.md) · [Validation](supplementary/validation-report.md)
+[arXiv:2612.45425](https://arxiv.org/abs/2612.45425) · [Manuscript](paper/main.pdf) · [Technical note](supplementary/technical-note.pdf) · [Calculation guide](data/README.md) · [Figures and tables](code/figure-reproduction/README.md) · [Validation](supplementary/validation-report.md)
 
 Rotating the outgoing momenta of two gravitons can change how many D0-branes make up each graviton. What relates the amplitudes before and after the rotation?
 
@@ -56,11 +56,14 @@ The [calculation guide](data/README.md) explains which measurements would change
 ## Citation and license
 
 ~~~bibtex
-@unpublished{RozaliGravitonScattering,
+@misc{RozaliGravitonScattering,
   author = {Rozali, Moshe},
   title = {Low-energy graviton scattering in {Matrix} theory --- {L}ocality, crossing symmetry and full rotational invariance},
   year = {2026},
-  note = {Manuscript}
+  eprint = {2612.45425},
+  archivePrefix = {arXiv},
+  primaryClass = {hep-th},
+  url = {https://arxiv.org/abs/2612.45425}
 }
 ~~~
 

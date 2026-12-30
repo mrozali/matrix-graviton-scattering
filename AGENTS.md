@@ -61,11 +61,14 @@ At low energy a graviton can split into two daughters separated by a distance co
 ## Citation
 
 ~~~bibtex
-@unpublished{RozaliGravitonScattering,
+@misc{RozaliGravitonScattering,
   author = {Rozali, Moshe},
   title = {Low-energy graviton scattering in {Matrix} theory --- {L}ocality, crossing symmetry and full rotational invariance},
   year = {2026},
-  note = {Manuscript}
+  eprint = {2612.45425},
+  archivePrefix = {arXiv},
+  primaryClass = {hep-th},
+  url = {https://arxiv.org/abs/2612.45425}
 }
 ~~~
 
